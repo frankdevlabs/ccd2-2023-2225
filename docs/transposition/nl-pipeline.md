@@ -34,7 +34,8 @@
 | **Nota naar aanleiding van het verslag (36924-8)** | **23 Jun 2026** | **Published** |
 | Rondetafelgesprek (committee hearing) | 25 Jun 2026 | Uitgevoerd |
 | Convocatie wetgevingsoverleg (2026D35223) | 3 Jul 2026 | Published |
-| **Wetgevingsoverleg (WGO)** | **28 Sep 2026** | **Gepland** |
+| **Wetgevingsoverleg (WGO)** | **28 Sep 2026** | **Gehouden** |
+| **Verslag van een wetgevingsoverleg (36924-28)** | **9 Dec 2026** | **Published** |
 | Plenary vote (TK) | — | Not scheduled |
 | Eerste Kamer referral / vote | — | Not started |
 | Staatsblad publication / inwerkingtreding | — | Not done |
@@ -44,8 +45,10 @@
 implementation (36924-7) and — the same day — the **nota naar aanleiding van het verslag (36924-8)**, its
 substantive reply to the verslag. The committee held a **rondetafelgesprek** on 25 Jun 2026 (*Uitgevoerd*),
 and on 3 Jul 2026 published a **convocatie** (2026D35223) scheduling a **wetgevingsoverleg** — the committee
-legislative debate on the bill — for **28 Sep 2026** (*Gepland*, TK Activiteit feed). Not yet voted; not at
-the Eerste Kamer; not in the Staatsblad.
+legislative debate on the bill — for **28 Sep 2026**. The WGO was **held on 28 Sep 2026**; its official
+written record, the **Verslag van een wetgevingsoverleg (36924-28)**, was published **9 Dec 2026**
+(DocumentNr 2026D64964, OData-confirmed). Next step is the Tweede Kamer vote; not yet at the Eerste Kamer;
+not in the Staatsblad.
 
 > The nota (DocumentNr 2026D31985) carries a provisional OData Volgnummer -1 / empty Kamerstukdossier link
 > and kst-36924-8 has not yet propagated to officielebekendmakingen.nl as of 29 Jun 2026 — the same lag
