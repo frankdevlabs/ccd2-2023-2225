@@ -5,96 +5,104 @@
 # same T1-*/T2-*/T3-* codes. STATUS.md's "As of" date = this file's `last_run`.
 #
 # Ships EMPTY — the first tracker run populates it. Nothing to seed by hand.
-last_run: 2026-12-18T15:52:26Z
+last_run: 2026-12-21T15:50:26Z
 sources:
-  # T1-01 (EUR-Lex NIM) — curl got the AWS-WAF challenge (HTTP 202); browser-tier fetch_blocked_doc.py
-  #   recovered it (exit 0, 537 KB). Normalized hash CHANGED (05a919 -> 0399d7; flapped back to the
-  #   pre-12-15 value again) but the Netherlands row is UNCHANGED: "Transposition deadline(s): 0 /
-  #   Number of measures: 0" — NO NL national-measure communicated. Delta is the volatile other-member-
-  #   states rows (Austria etc.) / machine-translation widget, not in scope. No transposition signal,
-  #   no hit. Hash updated.
+  # T1-01 (EUR-Lex NIM) — curl got the AWS-WAF challenge (HTTP 202, 2 KB); browser-tier
+  #   fetch_blocked_doc.py recovered it (exit 0, 537 KB). Normalized hash CHANGED
+  #   (0399d7 -> efa318) but the Netherlands row is UNCHANGED: "Transposition deadline(s): 0 /
+  #   Number of measures: 0" — NO NL national-measure communicated. Delta is the volatile
+  #   other-member-states rows (Austria 20/11/2025, 2 measures, etc.) / machine-translation
+  #   widget, not in scope. No transposition signal, no hit. Hash updated.
   T1-01:
-    last_seen_hash: "sha256:0399d79580634537661addd860acb1de24c2c6b21f007b48b051908fbafaedf8"
-    last_seen_at: 2026-12-18T15:52:26Z
-  # T1-02 (TK 36924 dossier) — HTTP 200. Normalized hash CHANGED (fd7d33 -> ff3deb) but NO new document.
-  #   TK OData `Document` subject-query returns HTTP 500 (year()/contains(tolower(Onderwerp)) full-scan
-  #   times out server-side; consistent across retries) — cross-checked via the indexed dossier-link query
-  #   (top row STILL 2026-12-09, Volgnummer 28 / 36924-28 / 2026D64964 "Verslag van een wetgevingsoverleg",
-  #   OPEN issue #53) AND the search page (most-recent 36924 items: 2026D64964 9-dec, 2026D60190 +
-  #   beslisnota 2026D60192 23-nov — all already captured; the 15/16-dec date tokens on the page are the
-  #   EK second-report step / page churn, not new TK kamerstukken). Activiteit feed unchanged (last
-  #   28-09-2026 Wetgevingsoverleg "Uitgevoerd"; no new dated activity). Hash delta is dossier-list HTML
-  #   churn. No hit. Hash + last_seen_at updated.
+    last_seen_hash: "sha256:efa31886303eb37437022e8b3a7d7330374552f9ba76dadc64ae01323e1e811c"
+    last_seen_at: 2026-12-21T15:50:26Z
+  # T1-02 (TK 36924 dossier) — HTTP 200. Normalized hash CHANGED (ff3deb -> 2ca192) but NO new
+  #   in-scope document. TK OData `Document` subject-query WORKED this run (HTTP 200, not the 500
+  #   it threw on 12-18): top CCD2 doc STILL 2026-12-09 Volgnummer 28 / 36924-28 / 2026D64964
+  #   "Verslag van een wetgevingsoverleg" (OPEN issue #53); nothing newer in scope. Activiteit feed
+  #   unchanged (last 28-09-2026 Wetgevingsoverleg "Uitgevoerd"; no new dated activity). The search
+  #   page shows 15/16-dec date tokens, but they are OUT OF SCOPE: (a) "Convocatie commissiedebat
+  #   Financiële markten" 2026D67101 (16-dec) — fetched and verified: NO consumentenkrediet/36924/CCD
+  #   text, a generic financial-markets committee convocatie; (b) "37060-IX begrotingsstaat Financiën"
+  #   docs (2026D67614 etc.) — numeric false positive, the budget figure "36.924" (thousand euro)
+  #   matching the dossier number. Hash delta is dossier-list HTML churn + these out-of-scope items.
+  #   No hit. Hash + last_seen_at updated.
   T1-02:
-    last_seen_hash: "sha256:ff3deb38bd6b92b40dd7c786ab03f2187fa03f350792ff90100e22cd9b8381af"
-    last_seen_at: 2026-12-18T15:52:26Z
-  # T1-03 (EK) — normalized hash UNCHANGED (ef32a3; matches prior run — yesterday's HIT re-detection on
-  #   OPEN issue #39, tweede-verslag inbreng 15-12-2026 now past tense, tweede verslag in bewerking).
-  #   No new EK step today. No hit. last_seen_at updated.
+    last_seen_hash: "sha256:2ca192310e22f397ae5831aa865f3cabb6f942cc7a18bcd87ccc90c37b906bd3"
+    last_seen_at: 2026-12-21T15:50:26Z
+  # T1-03 (EK) — normalized hash CHANGED (ef32a3 -> 0e6eb5; EK page churn, likely the 15-dec korte
+  #   aantekening metadata finalizing) but SUBSTANTIVELY UNCHANGED: status paragraph still "De inbreng
+  #   voor het tweede verslag door de Eerste Kamercommissie voor Financiën (FIN) vond plaats op
+  #   15 december 2026. Dit verslag is in bewerking." — identical to the 12-18 captured state
+  #   (re-detection on OPEN issue #39). Newest activity still 15-dec korte aantekening (FIN); no new
+  #   document above it, no plenary/2027 date. No new EK step. No hit. Hash + last_seen_at updated.
   T1-03:
-    last_seen_hash: "sha256:ef32a31ddc91eb4f3cacb3860051355ee6f7f38b55881d573b77ec217615232c"
-    last_seen_at: 2026-12-18T15:52:26Z
-  # T1-04 (WGK026364, the wet) — normalized hash UNCHANGED. Still "Huidige stap: Eerste Kamer", last
-  #   dated TK milestone 06-10-2026 "Wetsvoorstel aangenomen door Tweede Kamer"; the Eerste Kamer step
-  #   carries no dated milestone yet. No new milestone. No hit. last_seen_at updated.
+    last_seen_hash: "sha256:0e6eb5b8c6d2eea4a0783526d9ccabc56279956f2f561e08a388e6ef867d97a0"
+    last_seen_at: 2026-12-21T15:50:26Z
+  # T1-04 (WGK026364, the wet) — normalized hash CHANGED (350fca -> 73a55e; page churn) but
+  #   substantively UNCHANGED. Still "Huidige stap: Eerste Kamer", last dated TK milestone
+  #   06-10-2026 "Wetsvoorstel aangenomen door Tweede Kamer"; the Eerste Kamer step carries no dated
+  #   milestone yet. No new milestone. No hit. Hash + last_seen_at updated.
   T1-04:
-    last_seen_hash: "sha256:350fca9b01605532ec89f67ce557a446e7a5b857f673e27f6ea3d51dd224e7f3"
-    last_seen_at: 2026-12-18T15:52:26Z
-  # T1-05 (WGK026387, the Implementatiebesluit/AMvB) — normalized hash UNCHANGED. Still "Raad van State"
-  #   step with the 10-12-2026 "Advies Raad van State uitgebracht" milestone (captured in OPEN issue #42;
-  #   next: Vaststelling / Staatsblad). No new milestone. No hit. last_seen_at updated.
+    last_seen_hash: "sha256:73a55e0b0bf1bc1dd0451e8b8c5809a3b5c8a2e45e6269200f9fc2eeb2c42732"
+    last_seen_at: 2026-12-21T15:50:26Z
+  # T1-05 (WGK026387, the Implementatiebesluit/AMvB) — normalized hash CHANGED (1b508d -> d0b670;
+  #   page churn) but substantively UNCHANGED. Still "Huidige stap: Raad van State" with the
+  #   10-12-2026 "Advies Raad van State uitgebracht" milestone (captured in OPEN issue #42; next:
+  #   Vaststelling / Staatsblad). No new milestone. No hit. Hash + last_seen_at updated.
   T1-05:
-    last_seen_hash: "sha256:1b508d34abd8af70d0fb46ff3105235a74b12fb4835e82b7378cf750caeeb6a4"
-    last_seen_at: 2026-12-18T15:52:26Z
-  # T1-06 (internetconsultatie AMvB) — hash CHANGED (432f34 -> b3a537; reactie-UUID per-request rotation)
-  #   but still "Status Gesloten" (consultatie closed), "Reacties op deze consultatie 25", NO
-  #   consultatieverslag/Resultaat. Watched signal has not landed. Non-substantive. No hit. Hash + at updated.
+    last_seen_hash: "sha256:d0b6707988957307be63cb6b5eba5b3b6d5a99a7abf121f4a5a5a1864eccf6fb"
+    last_seen_at: 2026-12-21T15:50:26Z
+  # T1-06 (internetconsultatie AMvB) — hash CHANGED (b3a537 -> acef6c; reactie-UUID per-request
+  #   rotation) but still "Status Gesloten" (consultatie closed), "Reacties op deze consultatie 25",
+  #   NO consultatieverslag/Resultaat. Watched signal has not landed. Non-substantive. No hit.
+  #   Hash + at updated.
   T1-06:
-    last_seen_hash: "sha256:b3a537c992deaf139f541fe0e728c20b1e6e5ab104236e8fd8f6efe57b3549f7"
-    last_seen_at: 2026-12-18T15:52:26Z
-  # T1-07 (AFM CCDII overview) — normalized hash CHANGED (846241 -> 4493e0; nav/sidebar churn) but the
-  #   body is substantively unchanged: still "De datum van inwerkingtreding is nog niet bekend" +
-  #   vergunning-aanvragen open + three doorlopende verplichtingen — captured by OPEN issue #44. No hit.
-  #   Hash + last_seen_at updated.
+    last_seen_hash: "sha256:acef6ca1a5d9908532eb85edd8e16bd860fa536e845c19654645b0d72c84c506"
+    last_seen_at: 2026-12-21T15:50:26Z
+  # T1-07 (AFM CCDII overview) — normalized hash CHANGED (4493e0 -> 6f3e94; nav/sidebar churn) but
+  #   the body is substantively unchanged: still "De datum van inwerkingtreding is nog niet bekend" +
+  #   vergunning-aanvragen open + three doorlopende verplichtingen — captured by OPEN issue #44.
+  #   No hit. Hash + last_seen_at updated.
   T1-07:
-    last_seen_hash: "sha256:4493e0901ab153183da2bed2c5c20fbb6be8c6669c43156c77a4fe01a23fec0c"
-    last_seen_at: 2026-12-18T15:52:26Z
-  # T1-08 (EC presscorner inf_26_115) — normalized hash CHANGED (21e76a -> 30c3da; flapped back to an
-  #   earlier value) but the page is JS-rendered: the static visible body carries NO reasoned-opinion /
-  #   letter-of-formal-notice / CJEU-referral / consumer-credit / 2023-2225 / Netherlands / infringement
-  #   text (all absent). Delta is embedded-markup token churn, not infringement escalation. No hit.
+    last_seen_hash: "sha256:6f3e941ab6cc08010a63bc3aab729e66b5974e649989a49f05223f5e9c382202"
+    last_seen_at: 2026-12-21T15:50:26Z
+  # T1-08 (EC presscorner inf_26_115) — normalized hash CHANGED (30c3da -> 713566) but the page is
+  #   JS-rendered: the static visible body carries NO reasoned-opinion / letter-of-formal-notice /
+  #   CJEU-referral / consumer-credit / 2023/2225 / Netherlands / infringement text (all absent).
+  #   Delta is embedded-markup token churn, not infringement escalation. No hit.
   #   Hash + last_seen_at updated.
   T1-08:
-    last_seen_hash: "sha256:30c3dae6acbd2d3157d19abc5e6b2f20a2bab7ffb84888ef6976093969c91168"
-    last_seen_at: 2026-12-18T15:52:26Z
-  # T1-09 (officielebekendmakingen Kamervragen BNPL RSS) — HTTP 200. Normalized hash UNCHANGED (control:
-  #   matches prior run). Top (newest, desc-sorted) item still ah-1269728 (21 sep 2026, Bolhuis — issue #48);
-  #   NO new item above it. No new Kamervraag. No hit. last_seen_at updated.
+    last_seen_hash: "sha256:713566a224f88d5455a1f2e2c6123421a0517ebef7627958ad0a22416e2c4422"
+    last_seen_at: 2026-12-21T15:50:26Z
+  # T1-09 (officielebekendmakingen Kamervragen BNPL RSS) — HTTP 200. Normalized hash UNCHANGED
+  #   (control: matches prior run). Top (newest, desc-sorted) item still ah-1269728 (21 sep 2026,
+  #   Bolhuis — issue #48); NO new item above it. No new Kamervraag. No hit. last_seen_at updated.
   T1-09:
     last_seen_hash: "sha256:ce7887d45482d96cb28f2c73628e573b37edf82d9fe252848177bfb40fe1b5c3"
-    last_seen_at: 2026-12-18T15:52:26Z
+    last_seen_at: 2026-12-21T15:50:26Z
   # T1-10 (officielebekendmakingen Kamervragen kredietwaardigheid×persoonsgegevens RSS) — HTTP 200.
   #   Normalized hash UNCHANGED (control: matches prior run). Top item still ah-1281744 (24 nov 2026,
   #   omnibus regeldruk answer — out of CCD2 scope). No new in-scope Kamervraag. No hit. last_seen_at updated.
   T1-10:
     last_seen_hash: "sha256:572139daf2e63cbe852a4d06300e331e52bddaf19e27228e2801f694754cfcd1"
-    last_seen_at: 2026-12-18T15:52:26Z
-  # T1-11 (AFM "CCDII: drie doorlopende verplichtingen") — normalized hash CHANGED (fd6dc7 -> c3fba4;
-  #   nav/sidebar churn) but the body is substantively unchanged: still the three doorlopende verplichtingen
-  #   (verantwoorde kredietverlening / leeftijdsverificatie / preventief beheer). Folded into OPEN issue #44.
-  #   No hit. Hash + last_seen_at updated.
+    last_seen_at: 2026-12-21T15:50:26Z
+  # T1-11 (AFM "CCDII: drie doorlopende verplichtingen") — normalized hash CHANGED (c3fba4 -> 3c0831;
+  #   nav/sidebar churn) but the body is substantively unchanged: still the three doorlopende
+  #   verplichtingen (verantwoorde kredietverlening / leeftijdsverificatie / preventief beheer).
+  #   Folded into OPEN issue #44. No hit. Hash + last_seen_at updated.
   T1-11:
-    last_seen_hash: "sha256:c3fba4a89cb515ba4189bb11f161baecf6f286d54067181abe3f075e90e5d911"
-    last_seen_at: 2026-12-18T15:52:26Z
-  # T2-01 (VFN CCD II update) — normalized hash CHANGED (75e48f -> 0f8bed; flapped back to an earlier
-  #   non-substantive widget/cookie value) but still the one dated article "maart 2, 2026 — Raad van State
-  #   adviseert over implementatie CCD II" plus static headings; no new post. No hit. Hash + at updated.
+    last_seen_hash: "sha256:3c0831b01de6f70f3aad3dd62aa4abc03275ce27c72d44d46e3447bdc80a3adf"
+    last_seen_at: 2026-12-21T15:50:26Z
+  # T2-01 (VFN CCD II update) — normalized hash CHANGED (0f8bed -> defd0d; non-substantive
+  #   widget/cookie flap) but still the one dated article "maart 2, 2026 — Raad van State adviseert
+  #   over implementatie CCD II" plus static headings; no new post. No hit. Hash + at updated.
   T2-01:
-    last_seen_hash: "sha256:0f8bed62a593c93fc30aa6873d701de0dd2b97dc22c4506c1fa7803ee9aabbcd"
-    last_seen_at: 2026-12-18T15:52:26Z
-  # T2-02 (Betaalvereniging nieuws) — HTTP 200. Listing hash CHANGED (70d495 -> b50a16) but NO text matched
-  #   the CCD2/BNPL/creditcard/uitgestelde-betaling/Klarna/achteraf-betalen filter (all keywords absent).
-  #   Rotating listing churn. Not a hit. Hash + last_seen_at updated.
+    last_seen_hash: "sha256:defd0d9b278cf0a500a21cf9527d02393acd93dcf49c26b0bba841996f56eab4"
+    last_seen_at: 2026-12-21T15:50:26Z
+  # T2-02 (Betaalvereniging nieuws) — HTTP 200. Listing hash CHANGED (b50a16 -> 91f866) but NO text
+  #   matched the CCD2/BNPL/creditcard/uitgestelde-betaling/Klarna/achteraf-betalen filter (all
+  #   keywords absent). Rotating listing churn. Not a hit. Hash + last_seen_at updated.
   T2-02:
-    last_seen_hash: "sha256:b50a16af42373924aaf9a814492f7e9b33da4dd3beeeb4319da636513417055d"
-    last_seen_at: 2026-12-18T15:52:26Z
+    last_seen_hash: "sha256:91f866e04f5ec71900091d456fa41ff85a20863a6a34c34737760010f384ac7b"
+    last_seen_at: 2026-12-21T15:50:26Z
