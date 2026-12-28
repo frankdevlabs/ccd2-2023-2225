@@ -63,12 +63,15 @@
 | 2026-09-21 | BNPL Kamervraag answered (lid Bolhuis, PRO; min. Werk & Participatie) — **jongeren in de bijstand** (NRC); vraag 9 on youth debt via online gokken / BNPL is the **second answer to explicitly cite CCDII + implementatiewet 36924** (BNPL under consumentenkrediet: kredietwaardigheidstoets, minderjarigenverbod, leeftijdsverificatie, kostenregulering; implementation jointly MinFin + stas J&V) | [ah-1269728](https://zoek.officielebekendmakingen.nl/ah-1269728.html) · [Kamervragen table](docs/transposition/nl-pipeline.md#parliamentary-scrutiny--kamervragen-bnpl--achteraf-betalen) |
 | 2026-11-20 | **AFM publishes its scope interpretation** "gangbare betaal- en facturatievormen" — the supervisor stappenplan on when *uitstel van betaling* is credit (continuous-service carve-out; platforms always in; ≤50-day / ≤14-day exception tiers; factoring vs third-party BNPL) | [supervision](docs/transposition/supervision-afm.md#afm-scope-interpretation-of-uitstel-van-betaling-20-nov-2026) · [scope](docs/provisions/scope-bnpl-cards-overdraft.md) |
 | 2026-11-23 | **Brief regering — toezeggingen wetgevingsoverleg (2026D60190)** + bijlagen (AFM interpretatie 2026D60191; beslisnota 2026D60192): minister reports the **TK adopted the bill 6 Oct 2026**, an AFM enforcement **coulanceperiode**, and that **entry into force is now expected begin 2027** (the 20 Nov 2026 target missed); honours moties Van Eijk/Schonis/Ceder & Bushoff; evaluation ~2030; samenwerkingsprotocol incasso in the Staatscourant | [TK download](https://www.tweedekamer.nl/downloads/document?id=2026D60190) · [pipeline](docs/transposition/nl-pipeline.md) · [triage](docs/triage/2026-11-23-issue-50.md) |
+| 2026-09-28 | **Wetgevingsoverleg (WGO) held** — committee legislative debate on the bill (confirmed by the published verslag 36924-28) | [TK dossier](https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?qry=wetsvoorstel%3A36924&cfg=wetsvoorsteldetails) · [pipeline](docs/transposition/nl-pipeline.md) |
+| 2026-12-09 | **Verslag van een wetgevingsoverleg (36924-28) published** — official written record of the 28 Sep 2026 WGO (DocumentNr 2026D64964, OData-confirmed) | [TK download](https://www.tweedekamer.nl/downloads/document?id=2026D64964) · [pipeline](docs/transposition/nl-pipeline.md) |
 
 ## Expected / forward look (planned, not completed)
 
 | Date | Event | Source |
 |---|---|---|
 | — | Tweede Kamer plenary vote (bill + the two tabled moties) | not scheduled |
+| — | Tweede Kamer plenary vote | not scheduled |
 | — | Eerste Kamer referral + vote | not started |
 | 2026-10-13 | **Eerste Kamer — commissie Financiën (FIN) bespreekt de procedure** (handling procedure for the bill) | [EK dossier](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene) · [pipeline](docs/transposition/nl-pipeline.md) |
 | — | Eerste Kamer written preparation + plenary vote | in behandeling (since 6 Oct 2026) |

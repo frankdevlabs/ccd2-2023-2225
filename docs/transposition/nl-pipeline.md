@@ -42,6 +42,8 @@
 | Amendement-Flach — leeftijdsgrens voor het verkrijgen van krediet (36924-10) | 24 Sep 2026 | Ingediend |
 | **Wetgevingsoverleg (WGO)** | **28 Sep 2026** | **Gepland** |
 | Brief regering — toezeggingen WGO + AFM interpretatie bijlage (2026D60190–60192) | 23 Nov 2026 | Published |
+| **Wetgevingsoverleg (WGO)** | **28 Sep 2026** | **Gehouden** |
+| **Verslag van een wetgevingsoverleg (36924-28)** | **9 Dec 2026** | **Published** |
 | Plenary vote (TK) | — | Not scheduled |
 | Eerste Kamer referral / vote | — | Not started |
 | Staatsblad publication / inwerkingtreding | — | Not done |
@@ -100,6 +102,11 @@ schriftelijke voorbereiding (verslag 36924-6, 21 May 2026; nota naar aanleiding 
 directive's exemptions — were voted the same day, outcomes not yet in the OData feed). The file has moved to
 the **Eerste Kamer**, where **commissie Financiën (FIN) bespreekt de procedure on 13 Oct 2026**. No EK
 documents published yet; not in the Staatsblad.
+and on 3 Jul 2026 published a **convocatie** (2026D35223) scheduling a **wetgevingsoverleg** — the committee
+legislative debate on the bill — for **28 Sep 2026**. The WGO was **held on 28 Sep 2026**; its official
+written record, the **Verslag van een wetgevingsoverleg (36924-28)**, was published **9 Dec 2026**
+(DocumentNr 2026D64964, OData-confirmed). Next step is the Tweede Kamer vote; not yet at the Eerste Kamer;
+not in the Staatsblad.
 
 > The nota (DocumentNr 2026D31985) carries a provisional OData Volgnummer -1 / empty Kamerstukdossier link
 > and kst-36924-8 has not yet propagated to officielebekendmakingen.nl as of 29 Jun 2026 — the same lag
