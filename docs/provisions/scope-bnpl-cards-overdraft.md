@@ -1,42 +1,42 @@
 # Scope expansion — BNPL, credit cards, authorised overdrafts
 
-> **Directive:** CCD2 arts 2–4 — [`general-provisions.md#article-2`](../../extracts/directive/general-provisions.md#article-2).
-> **Dutch implementation:** Wft 1:1, 1:20, 2:81 — [`36924_artikel-I-wft.md#wft-1-20`](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-20).
+**Tracked because:** it decides which deferred payment is credit and needs a licence.
 
-## What CCD2 requires
+## Where it stands
+
+**Not yet Dutch law.** The rule is in bill 36924, adopted by the Tweede Kamer on 6 October 2026 and pending in the Eerste Kamer ([pipeline](../transposition/nl-pipeline.md)). The AFM published its reading of the line on 17 November 2026 ([interpretation](../transposition/supervision-afm.md#afm-scope-interpretation-of-uitstel-van-betaling-20-nov-2026)).
+
+## Current law
+
+CCD1 covers agreements of €200 to €75,000. In the Netherlands credit repayable within three months at insignificant cost is outside the Wft, which is the exception BNPL uses.
+
+## What the directive requires
+
+Text: [art 2](../../extracts/directive/general-provisions.md#article-2)
+
 - Abolishes the CCD1 **€200 lower limit**; raises the ceiling to **€100,000** (art 2(2)(c)); some
   provisions still apply above €100,000 for unsecured residential-renovation credit (art 2(3)).
 - Brings **BNPL, credit cards and authorised overdrafts** into scope.
 
-## How the Netherlands implements it
-- **"Verlenen van uitstel van betaling"** is added to the definition of credit (art 1:1 Wft), and the
-  exceptions in art 1:20 Wft are removed — notably the exception for credit repayable within three months
-  with only insignificant costs, used by BNPL.
-- BNPL providers, deferred-debit-card issuers and authorised-overdraft ("rood staan") providers thus fall
-  under the Wft and need an **AFM licence** (art 2:60 Wft) or, for intermediaries, art 2:80 Wft.
-- A **narrow BNPL exception** remains in a new art 1:20 Wft where (i) the supplier itself grants the
-  deferral (no third party, unless a platform), (ii) no interest/costs except limited late-payment costs,
-  and (iii) full payment within **50 days** (14 days for large enterprises).
-- MKB intermediaries with credit-broking as an ancillary activity are exempt; large suppliers brokering
-  short-term BNPL face a lighter **registration** regime (art 2:81 Wft).
+## Dutch implementation
 
-## AFM scope interpretation (20 Nov 2026)
-AFM's **interpretation "gangbare betaal- en facturatievormen"** (20 Nov 2026 — supervisor stappenplan,
-annex to the 23 Nov 2026 toezeggingen letter) is now the authoritative reading of the exception boundary —
-see [`../transposition/supervision-afm.md`](../transposition/supervision-afm.md#afm-scope-interpretation-of-uitstel-van-betaling-20-nov-2026):
-- **Continuous services / continuous delivery of the same goods are _not_ credit** (art 3(3) CCD2), but an
-  **economic-substance test** stops one-off costs being "hidden" in a service subscription.
-- **Platforms always fall under the credit rules** (new BW 7:57(1)(ab)) and cannot use the exception.
-- The **≤50-day** tier is for physical shops + small/medium online suppliers; **large online non-platform**
-  suppliers get a stricter **≤14-day** tier *and* may not sell the claim (not even within the group).
-- **Factoring** (selling the receivable) is not credit; a **third-party BNPL** deferral the consumer chooses
-  is — AFM weighs the whole construction, so buying receivables is not automatically exempt.
+- **Deferred payment is credit.** Continuous services and continuous delivery of the same goods are not ([Wft 1:1](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-1)).
+- **Exempt: free deferral by the supplier itself** ([BW 7:58(2)(d) and (e)](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-58), [Wft 1:20](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-20)). No third party offers the credit, and there are no costs except statutory collection costs.
 
-## Sourcing
-MvT (36924-3) for the core scope changes. The 50-/14-day exception, platform and factoring boundaries are
-now confirmed by the **AFM interpretation (20 Nov 2026)** — primary supervisor guidance — superseding the
-earlier reliance on law-firm briefings (Loyens & Loeff, CMS, BarentsKrans). Verify operative wording against
-the Staatsblad text once published.
+| Supplier | Full payment within | May the claim be sold? |
+|---|---|---|
+| Physical shop or service provider, or SME online | 50 days after delivery | Yes |
+| Large online supplier that is not a platform | 14 days | No |
+| Platform that sells its own and third-party products ([BW 7:57](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-57)) | Never exempt | — |
+
+- **Licence.** Providers of deferred payment, deferred-debit cards and overdrafts need an AFM licence (Wft 2:60); intermediaries under 2:80 or registration under 2:81 ([admission](creditor-intermediary-supervision.md)).
+- **Factoring or third-party BNPL.** For the AFM the key question is who chooses the deferral: the supplier (factoring) or the consumer (credit).
+
+## Open questions
+
+- Does factoring open a way around the rules? The Eerste Kamer asks; the government takes no extra measures for now.
+- Do telecom providers get more time? The government still has to reply to the second report.
+- The AFM interpretation is not final: the Court of Justice of the EU decides in the end.
 
 Related: [deferred-debit cards](deferred-debit-cards.md) · [creditworthiness](creditworthiness.md) ·
 [what-changed](../what-changed.md).

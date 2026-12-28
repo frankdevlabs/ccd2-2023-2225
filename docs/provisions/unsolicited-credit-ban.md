@@ -1,21 +1,33 @@
 # Ban on unsolicited granting of credit
 
-> **Directive:** CCD2 **Art 17** —
-> [`tying-advisory-unsolicited.md#article-17`](../../extracts/directive/tying-advisory-unsolicited.md#article-17).
-> **Dutch implementation:** **BW 7:58a(1)** ([`#bw-7-58a`](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-58a))
-> + a borging duty in **Wft 4:34c** ([`#wft-4-34c`](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34c)).
+**Tracked because:** it ends credit that a consumer did not ask for.
 
-## What CCD2 requires
+## Where it stands
+
+**Not yet Dutch law.** The rule is in bill 36924, adopted by the Tweede Kamer on 6 October 2026 and pending in the Eerste Kamer ([pipeline](../transposition/nl-pipeline.md)).
+
+## Current law
+
+No general ban.
+
+## What the directive requires
+
+Text: [art 17](../../extracts/directive/tying-advisory-unsolicited.md#article-17)
+
 - Member States shall **prohibit any granting of credit without the consumer's prior request and explicit
   agreement** (Art 17). This targets inertia selling / unsolicited credit lines and limit increases.
 
-## How the Netherlands implements it
-- **New BW 7:58a(1):** a credit agreement is concluded **only at the consumer's request**; the consumer is
-  bound only by his express consent (7:58a(2)).
-- **New Wft 4:34c:** a creditor must have **adequate processes to ensure compliance with BW 7:58a** —
-  bringing the private-law prohibition within AFM conduct supervision.
+## Dutch implementation
 
-## Sourcing
-Voorstel van wet + MvT (36924-2/3).
+- An agreement is concluded **only at the consumer's request**, and binds the consumer only after express consent. Pre-ticked options do not count ([BW 7:58a](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-58a)).
+- Lenders **and intermediaries** must have processes that safeguard this ([Wft 4:34c](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34c)), so the AFM can supervise it.
+
+## Open questions
+
+- None specific to this rule.
+
+## History
+
+- Intermediaries were added to Wft 4:34c by the nota van wijziging (nr. 9), received on 23 September 2026.
 
 Related: [tying & bundling](tying-bundling.md) · [pre-contractual information](precontractual.md).

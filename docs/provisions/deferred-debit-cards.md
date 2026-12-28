@@ -1,18 +1,30 @@
-# Deferred-debit cards — 6-month-later application
+# Deferred-debit cards
 
-> **Directive:** CCD2 Member-State option to exempt deferred-debit cards. **Dutch implementation:** new
-> Wft 1:20(4), achieved via differentiated entry into force —
-> [`36924_slotbepalingen.md#inwerkingtreding`](../../extracts/transposition-nl/36924_slotbepalingen.md#inwerkingtreding)
-> (scope: [`#wft-1-20`](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-20)).
+**Tracked because:** the Netherlands does not use the option to exempt them.
 
-## What CCD2 allows
-CCD2 permits Member States to **exempt deferred-debit cards** (a Member-State option).
+## Where it stands
 
-## How the Netherlands implements it
-The Netherlands chose **not** to exempt them, but applies the rules to deferred-debit cards (creditcards)
-**6 months after entry into force** of the Dutch act (new **art 1:20(4) Wft**). Because entry into force
-is by koninklijk besluit and can differ per article, this staggered switch-on is mechanically possible.
+**Not yet Dutch law.** The rule is in bill 36924, adopted by the Tweede Kamer on 6 October 2026 and pending in the Eerste Kamer ([pipeline](../transposition/nl-pipeline.md)). The rules will apply to these cards **six months after** the act enters into force; that date is not set.
 
-## Stakeholder note
-A joint **Betaalvereniging Nederland / NVB** response in the Implementatiebesluit consultation (2 Feb 2026)
-engages with the deferred-debit-card treatment — see [`../stakeholders.md`](../stakeholders.md).
+## Current law
+
+Deferred-debit cards, such as most credit cards that are settled monthly, are outside the rules when repaid within three months at insignificant cost.
+
+## What the directive requires
+
+- **Art 2(5):** Member States may exempt deferred-debit cards under conditions — [text](../../extracts/directive/general-provisions.md#article-2).
+
+## Dutch implementation
+
+- **No exemption.** [Wft 1:20(4)](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-20) keeps these cards outside the act until six months after entry into force, if the credit is repaid within three months and the costs are insignificant.
+- **Private law** follows the same date ([Overgangswet 211aa](../../extracts/transposition-nl/36924_artikel-IV-overgangswet.md#ow-211aa)).
+- **Licence.** Providers need an AFM licence from then on.
+
+## Open questions
+
+- The date depends on the royal decree on entry into force. None is published.
+
+## History
+
+- Amendment nr. 25 (Hoogeveen), a permanent exemption, was rejected on 6 October 2026. A motie to the same effect (nr. 14) was withdrawn.
+- Betaalvereniging Nederland and NVB responded jointly on this point in the consultation on the decree ([stakeholders](../stakeholders.md)).

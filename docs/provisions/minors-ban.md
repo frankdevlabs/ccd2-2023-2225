@@ -1,20 +1,34 @@
 # Ban on credit to minors
 
-> **Directive:** CCD2 art 6 — [`general-provisions.md#article-6`](../../extracts/directive/general-provisions.md#article-6).
-> **Dutch implementation:** Wft **4:34b** ([`#wft-4-34b`](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34b))
-> + BW **7:75 lid 4** ([`#bw-7-75`](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-75)).
+**Tracked because:** it is a Dutch choice that goes further than the directive requires.
 
-## How the Netherlands implements it
-- **New art 4:34b Wft** introduces a **public-law ban** on offering deferred-payment credit (incl. BNPL)
-  to minors regardless of guardian consent, with **mandatory age verification**.
-- Civilly flanked by **art 7:75(4) BW**, making such agreements **voidable ("vernietigbaar")**.
-- For other (non-BNPL) credit, minors require legal-representative consent.
+## Where it stands
 
-## Legal-basis change after RvS
-After Raad van State criticism, the legal basis was changed from **CCD2 art 18(3)** (individual
-creditworthiness) to **CCD2 art 6** (objective-justified age differentiation). — see the RvS line in
-[`../transposition/nl-pipeline.md`](../transposition/nl-pipeline.md).
+**Not yet Dutch law.** The rule is in bill 36924, adopted by the Tweede Kamer on 6 October 2026 and pending in the Eerste Kamer ([pipeline](../transposition/nl-pipeline.md)).
 
-## Sourcing
-MvT (36924-3) and the nader rapport (36924-4). AFM strongly supports rapid statutory age verification —
-[supervision](../transposition/supervision-afm.md).
+## Current law
+
+No specific ban on credit to minors.
+
+## What the directive requires
+
+Text: [art 6](../../extracts/directive/general-provisions.md#article-6)
+
+- **Art 6:** no discrimination in access to credit. Different conditions are allowed if they are justified by objective criteria. A ban for minors is not required.
+
+## Dutch implementation
+
+- **No deferred payment for minors.** The lender may not offer a minor deferred payment for goods or services, also not with consent of a parent ([Wft 4:34b](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34b)).
+- **Other credit** only with the consent of the legal representative, given by a clear affirmative act.
+- **Age verification.** Lenders must have processes to check the date of birth with a reliable source. The AFM names iDIN as an example.
+- **Private law.** [BW 7:75(4)](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-75) sets the same limits. According to the explanatory memorandum an agreement in breach is voidable ("vernietigbaar").
+
+## Open questions
+
+- **18 to 21.** The government rejects a higher age as disproportionate. The AFM will monitor young adults ([motie nr. 12](../transposition/nl-pipeline.md#moties)).
+- The AFM counts age verification among the rules that providers could foresee for a long time, so it may expect compliance early.
+
+## History
+
+- **Legal basis.** After criticism from the Raad van State the government moved it from CCD2 art 18(3) (individual creditworthiness) to art 6 (objectively justified age differentiation).
+- **Age 21.** Amendment nr. 10 (Flach), a ban on BNPL up to 21, was rejected on 6 October 2026.
