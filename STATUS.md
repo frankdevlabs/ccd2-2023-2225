@@ -2,126 +2,91 @@
 
 | Field | Value |
 |---|---|
-| **Instrument** | **Directive (EU) 2023/2225 (CCD2)** — adopted & in force; **EU process complete**, national transposition in progress · [ELI](https://eur-lex.europa.eu/eli/dir/2023/2225/oj) · [NIM](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32023L2225) |
-| **Adopted / in force** | 18 Oct 2023 / **19 Nov 2023** (OJ L, 2023/2225, 30 Oct 2023) — [directive digest](docs/directive.md) · [base-text extracts](extracts/directive/) |
-| **Legal base** | Article 114 TFEU (largely **maximum harmonisation**; Art 42 lists Member-State options) |
-| **Transposition deadline** | **20 Nov 2025 — MISSED by the Netherlands** (and 22 other Member States) |
-| **Application date** | **20 Nov 2026** (deferred-debit cards: +6 months) — CCD1 (2008/48/EC) repealed from that date |
-| **EU enforcement** | **Letter of formal notice to NL — 30 Jan 2026** (package [INF/26/115](https://ec.europa.eu/commission/presscorner/detail/en/inf_26_115)); 2-month response window — [details](docs/infringement.md) |
-| **NL status** | Bill **36924** in Tweede Kamer — written preparation complete: **verslag (36924-6) 21 May 2026 + nota naar aanleiding van het verslag (36924-8) 23 Jun 2026**; rondetafelgesprek held 25 Jun 2026; **wetgevingsoverleg held 28 Sep 2026** (verslag 36924-28 published 9 Dec 2026). AMvB consulted (closed 2 Feb 2026), not finalised — [pipeline](docs/transposition/nl-pipeline.md) |
-| **As of** | **7 July 2026** (tracker verification date; the daily tracker will set this to `data/tracker-state.yaml` `last_run`) |
+| **Instruments** | [Directive (EU) 2023/2225](https://eur-lex.europa.eu/eli/dir/2023/2225/oj) (CCD2, the act) · bill **36924** (Dutch implementing act) · Implementatiebesluit (decree, AMvB) · Implementatieregeling (ministerial regulation) |
+| **Status** | Directive **in force** since 19 November 2023 and **applicable** since 20 November 2026. Dutch act **not in force**: bill 36924 is in the Eerste Kamer |
+| **Legal basis** | Article 114 TFEU, largely maximum harmonisation; [Article 42](extracts/directive/final-provisions.md#article-42) lists the Member-State options |
+| **Applies / transposes from** | Transposition by 20 November 2025 (**missed by the Netherlands**) · application from 20 November 2026 (**passed without a Dutch act**) · deferred-debit cards six months after the Dutch act enters into force |
+| **Latest live workstream** | [Second report of the Eerste Kamer](docs/transposition/nl-pipeline.md), 18 December 2026 · [advice of the Raad van State on the decree](docs/transposition/implementatiebesluit.md#advice-of-the-raad-van-state), 9 December 2026 |
+| **As of** | **25 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
-> Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)); repo overview & navigation in
-> [`README.md`](README.md). The EU instrument is final;
-> the live tracking is the **Dutch transposition** (bill 36924 + the Implementatiebesluit AMvB) and the
-> **EU infringement** step. Substance is sourced from [`sources/`](sources/) + [`TIMELINE.md`](TIMELINE.md);
-> operative text is transcribed verbatim in [`extracts/`](extracts/) (CCD2 from EUR-Lex; bill 36924 from the
-> Kamerstukken) — working transcriptions, verify against the authoritative source before relying on them.
+> Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). Overview and navigation: [`README.md`](README.md).
+> Sources: [`sources/`](sources/). Operative text: [`extracts/`](extracts/), working transcriptions.
 
 ## One-line status
 
-CCD2 is **adopted and in force** but the Netherlands **missed the 20 Nov 2025 transposition deadline** and
-received a **Commission letter of formal notice on 30 Jan 2026**; the implementing bill (**36924**) was
-**adopted by the Tweede Kamer on 6 Oct 2026** (plenaire stemming, after the wetgevingsoverleg of 28 Sep
-2026) and has moved to the **Eerste Kamer**, where commissie Financiën (FIN) sets the handling procedure on
-13 Oct 2026; the accompanying AMvB has been consulted but not finalised, and the target is
-entry into force aligned to the **20 Nov 2026** application date — "under pressure" per the sector.
+**The directive applies since 20 November 2026, but the Dutch act is not in force.** The Tweede Kamer adopted bill
+36924 on 6 October 2026; the Eerste Kamer is still in written preparation. The minister expects entry into force
+in early 2027. History: [`TIMELINE.md`](TIMELINE.md).
 
-## Where things stand
+## Where each institution stands
 
-<!-- Two layers (directive adaptation): (A) the EU instrument + Commission-as-enforcer; (B) the NL
-     transposition actors. Each actor keeps the fixed five-field skeleton. Link DOWN to docs/ and extracts/. -->
+### European Commission — enforcer
 
-### A. EU instrument
+- **Stage:** **Infringement procedure open against the Netherlands**, first step (letter of formal notice).
+- **Latest act:** [Letter of formal notice](https://ec.europa.eu/commission/presscorner/detail/en/inf_26_115), 30 January 2026, sent to 23 Member States — [details](docs/infringement.md).
+- **Owner:** DG JUST, with DG FISMA.
+- **Position:** The Netherlands has not communicated complete transposition. EUR-Lex lists **no Dutch measures** ([NIM](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32023L2225)).
+- **Next:** A reasoned opinion is possible. None found; no date set.
 
-#### Directive (EU) 2023/2225 — the act
-- **Stage:** Adopted (18 Oct 2023), in force (19 Nov 2023). EU legislative process **complete**.
-- **Latest act:** Publication in OJ L, 2023/2225 (30 Oct 2023) — [digest](docs/directive.md) · [EUR-Lex](https://eur-lex.europa.eu/eli/dir/2023/2225/oj)
-- **Owner:** Member States (transposition); European Commission (enforcement).
-- **Position:** Maximum harmonisation; abolishes the €200 lower limit, raises the ceiling to €100,000, brings BNPL / cards / overdrafts into scope, recasts the creditworthiness test, bans credit to minors.
-- **Next:** **Application from 20 Nov 2026**; CCD1 repealed from that date (transitional regime for existing open-end agreements).
+### Netherlands — government and parliament
 
-#### European Commission — enforcer
-- **Stage:** Infringement opened against NL for non-communication of complete transposition.
-- **Latest act:** **Letter of formal notice, 30 Jan 2026** (package INF/26/115) — [details](docs/infringement.md) · [press corner](https://ec.europa.eu/commission/presscorner/detail/en/inf_26_115)
-- **Owner:** DG JUST / DG FISMA (consumer-credit file).
-- **Position:** NL (one of 23 Member States) failed to communicate complete transposition by 20 Nov 2025.
-- **Next:** Possible **reasoned opinion** if the 2-month response (from 30 Jan 2026) is unsatisfactory.
+- **Stage:** **Bill 36924 is in written preparation in the Eerste Kamer.** The Tweede Kamer adopted it on 6 October 2026; only FVD voted against.
+- **Latest act:** [Second report (36924, D)](https://www.eerstekamer.nl/behandeling/20261218/tweede_verslag), 18 December 2026, with new questions from VVD, ChristenUnie and CDA — [pipeline](docs/transposition/nl-pipeline.md).
+- **Owner:** Minister van Financiën Eelco Heinen, with the Staatssecretaris van Justitie en Veiligheid; in the Eerste Kamer the commissie voor Financiën.
+- **Position:** The government keeps to the bill as adopted: a minimum age above 18 is "niet proportioneel", and no extra measures on factoring for now. The Eerste Kamer asks about telecom, verification of income and early supervision.
+- **Next:** Reply of the government, preferably by 22 January 2027. No plenary date set.
 
-### B. Netherlands transposition
+### Netherlands — Implementatiebesluit and Implementatieregeling
 
-#### Regering / Ministerie van Financiën — owner of the bill + AMvB
-- **Stage:** Bill defended at the wetgevingsoverleg (28 Sep 2026) and **adopted by the Tweede Kamer (6 Oct 2026)**; now before the Eerste Kamer.
-- **Latest act:** Tweede Kamer plenary adoption of the bill (**6 Oct 2026**) — [pipeline](docs/transposition/nl-pipeline.md) · [EK dossier](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene)
-- **Owner:** Minister van Financiën **E. (Eelco) Heinen**; co-signed by the Staatssecretaris van J&V.
-- **Position:** Brings BNPL / cards / overdrafts under the Wft; new arts 4:34a/4:34b Wft; deferred-debit cards +6 months. Acknowledges the missed deadline (complexity + many Member-State options).
-- **Next:** Defended the bill at the **wetgevingsoverleg 28 Sep 2026** (held; verslag 36924-28 published 9 Dec 2026); next is the TK vote.
-
-#### Tweede Kamer
-- **Stage:** **Aangenomen** — plenaire stemming **6 Oct 2026** (behandeling complete).
-- **Latest act:** **Plenary adoption of the bill, 6 Oct 2026** (15:00 stemmingen; after the wetgevingsoverleg of 28 Sep 2026). Two moties were voted the same day — motie-Hoogeveen (invoking the art 2(5) exemption of the directive) and motie-Bushoff (nationally evaluating the directive's exemptions); outcomes not yet in the OData feed — [pipeline](docs/transposition/nl-pipeline.md) · [EK dossier](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene)
-- **Owner:** Vaste commissie voor Financiën.
-- **Position:** Committee questions issued (technische briefing 12 May; inbreng 19 May), answered by the nota 23 Jun; rondetafelgesprek (committee hearing) held 25 Jun 2026 (*Uitgevoerd*).
-- **Next:** **Wetgevingsoverleg held 28 Sep 2026** (legislative debate; written record **verslag 36924-28** published 9 Dec 2026), then plenary vote.
-
-#### Eerste Kamer
-- **Stage:** Schriftelijke voorbereiding (in behandeling since the TK adoption of 6 Oct 2026).
-- **Latest act:** Bill referred after the Tweede Kamer adoption (6 Oct 2026) — [EK dossier](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene)
-- **Owner:** Commissie voor Financiën (FIN).
-- **Position:** — (no EK documents published yet).
-- **Next:** **Commissie FIN bespreekt de procedure 13 Oct 2026**, then written preparation / plenary.
-
-#### Implementatiebesluit (AMvB)
-- **Stage:** At the **Raad van State** for advies (adviesaanvraag aanhangig **16 Oct 2026**); intended to enter into force together with the wet.
-- **Latest act:** **Adviesaanvraag aanhangig bij de Raad van State 16 Oct 2026** (Voortgang advanced from *Voorbereiding*; advies not yet issued) — internetconsultatie had closed 2 Feb 2026 — [AMvB digest](docs/transposition/implementatiebesluit.md) · [wetgevingskalender WGK026387](https://wetgevingskalender.overheid.nl/Regeling/WGK026387)
+- **Stage:** **Neither is adopted.** The decree is past the Raad van State; the regulation is past consultation.
+- **Latest act:** [Advice W06.26.00347/III](https://www.raadvanstate.nl/adviezen/@161554/w06-26-00347-iii/), adopted 9 December 2026 — [digest](docs/transposition/implementatiebesluit.md). Consultation on the regulation closed on 5 October 2026.
 - **Owner:** Ministerie van Financiën.
-- **Position:** Open-norm creditworthiness; removes the €1,000 verification & €250 BKR thresholds; late-payment fee cap; four new advertising prohibitions.
-- **Next:** RvS advies uitgebracht → nader rapport → Staatsblad publication.
+- **Position:** The Raad van State wants the three rights on human intervention copied in full, and the note to address the missed deadlines. For credit up to €100 a check of the BKR and guardianship registers is enough.
+- **Next:** Government response (nader rapport), then the Staatsblad (decree) and Staatscourant (regulation). No date set.
 
-#### AFM — supervisor
-- **Stage:** Preparing supervision; accepting early licence applications and publishing CCDII conduct expectations ahead of 20 Nov 2026.
-- **Latest act:** **Scope interpretation "gangbare betaal- en facturatievormen" published 20 Nov 2026** (annex to the minister's 23 Nov 2026 toezeggingen letter) — a stappenplan on when *uitstel van betaling* is credit: continuous-service carve-out (art 3(3) CCD2) with an economic-substance test; **platforms always in scope** (BW 7:57(1)(ab)); the **≤50-day** exception for physical shops + small/medium online vs a stricter **≤14-day** tier (no claim sale) for large online non-platform suppliers; **factoring vs third-party BNPL** boundary. Earlier (Jul 2026) it refreshed both CCDII sector pages — Wft licensing/registration hooks (art 2:60/2:81/2:80) + an intermediary-registration facility, and sharpened the proportionele invulling for short-term credit — [AFM context](docs/transposition/supervision-afm.md#afm-scope-interpretation-of-uitstel-van-betaling-20-nov-2026) · [AFM CCDII page](https://www.afm.nl/nl-nl/sector/kredietaanbieders/herziene-richtlijn-consumentenkrediet-ccdii)
-- **Owner:** AFM (conduct supervisor).
-- **Position:** Supports lowering the €250 BKR threshold and statutory age verification; treats creditworthiness as an open norm to be specified via sector methodology; licences cannot be granted before the rules are finalised.
-- **Next:** Apply a post-inwerkingtreding **coulanceperiode** (weighted by foreseeability — no full postponement; detailed in the AFM Agenda 2027, Jan 2027); process licence applications ahead of the entry into force now expected **begin 2027**.
+### AFM — supervisor
+
+- **Stage:** **Accepts licence applications, cannot grant a licence yet.**
+- **Latest act:** [Interpretation of when deferred payment is credit](https://www.afm.nl/nl-nl/sector/actueel/2026/nov/sb-interpretatie-uitgesteld-betalen), 17 November 2026 — [digest](docs/transposition/supervision-afm.md#afm-scope-interpretation-of-uitstel-van-betaling-20-nov-2026).
+- **Owner:** Autoriteit Financiële Markten, conduct supervisor.
+- **Position:** No full postponement of supervision. The AFM weighs how far a rule could be foreseen and first considers informal enforcement where that fits.
+- **Next:** AFM Agenda 2027, due January 2027.
+
+### Advisory bodies & Member States
+
+| Body | Latest act (date) | Position |
+|---|---|---|
+| Raad van State, on the bill | Advice W06.25.00331/III (1 April 2026) | Led to a different legal basis for the ban on credit to minors — [minors](docs/provisions/minors-ban.md) |
+| Raad van State, on the decree | Advice W06.26.00347/III (9 December 2026) | Adjust before adoption: human intervention, missed deadlines — [advice](docs/transposition/implementatiebesluit.md#advice-of-the-raad-van-state) |
+| Member States | Notified measures (count of 9 July 2026) | 15 of 27 had notified at least one measure; 23 received a letter — [positions](docs/member-state-positions.md) |
 
 ## Next milestones to watch
 
-<!-- KEEP THIS HEADING VERBATIM — the register-document / resolve-tracker-issue skills route new milestones here. -->
+- [ ] **22 January 2027** — government reply to the second report of the Eerste Kamer (preferred date).
+- [ ] **January 2027** — AFM Agenda 2027, with the approach to supervision in the first months.
+- [ ] **Eerste Kamer, plenary debate and vote** on bill 36924 (no date set).
+- [ ] **Implementatiebesluit** — nader rapport and publication in the Staatsblad (no date set).
+- [ ] **Implementatieregeling** — publication in the Staatscourant (no date set).
+- [ ] **Act in the Staatsblad, with the royal decree on entry into force** — expected early 2027.
+- [ ] **Deferred-debit cards** — in scope six months after the act enters into force.
+- [ ] **European Commission** — reasoned opinion or closure of the infringement procedure (no date set).
+- [ ] **First Dutch measure** in the EUR-Lex list of national measures (NIM).
 
-- [x] **Nota naar aanleiding van het verslag** (36924-8) — published 23 Jun 2026.
-- [x] **Rondetafelgesprek (committee hearing) 25 Jun 2026** + procedurevergadering Financiën 18 Jun → committee scrutiny (both *Uitgevoerd*).
-- [x] **Wetgevingsoverleg 28 Sep 2026** (legislative debate) — held; official **verslag (36924-28)** published 9 Dec 2026.
-- [ ] **Tweede Kamer plenary vote** (not yet scheduled) → status: "Adopted by TK".
-- [ ] **Eerste Kamer** referral, then vote → status: "EK voorbereiding" / "Adopted".
-- [ ] **Staatsblad** publication of the wet + inwerkingtredingsbesluit → "Published / awaiting entry into force".
-- [ ] **Implementatiebesluit (AMvB) — RvS advies uitgebracht** → nader rapport (adviesaanvraag aanhangig 16 Oct 2026) → "AMvB through the Raad van State".
-- [ ] **Implementatiebesluit (AMvB)** finalised / published in the Staatsblad → "AMvB finalised".
-- [ ] **Answers (Aanhangsel) to the pending BNPL Kamervragen** — kv-1256205 (Hamstra, 26 Jun) and kv-1264230 (Bolhuis, 28 Jul; vraag 6 = BNPL via social media) → the government's substantive position on BNPL-driven youth debt.
-- [x] **AFM scope interpretation** ("gangbare betaal- en facturatievormen") — published 20 Nov 2026 (stappenplan on when *uitstel van betaling* is credit) — [supervision](docs/transposition/supervision-afm.md#afm-scope-interpretation-of-uitstel-van-betaling-20-nov-2026).
-- [ ] EU: a **reasoned opinion** or escalation after the 30 Jan 2026 letter of formal notice → "EU infringement escalated".
-- [ ] **NL NIM measure count 0 → ≥1** on the [EUR-Lex NIM page](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32023L2225) — the first communicated Dutch transposition measure begins to close the underlying breach (as of **9 Jul 2026: NL still 0**; 15 of 27 MS have communicated ≥1 — [infringement](docs/infringement.md)).
-- [ ] **Entry into force now expected begin 2027** (the 20 Nov 2026 application-date target was missed — min. Fin. brief 23 Nov 2026), with a separate 6-month-later switch-on for deferred-debit cards; AFM applies an enforcement coulanceperiode in the interim.
+Resolved milestones are in [`TIMELINE.md`](TIMELINE.md) and [`docs/triage/`](docs/triage/).
 
 ## What changed in the latest text vs earlier reporting
 
-<!-- Directive adaptation: three lanes are current NL/CCD1 law → CCD2 directive → Dutch bill (36924/AMvB).
-     This is the high-salience headline subset; the full chapter-grouped table is in docs/what-changed.md.
-     Heading kept generic (reporting-standard.md) so it survives a new bill text. -->
-
-Each row traces **current NL/CCD1 law → CCD2 (Directive (EU) 2023/2225) → Dutch implementation (36924/AMvB)**.
-This is the **headline subset**; the full provision-by-provision table (25 provisions, by directive chapter)
-is in [`docs/what-changed.md`](docs/what-changed.md). Positions: [`data/positions.csv`](data/positions.csv).
+Headline rows only. Dutch text: the bill as adopted by the Tweede Kamer (36924, A).
 
 | Provision | Current law → CCD2 directive | Dutch implementation (36924 / AMvB) |
 |---|---|---|
-| [**Scope & thresholds**](docs/provisions/scope-bnpl-cards-overdraft.md) | *CCD1:* €200–€75,000 band; BNPL/short-term credit largely out. **CCD2:** €200 floor abolished, ceiling €100,000; BNPL, cards, authorised overdrafts in scope | "Uitstel van betaling" added to credit (Wft 1:1); BNPL/cards/overdrafts need an AFM licence; narrow ≤50-day BNPL exception ([new Wft 1:20](extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-20)) |
-| [**Creditworthiness**](docs/provisions/creditworthiness.md) | *Current:* Wft 4:34 assessment. **CCD2:** "necessary and proportionate"; bans social-network & special-category data | Wft 4:34 recast; **new [Wft 4:34a](extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34a)** bans social-network/special-category data in the test |
-| [**Ban on credit to minors**](docs/provisions/minors-ban.md) | *Current:* none specific. **CCD2:** Member-State option (art 6 age differentiation) | **New [Wft 4:34b](extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34b)** public-law ban + age verification; **BW 7:75(4)** makes agreements with minors *voidable* |
-| [**Caps on rate / APR / total cost**](docs/provisions/cost-caps.md) | *Current:* maximale kredietvergoeding (national choice). **CCD2 (art 31):** mandatory measures against excessive cost — "such as caps" | Largely **pre-existing**: the [maximale kredietvergoeding](extracts/transposition-nl/amvb_implementatiebesluit.md#besluit-kredietvergoeding) (Besluit kredietvergoeding, BW 7:76); reported to the Commission |
-| [**Advertising & standard information**](docs/provisions/advertising.md) | *Current:* general standard-information rules. **CCD2 (arts 7–8):** misleading-ad ban; standard information | [BW 7:59](extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-59) recast ("lenen kost geld" warning); **four new BGfo prohibitions** (AMvB) |
-| [**Arrears & forbearance**](docs/provisions/arrears-forbearance.md) | *Current:* Wft 4:35a + BW 70a/128aa. **CCD2 (arts 35–36):** forbearance; debt-advisory referral | New **[Wft 4:35b](extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-35b)** (early detection + referral) and **BW 7:68a** (referral duty) |
-| [**Ban on unsolicited credit**](docs/provisions/unsolicited-credit-ban.md) | *Current:* no general ban. **CCD2 (art 17):** no credit without prior request + explicit agreement | **[BW 7:58a(1)](extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-58a)** (only at the consumer's request) + Wft 4:34c borging duty |
-| [**Deferred-debit cards**](docs/provisions/deferred-debit-cards.md) | *Current:* out of scope. **CCD2:** Member-State option to exempt | NL applies the rules but **6 months later** ([inwerkingtreding](extracts/transposition-nl/36924_slotbepalingen.md#inwerkingtreding)) |
+| [**Scope & thresholds**](docs/provisions/scope-bnpl-cards-overdraft.md) | *CCD1:* €200 to €75,000. **CCD2:** no lower limit, ceiling €100,000; deferred payment, cards and authorised overdrafts in scope | Deferred payment is credit ([Wft 1:1](extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-1)). Free deferral by the supplier is exempt: 50 days for shops and SMEs, 14 days for large online suppliers, never for platforms ([BW 7:58](extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-58)) |
+| [**Creditworthiness**](docs/provisions/creditworthiness.md) | *Current:* Wft 4:34. **CCD2:** "necessary and proportionate"; no social-network or special-category data | [Wft 4:34](extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34) recast, credit history alone is not enough; [Wft 4:34a](extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34a) bans the data, also for intermediaries |
+| [**Ban on credit to minors**](docs/provisions/minors-ban.md) | *Current:* no specific ban. **CCD2:** Member-State option (art 6) | Ban on deferred payment and duty to verify age ([Wft 4:34b](extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34b)); private-law counterpart in [BW 7:75(4)](extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-75) |
+| [**Caps on rate / APR / total cost**](docs/provisions/cost-caps.md) | *Current:* maximum credit charge. **CCD2 (art 31):** measures against excessive cost required | Existing [maximum credit charge](extracts/transposition-nl/amvb_implementatiebesluit.md#besluit-kredietvergoeding) stays (BW 7:76); the decree adds a cap on late-payment costs |
+| [**Advertising & standard information**](docs/provisions/advertising.md) | *Current:* general rules. **CCD2 (arts 7–8):** no misleading advertising; standard information | Warning that borrowing costs money ([BW 7:59](extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-59)); four prohibitions in the decree |
+| [**Arrears & forbearance**](docs/provisions/arrears-forbearance.md) | *Current:* Wft 4:35a. **CCD2 (arts 35–36):** forbearance; referral to debt advice | Early detection and referral ([Wft 4:35b](extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-35b), [BW 7:68a](extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-68a)) |
+| [**Ban on unsolicited credit**](docs/provisions/unsolicited-credit-ban.md) | *Current:* no general ban. **CCD2 (art 17):** prior request and explicit agreement | Only at the consumer's request ([BW 7:58a](extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-58a)); lenders and intermediaries must safeguard it ([Wft 4:34c](extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34c)) |
+| [**Deferred-debit cards**](docs/provisions/deferred-debit-cards.md) | *Current:* outside the rules. **CCD2:** Member States may exempt | No exemption; in scope six months after entry into force ([Wft 1:20(4)](extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-20)) |
 
-**Full diff** (all 25 provisions, by chapter, deep-linked to the operative text): [`docs/what-changed.md`](docs/what-changed.md).
+**Full diff** (all 25 provisions, by chapter): [`docs/what-changed.md`](docs/what-changed.md).

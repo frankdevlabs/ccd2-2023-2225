@@ -82,6 +82,11 @@ transposition:
     ketenid: "WGK026387"
     wetgevingskalender: "https://wetgevingskalender.overheid.nl/Regeling/WGK026387"
     consultation: "2025-12-22 .. 2026-02-02"
+  regeling:
+    title: "Implementatieregeling herziene richtlijn consumentenkrediet (ministeriële regeling)"
+    ketenid: "WGK029278"
+    wetgevingskalender: "https://wetgevingskalender.overheid.nl/Regeling/WGK029278"
+    consultation: "2026-09-07 .. 2026-10-05"
   supervisor: "AFM (Autoriteit Financiële Markten)"
 
 # --- The live tracking: EU enforcement --------------------------------------
@@ -158,7 +163,7 @@ watchlist:
       label: "Eerste Kamer — dossier 36924"
       url: "https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene"
       affects: [STATUS.md, TIMELINE.md, docs/transposition/nl-pipeline.md]
-      notes: "Currently 'in behandeling bij de Tweede Kamer'. Watch for EK referral after a TK vote. Bot-sensitive host."
+      notes: "Bill in written preparation since the TK vote of 6 Oct 2026. Watch for the government reply to the second report (D), a plenary date and the vote. Bot-sensitive host."
     T1-04:
       tier: T1
       kind: institutional

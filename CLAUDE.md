@@ -35,7 +35,7 @@ template:
 |---|---|
 | `extracts/commission/` — base text (the diff baseline) | **`extracts/directive/`** — the adopted Directive (EU) 2023/2225 (the baseline) |
 | `extracts/council/` — versioned Council compromise texts | **`extracts/transposition-nl/`** — the Dutch implementing text (Wft / BW amendments), versioned across bill stages (now: 36924, A as adopted by the Tweede Kamer → Staatsblad) |
-| STATUS "Where each institution stands" — Commission proposer + Council/Parliament co-legislators | STATUS **two blocks**: (A) *EU instrument* — directive status + Commission-as-enforcer (infringement); (B) *Netherlands transposition* — Regering/MinFin · Tweede Kamer · Eerste Kamer · Implementatiebesluit (AMvB) · AFM |
+| STATUS "Where each institution stands" — Commission proposer + Council/Parliament co-legislators | STATUS blocks by actor: European Commission (enforcer) · Netherlands, government and parliament · Implementatiebesluit and Implementatieregeling · AFM; then a table for advisory bodies and Member States |
 | `docs/instruments/` — laws the regulation amends | CCD1 (repealed) + the **national** laws the transposition amends (Wft, BW Boek 7, Wet handhaving consumentenbescherming, Overgangswet NBW) |
 
 The five-field per-actor skeleton (**Stage · Latest act · Owner · Position · Next**) is unchanged — it
@@ -75,7 +75,8 @@ both are listed in [`tracker.yaml`](tracker.yaml) (`extract_slices`). Directive 
   hashes the watched sources T1-*/T2-*). "Do not edit by hand." `STATUS.md`'s **As of** = its `last_run`.
 - **`data/positions.csv`** backs the provision comparison (columns: directive requirement vs NL
   implementation); keep it in sync with `docs/provisions/*` and `docs/what-changed.md`.
-- **`STATUS.md`** is the one-screen current snapshot (format spec: `docs/reporting-standard.md`);
+- **`STATUS.md`** is the one-screen current snapshot. `docs/reporting-standard.md` is the spec for it and for all pages in
+  `docs/`: current state first, **replace a field instead of appending to it**, history to `TIMELINE.md`;
   **`TIMELINE.md`** is the full sourced chronology; **`docs/what-changed.md`** is the authority on what
   CCD2 changes vs current Dutch/CCD1 law.
 
@@ -87,7 +88,8 @@ the final Implementatiebesluit in the Staatsblad):
 1. **Register the document** with the `register-document` skill — it appends to `data/documents.yaml` and
    renders `sources/README.md`.
 2. **Update the pipeline** — `docs/transposition/nl-pipeline.md` stage table, `STATUS.md` (NL block +
-   dashboard), `TIMELINE.md`.
+   dashboard + milestones), `TIMELINE.md`. The table "Where each update lands" in `docs/reporting-standard.md` lists
+   the pages per kind of news.
 3. **If the operative text changed** (a nota van wijziging or the enacted text), add/update the matching
    slice files under `extracts/transposition-nl/` so `git diff` against the prior version shows what moved,
    and refresh the affected `docs/provisions/*` and `data/positions.csv` rows.

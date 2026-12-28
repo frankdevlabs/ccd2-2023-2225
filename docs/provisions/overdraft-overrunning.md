@@ -1,11 +1,19 @@
 # Overdraft facilities & overrunning
 
-> **Directive:** CCD2 **Arts 24–25** —
-> [`overdraft-withdrawal-repayment.md#article-24`](../../extracts/directive/overdraft-withdrawal-repayment.md#article-24).
-> **Dutch implementation:** **BW 7:63** (overdraft) ([`#bw-7-63`](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-63))
-> + **BW 7:70** (overrunning) ([`#bw-7-70`](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-70)).
+**Tracked because:** overdrafts get stronger protection when the limit is cut.
 
-## What CCD2 requires
+## Where it stands
+
+**Not yet Dutch law.** The rule is in bill 36924, adopted by the Tweede Kamer on 6 October 2026 and pending in the Eerste Kamer ([pipeline](../transposition/nl-pipeline.md)).
+
+## Current law
+
+BW 7:63 (overdraft) and 7:70 (overrunning).
+
+## What the directive requires
+
+Text: [art 24](../../extracts/directive/overdraft-withdrawal-repayment.md#article-24)
+
 - **Art 24 (authorised overdraft):** at least **monthly statements**; advance notice of rate/charge
   increases; **30 days' notice** of any reduction/cancellation; and, before enforcement, the right to repay
   the drawn amount in **12 equal monthly instalments**.
@@ -14,16 +22,15 @@
   **offer advice and refer to debt-advisory services**; 30-day notice and the 12-instalment repayment right
   apply as for overdrafts.
 
-## How the Netherlands implements it
-- **BW 7:63** (overdraft): "regelmatig" becomes **"ten minste maandelijks"**; advance "geruime tijd"
-  notice; new leden 4–5 add the **30-day notice** and **12-instalment** repayment right on reduction or
-  cancellation.
-- **BW 7:70** (overrunning): aligns the cross-reference to **Art 25** of the directive, adds the repayment
-  date to the information set, and adds leden 3–5: **offer advice / refer to debt-advisory services**,
-  30-day notice and the 12-instalment repayment right.
+## Dutch implementation
 
-## Sourcing
-Voorstel van wet + MvT (36924-2/3).
+- **Overdraft** ([BW 7:63](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-63)): statement at least monthly, 30 days' notice before the limit is reduced or ended, right to repay in 12 equal monthly instalments.
+- **Overrunning** ([BW 7:70](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-70)): on regular overrunning the bank offers advice and refers to debt advice. The same notice and instalments apply.
+- Both also apply to open-end agreements that exist when the act enters into force ([transitional rules](harmonisation-penalties-transitional.md)).
+
+## Open questions
+
+- None known.
 
 Related: [open-end & early repayment](openend-early-repayment.md) ·
 [arrears & forbearance](arrears-forbearance.md).

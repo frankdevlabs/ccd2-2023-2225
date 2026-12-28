@@ -1,11 +1,19 @@
 # Tying & bundling; inferred agreement
 
-> **Directive:** CCD2 **Arts 14–15** —
-> [`tying-advisory-unsolicited.md#article-14`](../../extracts/directive/tying-advisory-unsolicited.md#article-14).
-> **Dutch implementation:** new **BW 7:60a / 7:60b** ([`#bw-7-60a`](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-60a))
-> + the affirmative-consent rule in **BW 7:58a** ([`#bw-7-58a`](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-58a)).
+**Tracked because:** a consumer may not be forced to buy other products with a credit.
 
-## What CCD2 requires
+## Where it stands
+
+**Not yet Dutch law.** The rule is in bill 36924, adopted by the Tweede Kamer on 6 October 2026 and pending in the Eerste Kamer ([pipeline](../transposition/nl-pipeline.md)).
+
+## Current law
+
+Limited rules on combining products.
+
+## What the directive requires
+
+Text: [art 14](../../extracts/directive/tying-advisory-unsolicited.md#article-14)
+
 - **Bundling allowed, tying prohibited** (Art 14(1)). A creditor may still require a payment/savings
   account, but only for the four listed purposes (repay/service the credit, pool resources, additional
   security) (Art 14(2)).
@@ -16,16 +24,15 @@
 - **No inferred agreement** through default options / pre-ticked boxes; consent needs an unambiguous
   affirmative act (Art 15).
 
-## How the Netherlands implements it
-- **New BW 7:60a** transposes Art 14: koppelverkoop verboden, gebundelde verkoop toegestaan; the
-  payment/savings-account carve-out; equivalent-insurance acceptance; the three-day insurance comparison
-  window.
-- **New BW 7:60b** sets the oncological-data limit at a Member-State-chosen **10 years** after full
-  remission (and in any case 15 years after treatment ends).
-- **BW 7:58a(2)–(3)** require express consent and bar consent inferred from pre-ticked default options.
+## Dutch implementation
 
-## Sourcing
-Voorstel van wet + MvT (36924-2/3). Verify the oncological-data period against the enacted text.
+- **Tying is banned**, bundling is allowed. Exceptions for an account and for insurance. Equivalent insurance from another provider must be accepted, with three days to compare ([BW 7:60a](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-60a)).
+- **Oncological data** may not be used for insurance later than 10 years after full remission, and in any case 15 years after treatment ([BW 7:60b](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-60b)).
+- **No consent through pre-ticked options** ([BW 7:58a](../../extracts/transposition-nl/36924_artikel-II-bw7.md#bw-7-58a)).
+
+## Open questions
+
+- None known.
 
 Related: [advisory services](advisory-services.md) · [pre-contractual information](precontractual.md) ·
 [unsolicited-credit ban](unsolicited-credit-ban.md).

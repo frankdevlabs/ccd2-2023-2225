@@ -1,23 +1,32 @@
 # Knowledge & competence requirements for staff
 
-> **Directive:** CCD2 **Art 33** —
-> [`apr-conduct.md#article-33`](../../extracts/directive/apr-conduct.md#article-33).
-> **Dutch implementation:** the Wft / BGfo **vakbekwaamheid** regime
-> ([`36924_artikel-I-wft.md`](../../extracts/transposition-nl/36924_artikel-I-wft.md)).
+**Tracked because:** staff must know the product and the consumer's rights.
 
-## What CCD2 requires
+## Where it stands
+
+**Mostly existing Dutch law.** Bill 36924 brings the new forms of credit under it once it enters into force ([pipeline](../transposition/nl-pipeline.md)).
+
+## Current law
+
+Professional competence under Wft 4:9 and the BGfo.
+
+## What the directive requires
+
+Text: [art 33](../../extracts/directive/apr-conduct.md#article-33)
+
 - Creditors and intermediaries must ensure staff **possess and keep up to date an appropriate level of
   knowledge and competence** for manufacturing, offering and granting credit, intermediation and advice,
   including on consumer rights and any ancillary services (Art 33(1)).
 - Member States must set **minimum knowledge and competence requirements** and ensure the competent
   authority supervises compliance (Art 33(2)–(3)).
 
-## How the Netherlands implements it
-- Delivered through the existing **Wft vakbekwaamheid** framework (BGfo Deel vakbekwaamheid / Wft 4:9),
-  with AFM as supervisor; the bill brings the newly in-scope credit providers within it.
-- NL detail here is lighter than the headline provisions — expand from the MvT (36924-3) as needed.
+## Dutch implementation
 
-## Sourcing
-MvT (36924-3). Verify against the existing Wft 4:9 + BGfo vakbekwaamheid provisions.
+- The new forms of credit fall under the existing rules.
+- The draft [ministerial regulation](../transposition/implementatiebesluit.md#regeling) exempts side-activity intermediaries from part of the conduct rules, but keeps the staff-competence rule (Wft 4:9(2)).
+
+## Open questions
+
+- The regulation is not adopted.
 
 Related: [conduct of business](conduct-of-business.md) · [advisory services](advisory-services.md).
