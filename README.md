@@ -6,25 +6,16 @@ consumentenkrediet, Kamerstuk **36924**, + the Implementatiebesluit AMvB). Stran
 BNPL / credit cards / authorised overdrafts brought into scope, the creditworthiness test recast, a ban
 on credit to minors, and tighter advertising rules.
 
-> **Built from the EU legislative-tracker template.** The file this repo follows is set once in
-> [`tracker.yaml`](tracker.yaml); `python3 bootstrap.py` fills the identity tokens in this README,
-> `CLAUDE.md` and `STATUS.md`.
+**The directive applies since 20 November 2026, but the Dutch act is not in force.** The Tweede Kamer adopted bill
+36924 on 6 October 2026; the Eerste Kamer is still in written preparation. The minister expects entry into force
+in early 2027. Full snapshot: **[`STATUS.md`](STATUS.md)**.
+
+> **Scope.** Only **CCD2 / Directive (EU) 2023/2225** and its Dutch transposition. Not Directive 2008/48/EC (CCD1),
+> repealed since 20 November 2026, and not the adjacent Dutch files (NPL Implementatiewet kredietservicers en
+> kredietkopers; Wetsvoorstel kredietregistratie WGK025409). See [`tracker.yaml`](tracker.yaml).
 >
-> **First directive in the family.** The template is shaped for a *regulation* in the Ordinary
-> Legislative Procedure. CCD2's EU process is already **finished** (adopted 18 Oct 2023, in force 19
-> Nov 2023), so this repo inverts the model: the **adopted directive is the base text** and the
-> **Dutch implementing instruments are the versioned layer**. The live tracking is national
-> transposition + EU infringement. See [`CLAUDE.md`](CLAUDE.md) → *Directive adaptation*.
-
-> **Scope.** This repo tracks **CCD2 / Directive (EU) 2023/2225** and its NL transposition **only**. It
-> is **not** `Directive 2008/48/EC (CCD1)` — the predecessor CCD2 repeals from 20 Nov 2026 — nor the
-> adjacent NL files (NPL Implementatiewet kredietservicers en kredietkopers; Wetsvoorstel
-> kredietregistratie WGK025409). See [`tracker.yaml`](tracker.yaml) (`file_id` vs `keep_apart`).
-
-**Current status (high level):** see the full snapshot in **[`STATUS.md`](STATUS.md)**. As of the last update: NL
-**missed** the 20 Nov 2025 transposition deadline; the Commission sent a **letter of formal notice** on
-30 Jan 2026; bill 36924 is in Tweede Kamer written preparation (verslag 36924-6, 21 May 2026); the AMvB
-has been consulted but not finalised; application date 20 Nov 2026.
+> The adopted directive is the base text; the Dutch instruments are the versioned layer. Built from the EU
+> legislative-tracker template, see [`CLAUDE.md`](CLAUDE.md).
 
 ---
 
@@ -44,9 +35,9 @@ The repo deliberately separates three layers so that links stay stable over time
 - **[`TIMELINE.md`](TIMELINE.md)** — full chronology, every entry linked to a source.
 - **[`docs/summary.md`](docs/summary.md)** — the plain-language summary.
 - **[`docs/directive.md`](docs/directive.md)** — digest of the adopted CCD2 (identification, key dates, scope).
-- **[`docs/transposition/nl-pipeline.md`](docs/transposition/nl-pipeline.md)** — the NL parliamentary pipeline (bill 36924).
-- **[`docs/transposition/implementatiebesluit.md`](docs/transposition/implementatiebesluit.md)** — the AMvB (BGfo / Besluit kredietvergoeding).
-- **[`docs/transposition/supervision-afm.md`](docs/transposition/supervision-afm.md)** — AFM as supervisor, BNPL market context.
+- **[`docs/transposition/nl-pipeline.md`](docs/transposition/nl-pipeline.md)** — the Dutch parliamentary pipeline (bill 36924).
+- **[`docs/transposition/implementatiebesluit.md`](docs/transposition/implementatiebesluit.md)** — the decree (AMvB) and the ministerial regulation.
+- **[`docs/transposition/supervision-afm.md`](docs/transposition/supervision-afm.md)** — AFM as supervisor, scope interpretation, BNPL market.
 - **[`docs/infringement.md`](docs/infringement.md)** — EU enforcement (letter of formal notice).
 - **[`docs/fault-lines.md`](docs/fault-lines.md)** — the contested issues.
 - **[`docs/stakeholders.md`](docs/stakeholders.md)** — sector / industry / NGO positions.
@@ -65,7 +56,7 @@ The repo deliberately separates three layers so that links stay stable over time
    paths survive renames, forks and a move to a private mirror.
 2. **Deep-link into extracts, not PDFs.** GitHub's PDF viewer does not support reliable `#page=`
    anchors, so to point at a specific article use the markdown extract's heading anchor, e.g.
-   `extracts/directive/scope-art2.md#article-2` or `extracts/transposition-nl/36924_creditworthiness.md#wft-4-34a`.
+   `extracts/directive/general-provisions.md#article-2` or `extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34a`.
 3. **Source documents are committed in `sources/`.** The register records the document number, the
    authoritative URL, and any national-parliament record or mirror so provenance stays traceable. See
    [`NOTICE`](NOTICE) §2. The markdown extracts remain the *linkable* working copies.
