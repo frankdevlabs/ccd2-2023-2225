@@ -55,13 +55,14 @@
 | 2026-09-22 | **Brief regering — reactie op het verzoek van de rapporteurs** (minister van Financiën; 2026D45354 + beslisnota 2026D45356) | [TK download](https://www.tweedekamer.nl/downloads/document?id=2026D45354) · [pipeline](docs/transposition/nl-pipeline.md) |
 | 2026-09-23 | **Nota van wijziging (36924-9)** — government amendment (A–G): extends the creditworthiness data-ban (4:34a) & 4:34c to brokers; new Wft 2:81 registration for large goederenkrediet-brokers; new cross-border art 1:16a; continuous-service exception added to the credit definition limb (a) | [TK download](https://www.tweedekamer.nl/downloads/document?id=2026D44483) · [pipeline](docs/transposition/nl-pipeline.md) · [triage](docs/triage/2026-09-24-issue-35.md) |
 | 2026-09-24 | **Amendement-Flach (36924-10)** on the leeftijdsgrens voor het verkrijgen van krediet — tabled (2026D45939); fate to be decided at/after the WGO | [TK dossier](https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?qry=wetsvoorstel%3A36924&cfg=wetsvoorsteldetails) · [pipeline](docs/transposition/nl-pipeline.md) |
+| 2026-09-28 | **Wetgevingsoverleg held** (10:00–16:30) — committee legislative debate on the bill — *Uitgevoerd* (TK Activiteit feed); ongecorrigeerd [stenogram](https://www.tweedekamer.nl/downloads/document?id=2026D46946) | [TK dossier](https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?qry=wetsvoorstel%3A36924&cfg=wetsvoorsteldetails) · [pipeline](docs/transposition/nl-pipeline.md) |
+| 2026-09-28 | **Two moties tabled** at the WGO — **36924-14** (lid Hoogeveen: alsnog de uitzonderingsbepaling van art 2(5) — deferred-debit cards — gebruiken) and **36924-22** (lid Bushoff: de uitzonderingen binnen de richtlijn nationaal evalueren); plenary stemming not yet scheduled | [36924-14](https://www.tweedekamer.nl/downloads/document?id=2026D46773) · [36924-22](https://www.tweedekamer.nl/downloads/document?id=2026D46783) · [pipeline](docs/transposition/nl-pipeline.md) |
 
 ## Expected / forward look (planned, not completed)
 
 | Date | Event | Source |
 |---|---|---|
-| 2026-09-28 | **Wetgevingsoverleg** (10:00) — committee legislative debate on the bill — *Gepland* (TK Activiteit feed; convocatie 2026D35223) | [TK dossier](https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?qry=wetsvoorstel%3A36924&cfg=wetsvoorsteldetails) · [pipeline](docs/transposition/nl-pipeline.md) |
-| — | Tweede Kamer plenary vote | not scheduled |
+| — | Tweede Kamer plenary vote (bill + the two tabled moties) | not scheduled |
 | — | Eerste Kamer referral + vote | not started |
 | — | Staatsblad publication of the wet + the Implementatiebesluit (AMvB) | not done |
 | 2026-11-20 | **Application of CCD2 / target entry into force** of the Dutch act; CCD1 repealed | [EUR-Lex](https://eur-lex.europa.eu/eli/dir/2023/2225/oj) |

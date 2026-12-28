@@ -19,6 +19,7 @@
 ## Status table (parliamentary stages)
 
 | Stage | Date | Status (24 Sep 2026) |
+| Stage | Date | Status (29 Sep 2026) |
 |---|---|---|
 | Internetconsultatie (bill) | 15 Apr – 13 May 2025 | Completed |
 | Ministerraad → Raad van State | 31 Oct 2025 | Completed |
@@ -66,6 +67,23 @@ credit age-limit. Not yet voted; not at the Eerste Kamer; not in the Staatsblad.
 > TK gegevensmagazijn DOCX (DocumentNr 2026D44483). The `extracts/transposition-nl/36924_artikel-I-wft.md`
 > slices (anchors `wft-1-1`, `wft-1-16` (+ new `wft-1-16a`), `wft-1-107`, `wft-2-81`, `wft-4-34a`,
 > `wft-4-34c`) are **pending re-transcription** against this NvW.
+| **Wetgevingsoverleg (WGO)** | **28 Sep 2026** | **Uitgevoerd** |
+| Motie-Hoogeveen (36924-14) — art 2(5) deferred-debit exemption | 28 Sep 2026 | Ingediend (niet gestemd) |
+| Motie-Bushoff (36924-22) — uitzonderingen nationaal evalueren | 28 Sep 2026 | Ingediend (niet gestemd) |
+| Stenogram WGO (ongecorrigeerd, 2026D46946) | 28 Sep 2026 | Published |
+| Plenary vote (TK) — bill + moties | — | Not scheduled |
+| Eerste Kamer referral / vote | — | Not started |
+| Staatsblad publication / inwerkingtreding | — | Not done |
+
+**Current stage:** Tweede Kamer — the **wetgevingsoverleg has been held**. The committee's verslag was issued
+21 May 2026; on 23 Jun 2026 the government published both a reply to a committee request on the
+implementation (36924-7) and — the same day — the **nota naar aanleiding van het verslag (36924-8)**, its
+substantive reply to the verslag. The committee held a **rondetafelgesprek** on 25 Jun 2026 (*Uitgevoerd*),
+and on **28 Sep 2026** held the **wetgevingsoverleg** (10:00–16:30, *Uitgevoerd*, TK Activiteit feed;
+ongecorrigeerd stenogram 2026D46946). Two moties were tabled at the WGO — **36924-14** (lid Hoogeveen: take
+the art 2(5) deferred-debit-card exemption after all) and **36924-22** (lid Bushoff: nationally evaluate the
+directive's exceptions); both are *ingediend, niet gestemd*. The **plenary vote** on the bill and the moties
+is **not yet scheduled**; not at the Eerste Kamer; not in the Staatsblad.
 
 > The nota (DocumentNr 2026D31985) carries a provisional OData Volgnummer -1 / empty Kamerstukdossier link
 > and kst-36924-8 has not yet propagated to officielebekendmakingen.nl as of 29 Jun 2026 — the same lag
