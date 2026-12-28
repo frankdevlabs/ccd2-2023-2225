@@ -1,121 +1,112 @@
-# Reporting standard — the `STATUS.md` snapshot format
+# Reporting standard — how the status pages are written
 
-This is the governing spec for the one-screen status snapshot. It travels with every tracker repo in this
-family (one EU file per repo). `STATUS.md` is the live instance for this file;
-[`STATUS.template.md`](../STATUS.template.md) is the blank copy-target for a new tracker. Keep all three in
-step — change the format here, then mirror it in the template and the live file.
+The spec for [`STATUS.md`](../STATUS.md) and the pages in `docs/`. The trackers in this family share one principle:
+**current state first, history elsewhere**. A reader must be able to see where the file stands in one screen, without
+reading how it got there. [`STATUS.template.md`](../STATUS.template.md) is the blank copy.
 
-The point of standardising is that any reader (or sibling tracker) sees the **same shape**: a dashboard, the
-OLP actors in the same order with the same fields, a forward look, and a latest-text diff. Only the names,
-dates and links differ between files.
+The directive is **adopted**, so this repo uses the **post-adoption profile**: the actors are those who transpose, enforce and
+supervise the rules, not those who negotiated them.
 
-> **Directive adaptation (this repo).** The spec below describes the regulation/OLP shape used across the
-> family. CCD2 is an **adopted directive**, so this repo's `STATUS.md` deviates as follows (see
-> [`CLAUDE.md`](../CLAUDE.md) → *Directive adaptation*):
-> - The dashboard rows are **Instrument · Adopted/in force · Legal base · Transposition deadline ·
->   Application date · EU enforcement · NL status · As of** (not Procedure/Proposal/OLP stage/Latest text).
-> - "Where things stand" uses **two blocks** — *(A) EU instrument* (the directive + Commission-as-enforcer)
->   and *(B) Netherlands transposition* (Regering/MinFin, Tweede Kamer, Eerste Kamer, the AMvB, AFM) — each
->   keeping the same five fields (Stage · Latest act · Owner · Position · Next).
-> - The "What changed" lanes are **current NL/CCD1 law → CCD2 directive → Dutch implementation (36924/AMvB)**;
->   the Commission/Council extract links become [`extracts/directive/`](../extracts/directive/) and
->   [`extracts/transposition-nl/`](../extracts/transposition-nl/).
->
-> The generic spec below is retained as the family reference and the backport baseline.
+## Writing rules
 
-## Fixed section order
+1. **Current state first.** The first sentence of every field, section and page says what is true now.
+2. **One or two sentences per field.** Key fact in bold, then the date, then the links.
+3. **Replace, do not append.** New information overwrites the old. No "update:", no chains of dates, no "previously".
+4. **History has its own place.** The superseded state moves to [`TIMELINE.md`](../TIMELINE.md) or to `## History` at the bottom of the page.
+5. **Remove expectations once they are met or missed.** "Expected in Q3" does not survive Q3.
+6. **Event date, not detection date.** Use the date on the document. The day the tracker noticed it belongs in `docs/triage/`.
+7. **Mark what is not confirmed:** "reported, not confirmed", with the source.
+8. **No provenance stories.** How a document was found or downloaded belongs in the register or in `docs/triage/`.
+9. **Say what is not decided.** "No date set" and "none adopted" are useful facts.
+10. **Plain words, short sentences.** Explain an abbreviation on first use. One fact per bullet.
+11. **Same claim, same words.** The status line in `README.md`, `STATUS.md` and `docs/summary.md` must agree.
 
-1. `# Status snapshot — Directive (EU) 2023/2225 (CCD2)` + the **dashboard table** + the not-legal-advice blockquote
-2. `## One-line status`
-3. `## Where each institution stands` (the OLP actors)
+## What goes where
+
+| Place | Holds |
+|---|---|
+| [`STATUS.md`](../STATUS.md) | Now, in one screen |
+| [`TIMELINE.md`](../TIMELINE.md) | Every dated event, with a source |
+| [`docs/transposition/nl-pipeline.md`](transposition/nl-pipeline.md) | The Dutch bill, step by step, with moties and amendments |
+| [`docs/transposition/implementatiebesluit.md`](transposition/implementatiebesluit.md) | The decree (AMvB) and the ministerial regulation |
+| [`docs/transposition/supervision-afm.md`](transposition/supervision-afm.md) | The AFM: licences, interpretation, expectations, market |
+| [`docs/infringement.md`](infringement.md) | The Commission's procedure and notified national measures |
+| [`docs/stakeholders.md`](stakeholders.md) | Positions of sector, consumer organisations and others |
+| [`docs/provisions/`](provisions/) | One page per tracked change |
+| [`docs/what-changed.md`](what-changed.md) | The full comparison; `STATUS.md` holds the headline rows |
+| [`docs/fault-lines.md`](fault-lines.md) | What is contested, by whom, why it matters |
+| [`docs/triage/`](triage/) | How a tracker finding was judged |
+
+## `STATUS.md`: fixed section order
+
+1. `# Status snapshot — …` with the **dashboard table** and the not-legal-advice note
+2. `## One-line status`: at most three lines, ending with a link to `TIMELINE.md`
+3. `## Where each institution stands`
 4. `## Next milestones to watch`
-5. `## What changed in the latest text vs earlier reporting` (optional; see below)
+5. `## What changed in the latest text vs earlier reporting`
 
-## Dashboard table (top of file)
+**Dashboard.** Six rows: **Instruments** · **Status** · **Legal basis** · **Applies / transposes from** ·
+**Latest live workstream** · **As of**.
 
-Six rows, always: **Procedure** · **Proposal** · **Legal bases** · **OLP stage** · **Latest text** · **As of**.
-It is the at-a-glance answer to "what is this and where is it"; everything below expands it.
+**Institutions.** One block each, in this order, always with the same five fields:
+**European Commission** (enforcer) · **Netherlands, government and parliament** (the act) · **Netherlands, Implementatiebesluit and
+Implementatieregeling** (the lower rules) · **AFM** (supervisor).
 
-## "Where each institution stands" — the OLP skeleton
+- **Stage** — where this actor is now
+- **Latest act** — its newest document or event, with links
+- **Owner** — who is responsible
+- **Position** — its stance in one line
+- **Next** — its next expected step
 
-One block per actor, in procedure order: the **proposer** (Commission), then each **co-legislator** (Council,
-Parliament), then a combined **Advisory bodies & Member States** block. Mark each heading with its role
-(`— proposer` / `— co-legislator`).
+Advisory bodies and Member States follow in a table: `Body | Latest act (date) | Position`.
 
-Every institution block uses the **same five fields, in this order**:
+**Milestones.** Forward-looking only, one line each, date in bold at the start. Remove a line once it has happened and add the event to
+`TIMELINE.md`.
 
-- **Stage** — where this actor is in the procedure (e.g. "working-party stage", "committee referral only").
-- **Latest act** — the newest document or event for this actor, with links (see linking rule).
-- **Owner** — who holds it: DG / Commissioner / Presidency / rapporteur(s).
-- **Position** — one-line substantive stance; link down for detail.
-- **Next** — this actor's next expected step.
+**What changed.** One table with the headline rows: `Provision | Current law → CCD2 directive | Dutch implementation (36924 / AMvB)`.
+Never put a rule that is current law in the column for the new text. Say which version of the Dutch text is described (now: 36924, A).
+Link the provision to its page and the text to its extract.
 
-**Advisory bodies & Member States** is a table instead of five fields: one row per advisory body
-(`Body | Latest act (date) | Position`) and one summary row for Member States linking to
-[`member-state-positions.md`](member-state-positions.md).
+## Provision pages: fixed shape
 
-Link **down**; do not duplicate. The snapshot is the index layer: chronology lives in
-[`TIMELINE.md`](../TIMELINE.md), provision-by-provision positions in [`positions.csv`](../data/positions.csv)
-and [`docs/provisions/`](provisions/), opinion substance in [`docs/advisory/`](advisory/).
+`**Tracked because:**` one sentence → `## Where it stands` → `## Current law` → `## What the directive requires` →
+`## Dutch implementation` → `## Open questions` → `## History` (only if there is any) → `Related:`.
 
-## "Next milestones to watch"
+- Say in `Where it stands` whether the rule is Dutch law yet, and in which text it stands: act, decree or regulation.
+- Keep adopted text, draft text and requests from parliament apart. A motie is a request, not a rule.
+- A claim from a law firm or a stakeholder is marked as such until the primary text confirms it.
 
-A `[ ]` checklist of forward-looking events, dated where possible. Flag any item sourced only via a national
-parliament as "verify against the institution". **Keep this heading verbatim** — the skills route new
-milestones to it by name.
+## Headings and columns that scripts read
 
-## "What changed in the latest text vs earlier reporting"
+Keep these exactly as they are. The deadline radar and the daily tracker look for them.
 
-The myth-buster: a table of provisions that moved between first reporting and the latest operative text, so
-nobody asserts a deleted/moved feature. Keep the **heading generic** (`the latest text`) and name the
-specific version in the intro line — this way the heading and every reference to it survive a new compromise
-text. This table is the **authority on what moved**; it is referenced from [`CLAUDE.md`](../CLAUDE.md) and the
-skills. Omit the whole section only while nothing has diverged from first reporting.
+- `## Next milestones to watch`, with unchecked `- [ ]` items and full dates (`25 February 2027`).
+  Never put a **past** date in an open milestone, not even as provenance: the script reads it as an overdue deadline
+- the dashboard row `| **As of** | **DD Month YYYY** (= …) |`
+- explicit anchors (`<a id="…">`), because other pages link to them
 
-**Columns trace provenance, three lanes:** `Provision | Current law → Commission proposal | Latest
-[co-legislator] text`. The point is to show *which institution changed what* — so always **state the
-current-law baseline AND the proposal separately; never fold a status-quo figure into the "proposal" cell**
-(e.g. GDPR's 72h breach deadline is *current law*, not the Commission's 96h proposal — getting this wrong is
-the classic error this table exists to prevent).
+## Linking
 
-**Two links per row (interactivity).** Link the **provision** cell to its [`docs/provisions/`](provisions/)
-analysis page, and end each substantive cell with a deep link into the operative text — the baseline column
-into [`extracts/directive/`](../extracts/directive/), the implementation column into the matching
-[`extracts/transposition-nl/`](../extracts/transposition-nl/) `#anchor` (prefer a stable explicit `<a id=…>`
-anchor over a heading slug).
+- **Internal** link first: a `docs/` page or an `extracts/` anchor, otherwise the row in [`sources/README.md`](../sources/README.md).
+  Relative paths only. Do not link to a page inside a PDF; GitHub cannot open it there.
+- **External** link second: the authoritative URL from [`data/documents.yaml`](../data/documents.yaml). Do not invent URLs.
+- CI checks links with lychee; hosts that block bots are listed in [`lychee.toml`](../lychee.toml).
 
-**Lean summary + full detail.** When a file has many changed provisions, `STATUS.md` carries only a **headline
-subset** (the high-salience / contested provisions) plus a pointer; the **full provision-by-provision table**
-lives in [`docs/what-changed.md`](what-changed.md) (covering every row in [`positions.csv`](../data/positions.csv),
-grouped by instrument). `what-changed.md` is then the comprehensive authority; the `STATUS.md` table is its
-at-a-glance extract. Refresh **both** on a new compromise text.
+## "As of"
 
-## Linking convention
+**As of** is the date of `last_run` in [`data/tracker-state.yaml`](../data/tracker-state.yaml). The daily tracker keeps it in sync. It
+says when the sources were last checked, **not** that the text was reviewed that day.
 
-Every document or report named in the snapshot gets **two links**:
+## Where each update lands
 
-- **Internal** — a [`docs/`](.) digest or an [`extracts/`](../extracts/) anchor where one exists, otherwise
-  the document's row in [`sources/README.md`](../sources/README.md). Never deep-link a raw `sources/*.pdf`
-  (GitHub's PDF viewer can't anchor a page). Relative paths only — never `github.com/...` URLs.
-- **External** — the authoritative URL, taken from [`data/documents.yaml`](../data/documents.yaml)
-  (`url` / `celex` / `mirror` / `national_parliament`). `documents.yaml` is the single source of truth for
-  these URLs; do not invent them.
-
-CI (lychee) checks internal links strictly and excludes a few external hosts that bot-block or are cited by
-number (see [`lychee.toml`](../lychee.toml)); `accept` already absorbs 403/429. Before adding a new external
-host, confirm it returns an accepted code, else add it to the exclude list.
-
-## "As of" convention
-
-Set **As of** to the **date of `last_run`** in [`data/tracker-state.yaml`](../data/tracker-state.yaml) — the
-day the daily tracker last checked the watched sources. This ties the human snapshot date to the machine
-freshness signal. (Documented, not automated — the repo has no build step.)
-
-## Routing map — where each update lands
-
-| New information | Where it goes in `STATUS.md` | Also update |
+| New information | `STATUS.md` | Also update |
 |---|---|---|
-| Procedural milestone (referral, vote, meeting, appointment) | the actor's **Latest act** / **Next** field; add a `[ ]` to **Next milestones** if forward-looking | a sourced row in [`TIMELINE.md`](../TIMELINE.md) |
-| New advisory opinion (EDPB/EDPS, ECB, EESC, CoR…) | a row in the **Advisory bodies** table | a [`docs/advisory/`](advisory/) digest |
-| Member-state signal (non-paper, delegation comments) | the **Member States** row | [`member-state-positions.md`](member-state-positions.md) |
-| New transposition stage (nota van wijziging / enacted wet / AMvB) | dashboard **NL status** + the NL actor's **Latest act**; refresh the **What changed** headline table | the full [`docs/what-changed.md`](what-changed.md) table, [`positions.csv`](../data/positions.csv), [`extracts/transposition-nl/`](../extracts/transposition-nl/) |
+| A step in the bill (report, reply, debate, vote) | Netherlands **Stage**, **Latest act**, **Next**; milestones | `nl-pipeline.md`, `documents.yaml` → `sources/README.md`, `TIMELINE.md` |
+| New text of the act (Staatsblad) | Dashboard; one-line status; Netherlands block; what-changed table | extracts under `extracts/transposition-nl/`, provision pages, `what-changed.md`, `positions.csv`, `TIMELINE.md` |
+| The royal decree on entry into force | Dashboard; one-line status; milestones, including deferred-debit cards (six months later) | `harmonisation-penalties-transitional.md`, `deferred-debit-cards.md`, `Where it stands` on every provision page |
+| A step in the decree or regulation | Block on the Implementatiebesluit | `implementatiebesluit.md`, its extract, `creditworthiness.md`, `cost-caps.md`, `advertising.md`, `TIMELINE.md` |
+| An AFM publication | AFM **Latest act**, **Position** | `supervision-afm.md`, `TIMELINE.md` |
+| A step by the Commission, or a Dutch measure in the NIM list | Commission **Stage**, **Position** | `infringement.md`, `member-state-positions.md`, `TIMELINE.md` |
+| An opinion or position | Advisory table | `stakeholders.md` or `fault-lines.md` |
+
+Any change to a count or a stage: check `README.md` and `docs/summary.md` too.

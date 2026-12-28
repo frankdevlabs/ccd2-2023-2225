@@ -108,12 +108,15 @@ The entry point is the `/tracker-issue` command (or invoke this skill directly).
 ### `institutional` — Tier-1 procedural / advisory hit
 Decide whether the change is **substantive** (a real procedural step or position) or
 **noise** (rotating widget, transparency-meeting log, unchanged re-publish — common for
-T1-05/06/07). If substantive:
+T1-05/06/07). If substantive (write `STATUS.md` and the `docs/` pages per
+[`docs/reporting-standard.md`](../../../docs/reporting-standard.md): **replace** the field, do not append to it;
+the superseded state goes to `TIMELINE.md`; use the date on the document, not the detection date; remove a
+milestone once it is met):
 - New procedural fact (committee referral, rapporteur, vote, meeting date) → update the
   relevant institution field (and **Next milestones**) in `STATUS.md` and add a sourced
   row to `TIMELINE.md`.
-- New advisory output (EDPB/EDPS, ECB, EESC) → update the matching `docs/advisory/*.md`
-  and `docs/institutional-positions.md`; register the document in `data/documents.yaml`
+- New advice (Raad van State) or AFM publication → update `docs/transposition/implementatiebesluit.md`,
+  `docs/transposition/nl-pipeline.md` or `docs/transposition/supervision-afm.md`; register the document in `data/documents.yaml`
   (then regenerate the `sources/README.md` table) if it is a new committed document.
 - Always check `STATUS.md`'s "What changed" table (full version: `docs/what-changed.md`) before asserting a
   feature of the proposal — several widely-reported features were deleted/moved.
