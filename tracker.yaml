@@ -176,6 +176,12 @@ watchlist:
       label: "Wetgevingskalender — Implementatiebesluit (WGK026387)"
       url: "https://wetgevingskalender.overheid.nl/Regeling/WGK026387"
       affects: [docs/transposition/implementatiebesluit.md, TIMELINE.md]
+    T1-12:
+      tier: T1
+      kind: institutional
+      label: "Wetgevingskalender — Implementatieregeling (WGK029278)"
+      url: "https://wetgevingskalender.overheid.nl/Regeling/WGK029278"
+      affects: [docs/transposition/implementatiebesluit.md, STATUS.md, TIMELINE.md]
     T1-06:
       tier: T1
       kind: institutional
