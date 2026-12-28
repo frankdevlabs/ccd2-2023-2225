@@ -57,6 +57,8 @@
 | 2026-09-24 | **Amendement-Flach (36924-10)** on the leeftijdsgrens voor het verkrijgen van krediet — tabled (2026D45939); fate to be decided at/after the WGO | [TK dossier](https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?qry=wetsvoorstel%3A36924&cfg=wetsvoorsteldetails) · [pipeline](docs/transposition/nl-pipeline.md) |
 | 2026-09-28 | **Wetgevingsoverleg held** (10:00–16:30) — committee legislative debate on the bill — *Uitgevoerd* (TK Activiteit feed); ongecorrigeerd [stenogram](https://www.tweedekamer.nl/downloads/document?id=2026D46946) | [TK dossier](https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?qry=wetsvoorstel%3A36924&cfg=wetsvoorsteldetails) · [pipeline](docs/transposition/nl-pipeline.md) |
 | 2026-09-28 | **Two moties tabled** at the WGO — **36924-14** (lid Hoogeveen: alsnog de uitzonderingsbepaling van art 2(5) — deferred-debit cards — gebruiken) and **36924-22** (lid Bushoff: de uitzonderingen binnen de richtlijn nationaal evalueren); plenary stemming not yet scheduled | [36924-14](https://www.tweedekamer.nl/downloads/document?id=2026D46773) · [36924-22](https://www.tweedekamer.nl/downloads/document?id=2026D46783) · [pipeline](docs/transposition/nl-pipeline.md) |
+| 2026-09-28 | **Wetgevingsoverleg** (10:00–16:30) — committee legislative debate on the bill — held (*Uitgevoerd*, TK Activiteit feed; convocatie 2026D35223) | [TK dossier](https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?qry=wetsvoorstel%3A36924&cfg=wetsvoorsteldetails) · [pipeline](docs/transposition/nl-pipeline.md) |
+| 2026-10-06 | **Tweede Kamer plenary adoption — bill 36924 aangenomen** (stemmingen 15:00; zaak 2026Z07028). Two moties voted the same day: motie-Hoogeveen (2026Z20224, invoking the art 2(5) exemption of the directive) and motie-Bushoff (2026Z20234, nationally evaluating the directive's exemptions) — motie outcomes not yet in the OData feed | [EK dossier](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene) · [pipeline](docs/transposition/nl-pipeline.md) |
 
 ## Expected / forward look (planned, not completed)
 
@@ -64,6 +66,8 @@
 |---|---|---|
 | — | Tweede Kamer plenary vote (bill + the two tabled moties) | not scheduled |
 | — | Eerste Kamer referral + vote | not started |
+| 2026-10-13 | **Eerste Kamer — commissie Financiën (FIN) bespreekt de procedure** (handling procedure for the bill) | [EK dossier](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene) · [pipeline](docs/transposition/nl-pipeline.md) |
+| — | Eerste Kamer written preparation + plenary vote | in behandeling (since 6 Oct 2026) |
 | — | Staatsblad publication of the wet + the Implementatiebesluit (AMvB) | not done |
 | 2026-11-20 | **Application of CCD2 / target entry into force** of the Dutch act; CCD1 repealed | [EUR-Lex](https://eur-lex.europa.eu/eli/dir/2023/2225/oj) |
 | ~2027-05-20 | Deferred-debit cards (creditcards) switch on **6 months** after the act's entry into force (Wft 1:20(4)) | [provision](docs/provisions/deferred-debit-cards.md) |

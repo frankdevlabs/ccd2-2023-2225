@@ -20,6 +20,7 @@
 
 | Stage | Date | Status (24 Sep 2026) |
 | Stage | Date | Status (29 Sep 2026) |
+| Stage | Date | Status (6 Oct 2026) |
 |---|---|---|
 | Internetconsultatie (bill) | 15 Apr – 13 May 2025 | Completed |
 | Ministerraad → Raad van State | 31 Oct 2025 | Completed |
@@ -84,6 +85,20 @@ ongecorrigeerd stenogram 2026D46946). Two moties were tabled at the WGO — **36
 the art 2(5) deferred-debit-card exemption after all) and **36924-22** (lid Bushoff: nationally evaluate the
 directive's exceptions); both are *ingediend, niet gestemd*. The **plenary vote** on the bill and the moties
 is **not yet scheduled**; not at the Eerste Kamer; not in the Staatsblad.
+| **Wetgevingsoverleg (WGO)** | **28 Sep 2026** | **Uitgevoerd** |
+| **Plenary vote (TK)** | **6 Oct 2026** | **Aangenomen** |
+| Eerste Kamer — commissie FIN procedurebespreking | 13 Oct 2026 | In behandeling (Gepland) |
+| Eerste Kamer written preparation / vote | — | Not started |
+| Staatsblad publication / inwerkingtreding | — | Not done |
+
+**Current stage:** **Tweede Kamer complete — bill aangenomen; now at the Eerste Kamer.** After the
+schriftelijke voorbereiding (verslag 36924-6, 21 May 2026; nota naar aanleiding van het verslag 36924-8,
+23 Jun 2026; rondetafelgesprek 25 Jun 2026), the committee held the **wetgevingsoverleg on 28 Sep 2026**
+(*Uitgevoerd*), and the Tweede Kamer **adopted the bill in the plenary stemming of 6 Oct 2026** (zaak
+2026Z07028; two moties — Hoogeveen on invoking the art 2(5) exemption, Bushoff on nationally evaluating the
+directive's exemptions — were voted the same day, outcomes not yet in the OData feed). The file has moved to
+the **Eerste Kamer**, where **commissie Financiën (FIN) bespreekt de procedure on 13 Oct 2026**. No EK
+documents published yet; not in the Staatsblad.
 
 > The nota (DocumentNr 2026D31985) carries a provisional OData Volgnummer -1 / empty Kamerstukdossier link
 > and kst-36924-8 has not yet propagated to officielebekendmakingen.nl as of 29 Jun 2026 — the same lag
