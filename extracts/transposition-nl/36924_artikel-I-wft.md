@@ -1,23 +1,28 @@
 # 36924 — ARTIKEL I: Wet op het financieel toezicht (Wft)
 
-> Source: **voorstel van wet — Kamerstuk 36924, nr. 2** (Implementatiewet herziene richtlijn
-> consumentenkrediet), Tweede Kamer. Verbatim transcription from the official XML
-> ([zoek.officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/kst-36924-2.html)).
-> **Working transcription, not an official text** — verify against the authoritative version. See [`../../NOTICE`](../../NOTICE).
+> Source: **gewijzigd voorstel van wet — Kamerstuk 36924, A** (Implementatiewet herziene richtlijn
+> consumentenkrediet), as adopted by the Tweede Kamer on 6 October 2026 and sent to the Eerste Kamer. Verbatim
+> transcription from the official XML
+> ([zoek.officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/kst-36924-A.html)).
+> **Not law yet:** the Eerste Kamer has not voted. **Working transcription, not an official text** — verify against
+> the authoritative version. See [`../../NOTICE`](../../NOTICE).
 
 
 **ARTIKEL I.** De Wet op het financieel toezicht wordt gewijzigd als volgt:
 
 
 #### <a id="wft-1-1"></a>A Artikel 1:1 wordt als volgt gewijzigd:
-- **1.** In de definitie van «krediet» wordt in onderdeel a na «geldsom» ingevoegd «en het verlenen van uitstel van betaling».
+- **1.** In de definitie van «krediet» komt onderdeel a te luiden:
+> a. het aan een consument ter beschikking stellen van een geldsom en het verlenen van uitstel van betaling, ter zake waarvan de consument gehouden is een of meer betalingen te verrichten, met uitzondering van doorlopende dienstverlening en doorlopende levering van dezelfde soort roerende zaken, financieel instrumenten of beleggingsobjecten, waarbij de consument gehouden is in termijnen te betalen zolang de doorlopende dienstverlening of doorlopende levering plaatsvindt;
 - **2.** De volgende definitie wordt in alfabetische volgorde ingevoegd:
 > richtlijn consumentenkrediet: richtlijn (EU) 2023/2225 van het Europees Parlement en de Raad van 18 oktober 2023 inzake kredietovereenkomsten voor consumenten en tot intrekking van Richtlijn 2008/48/EG;
 
-#### <a id="wft-1-16"></a>B Artikel 1:16 wordt als volgt gewijzigd:
-- **1.** Het eerste lid, komt te luiden:
-> 1. Deze wet, met uitzondering van dit deel en de artikelen 2:36, tweede tot en met vierde lid, 2:38, 2:39, 4:32, 4:34, 4:34a, eerste lid, en 4:35 is niet van toepassing op financiële diensten die kunnen worden aangemerkt als dienst van de informatiemaatschappij als bedoeld in artikel 15d, derde lid, van Boek 3 van het Burgerlijk Wetboek en die worden verleend door een financiële onderneming vanuit een vestiging in een andere lidstaat.
-- **2.** In het tweede lid wordt «bedoeld in het zesde lid, onderdeel a, van artikel V van de Aanpassingswet richtlijn inzake elektronische handel» vervangen door «bedoeld in het vijfde lid, onderdeel a, van artikel V van de Aanpassingswet richtlijn inzake elektronische handel».
+#### <a id="wft-1-16"></a>B In artikel 1:16, tweede lid, wordt »zesde lid» vervangen door «vijfde lid».
+
+#### Ba Na artikel 1:16 wordt een nieuw artikel ingevoegd, luidende:
+
+> **Artikel 1:16a** <a id="wft-1-16a"></a>
+> In afwijking van artikel 1:16, eerste lid, zijn het eerste, tweede en vierde deel van deze wet alsmede de daarop berustende bepalingen, van toepassing op een dienst van de informatiemaatschappij als bedoeld in artikel 15d, derde lid, van Boek 3 van het Burgerlijk Wetboek, voor zover de financiëledienstverlener met zetel of vestiging in een andere lidstaat, in Nederland krediet, niet zijnde hypothecair krediet, aanbiedt, of daarin bemiddelt, en voor zover de kredietovereenkomst valt binnen het toepassingsgebied als bedoeld in artikel 2 van de richtlijn consumentenkrediet.
 
 #### <a id="wft-1-20"></a>C Artikel 1:20 wordt als volgt gewijzigd:
 - **1.** Het eerste lid wordt als volgt gewijzigd:
@@ -38,18 +43,27 @@
 > b. andere bevoegdheden voor toezicht of handhaving niet volstaan of niet doelmatig of evenredig zijn om deze reden tot bezorgdheid af te wenden;
 > 2. Bij of krachtens algemene maatregel van bestuur worden regels gesteld met betrekking tot de criteria en factoren die kunnen leiden tot significante reden tot bezorgdheid over de consumentenbescherming.
 
-#### <a id="wft-1-107"></a>E In artikel 1:107, tweede lid, onderdeel a, onder 11°, wordt na «onderdeel b» ingevoegd «en vierde lid, onderdeel b».
+#### <a id="wft-1-107"></a>E In artikel 1:107, tweede lid, onderdeel a, onder 11°, wordt na «onderdeel b» ingevoegd «, vierde lid, onderdeel b en vijfde lid, onderdeel b».
 
 #### <a id="wft-2-64c"></a>F Artikel 2:64c, eerste lid, onderdeel a, komt te luiden:
 > a. artikel 4:9, eerste lid, met betrekking tot de geschiktheid van de in dat artikel bedoelde personen;
 
 #### <a id="wft-2-81"></a>G Artikel 2:81 wordt als volgt gewijzigd:
-- **1.** Onder vernummering van het vierde lid tot vijfde lid wordt een lid ingevoegd, luidende:
+- **1.** Onder vernummering van het vierde lid tot het zesde lid worden twee leden ingevoegd, luidende:
 > 4. Artikel 2:80, eerste lid, is niet van toepassing op het bemiddelen in krediet in de vorm van uitstel van betaling, indien:
-> a. de bemiddelaar een leverancier van roerende zaken of diensten is die geen micro-, kleine of middelgrote onderneming is als bedoeld in Aanbeveling van 6 mei 2003 van de Commissie betreffende de definitie van kleine, middelgrote en micro-ondernemingen (PbEU 2003, C 1422) en die als nevenactiviteit voor een of meerdere aanbieders bemiddelt in kredietovereenkomsten die voorzien in uitstel van betaling van ten hoogste drie maanden na de levering van de zaak of de dienst; en
+> a. de bemiddelaar een leverancier van roerende zaken of diensten is die:
+> 1° geen micro-, kleine of middelgrote onderneming is als bedoeld in de Aanbeveling van 6 mei 2003 van de Commissie betreffende de definitie van kleine, middelgrote en micro-ondernemingen (PbEU 2003, C 1422);
+> 2° als nevenactiviteit voor een of meerdere aanbieders bemiddelt in kredietovereenkomsten die voorzien in uitstel van betaling van ten hoogste drie maanden na de levering van de zaak of de dienst; en
+> 3° de bemiddelaar de consument niet adviseert over het financiële product waarin hij bemiddelt; en
 > b. een aanbieder de bemiddelaar heeft aangemeld als bemiddelaar in de zin van onderdeel a bij de Autoriteit Financiële Markten.
-- **2.** Het vijfde lid (nieuw) komt te luiden:
-> 5. Bij of krachtens algemene maatregel van bestuur worden regels gesteld met betrekking tot de wijze waarop de aanmelding plaatsvindt, de gegevens die daarbij worden verstrekt en de bescheiden die daarbij worden overgelegd.
+> 5. Artikel 2:80, eerste lid, is niet van toepassing op het bemiddelen in krediet, bedoeld in de definitie van krediet, onderdeel b in artikel 1:1, indien:
+> a. de bemiddelaar een leverancier van roerende zaken of diensten is die:
+> 1°. geen micro-, kleine of middelgrote onderneming is als bedoeld in de Aanbeveling van 6 mei 2003 van de Commissie betreffende de definitie van kleine, middelgrote en micro-ondernemingen (PbEU 2003, C 1422);
+> 2°. als nevenactiviteit voor een of meerdere aanbieders bemiddelt in krediet waarbij de looptijd van het krediet niet langer is dan de verwachte economische levensduur van de verschafte roerende zaak, of dan de periode van dienstverlening en dat niet dient ter verschaffing van het genot van beleggingsobjecten of financiële instrumenten aan een consument; en
+> 3°. de bemiddelaar niet adviseert over krediet; en
+> b. een aanbieder de bemiddelaar heeft aangemeld als bemiddelaar in de zin van onderdeel a bij de Autoriteit Financiële Markten.
+- **2.** Het zesde lid (nieuw) komt te luiden:
+> 6. Bij of krachtens algemene maatregel van bestuur worden regels gesteld met betrekking tot de wijze waarop de aanmelding plaatsvindt, de gegevens die daarbij worden verstrekt en de bescheiden die daarbij worden overgelegd.
 
 #### <a id="wft-4-2d"></a>H Artikel 4:2d vervalt.
 
@@ -70,8 +84,8 @@
 #### L Na artikel 4:34 worden drie artikelen ingevoegd, luidende:
 
 > **Artikel 4:34a** <a id="wft-4-34a"></a>
-> 1. Een aanbieder van krediet, niet zijnde hypothecair krediet, betrekt bij de beoordeling, bedoeld in artikel 4:34, eerste lid, geen bijzondere categorieën van persoonsgegevens of persoonsgegevens die via digitale sociale netwerken zijn verkregen.
-> 2. Het is de aanbieder niet toegestaan bijzondere categorieën van persoonsgegevens te verwerken, tenzij de verwerking:
+> 1. Een aanbieder van krediet of bemiddelaar in krediet, niet zijnde hypothecair krediet, betrekt bij de beoordeling, bedoeld in artikel 4:34, eerste lid, geen bijzondere categorieën van persoonsgegevens of persoonsgegevens die via digitale sociale netwerken zijn verkregen.
+> 2. Het is de aanbieder of bemiddelaar niet toegestaan bijzondere categorieën van persoonsgegevens te verwerken, tenzij de verwerking:
 > a. ertoe dient de bijzondere categorieën van persoonsgegevens te verwijderen van de informatie die door de consument is verschaft ten behoeve van de in het eerste lid bedoelde beoordeling, teneinde de van bijzondere categorieën van persoonsgegevens geschoonde informatie voor de beoordeling te gebruiken; en
 > b. noodzakelijk is om tot de in het eerste lid bedoelde beoordeling te komen.
 > 3. De aanbieder geeft de consument de mogelijkheid tot inzage in de bijzondere categorieën van persoonsgegevens die zijn verwerkt op grond van het tweede lid.
@@ -82,7 +96,7 @@
 > 3. Bij of krachtens algemene maatregel van bestuur kunnen nadere regels worden gesteld met betrekking tot de wijze van alsmede de veiligheids- en betrouwbaarheidsnormen ten aanzien van de verificatie van de geboortedatum van de consument.
 
 > **Artikel 4:34c** <a id="wft-4-34c"></a>
-> Een aanbieder van krediet beschikt over adequate processen om naleving van artikel 58a van Boek 7 van het Burgerlijk Wetboek te borgen.
+> Een aanbieder van krediet en bemiddelaar in krediet beschikt over adequate processen om naleving van artikel 58a van Boek 7 van het Burgerlijk Wetboek te borgen.
 
 #### M Na artikel 4:35a wordt een artikel ingevoegd, luidende:
 
@@ -101,6 +115,21 @@
 > 4:34b
 > 4:34c
 > 4:35b, eerste lid
+
+## <a id="gewijzigd"></a>Gewijzigd t.o.v. het ingediende voorstel
+
+The only substantive changes to the bill are in this article. All come from the
+[nota van wijziging](https://zoek.officielebekendmakingen.nl/kst-36924-9.html) (nr. 9, received 23 September 2026);
+the two amendments put to the vote were rejected.
+
+| Onderdeel | Ingediend voorstel (nr. 2) | Gewijzigd voorstel (A) |
+|---|---|---|
+| [A — art. 1:1](#wft-1-1) | «In de definitie van «krediet» wordt in onderdeel a na «geldsom» ingevoegd «en het verlenen van uitstel van betaling».» | Onderdeel a is written out in full and now excludes «doorlopende dienstverlening en doorlopende levering van dezelfde soort roerende zaken» |
+| [B — art. 1:16](#wft-1-16) | Full rewrite of lid 1: the act did not apply to information-society services from another Member State, except for a list of articles («4:32, 4:34, 4:34a, eerste lid, en 4:35» among them) | Rewrite of lid 1 dropped; only a cross-reference in lid 2 is corrected |
+| [Ba — art. 1:16a](#wft-1-16a) | — | New: lenders and intermediaries established in another Member State who offer consumer credit online in the Netherlands fall under parts 1, 2 and 4 of the Wft |
+| [E — art. 1:107](#wft-1-107) | «en vierde lid, onderdeel b» | «, vierde lid, onderdeel b en vijfde lid, onderdeel b» |
+| [G — art. 2:81](#wft-2-81) | Lid 4: registration regime for large suppliers brokering deferred payment of up to three months | Lid 4 adds the condition that the intermediary does not advise; new lid 5 extends the regime to large suppliers brokering «goederenkrediet» |
+| [L — art. 4:34a](#wft-4-34a) and [4:34c](#wft-4-34c) | Addressed to the «aanbieder van krediet» | Also addressed to the «bemiddelaar in krediet» |
 
 ---
 Slices: [tracker.yaml `extract_slices`](../../tracker.yaml). Directive baseline: [`../directive/`](../directive/).

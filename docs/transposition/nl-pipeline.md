@@ -1,165 +1,128 @@
 # Netherlands transposition pipeline — Implementatiewet (Kamerstuk 36924)
 
-> The live status of the Dutch implementing **act**. The accompanying AMvB is tracked separately in
-> [`implementatiebesluit.md`](implementatiebesluit.md); supervision in [`supervision-afm.md`](supervision-afm.md).
+> **The bill is with the Eerste Kamer.** The Tweede Kamer adopted it on 6 October 2026. The act is not in the
+> Staatsblad and not in force.
+>
+> The implementing decree (AMvB) and the ministerial regulation are on
+> [their own page](implementatiebesluit.md); supervision is on [the AFM page](supervision-afm.md). Every dated
+> event is in [`TIMELINE.md`](../../TIMELINE.md).
+
+## Current stage
+
+- **Stage:** written preparation in the Eerste Kamer committee on Financiën.
+- **Latest act:** **tweede verslag, 18 December 2026** (36924, D). VVD and ChristenUnie ask further questions; the CDA joins them.
+- **Next:** the government's reply. The committee prefers to have it by 22 January 2027. No plenary date is set.
+- **Entry into force:** by royal decree, and the date may differ per article. The minister expects **early 2027** ([letter of 23 November 2026](https://www.tweedekamer.nl/downloads/document?id=2026D60190)). A question in the tweede verslag mentions 1 February 2027; the government has not confirmed that date.
 
 ## Identification
 
-- **Vehicle:** Implementatiewet herziene richtlijn consumentenkrediet — wijziging van de Wet op het
-  financieel toezicht (Wft), Boek 7 BW, de Wet handhaving consumentenbescherming en de Overgangswet nieuw
-  Burgerlijk Wetboek.
-- **Kamerstuk dossier:** **36924** — [Tweede Kamer](https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?qry=wetsvoorstel%3A36924&cfg=wetsvoorsteldetails)
-  · [Eerste Kamer](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene)
-  · [wetgevingskalender WGK026364](https://wetgevingskalender.overheid.nl/Regeling/WGK026364)
-- **Responsible ministry:** Ministerie van Financiën; submitting minister **E. (Eelco) Heinen**;
-  co-signed by the Staatssecretaris van Justitie en Veiligheid.
-- **Entry into force:** by koninklijk besluit, and may differ per article/part (enabling the 6-month-later
-  treatment of deferred-debit cards).
+| | |
+|---|---|
+| **Act** | Implementatiewet herziene richtlijn consumentenkrediet. Amends the Wet op het financieel toezicht (Wft), Boek 7 BW, the Wet handhaving consumentenbescherming and the Overgangswet nieuw Burgerlijk Wetboek |
+| **Dossier** | **36924**: [Tweede Kamer](https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?qry=wetsvoorstel%3A36924&cfg=wetsvoorsteldetails) · [Eerste Kamer](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene) · [wetgevingskalender WGK026364](https://wetgevingskalender.overheid.nl/Regeling/WGK026364) |
+| **Minister** | Minister van Financiën E. (Eelco) Heinen, together with the Staatssecretaris van Justitie en Veiligheid |
+| **Current text** | Gewijzigd voorstel van wet, [36924, A](https://zoek.officielebekendmakingen.nl/kst-36924-A.html), 6 October 2026: [Wft](../../extracts/transposition-nl/36924_artikel-I-wft.md) · [BW](../../extracts/transposition-nl/36924_artikel-II-bw7.md) · [Whc](../../extracts/transposition-nl/36924_artikel-III-whc.md) · [transitional law](../../extracts/transposition-nl/36924_artikel-IV-overgangswet.md) · [final provisions](../../extracts/transposition-nl/36924_slotbepalingen.md) |
 
-## Status table (parliamentary stages)
+## Preparation
 
-| Stage | Date | Status (24 Sep 2026) |
-| Stage | Date | Status (29 Sep 2026) |
-| Stage | Date | Status (6 Oct 2026) |
+| Stage | Date | Document |
 |---|---|---|
-| Internetconsultatie (bill) | 15 Apr – 13 May 2025 | Completed |
-| Ministerraad → Raad van State | 31 Oct 2025 | Completed |
-| Raad van State advice (dictum B, positive) + nader rapport (36924-4) | 2 Apr 2026 | Completed |
-| Voorstel van wet + MvT (36924-1/2/3) | 1 Apr 2026 | Submitted |
-| Brief regering — bescherming consument bij achteraf betalen (36924-5) | 2 Apr 2026 | Published |
-| Koninklijke boodschap rondgezonden; referral to vaste commissie Financiën | 8 Apr 2026 | Completed |
-| Technische briefing | 12 May 2026 | Completed |
-| Inbreng verslag (written input) | 19 May 2026 | Completed |
-| **Verslag (36924-6)** | **21 May 2026** | **Published** |
-| Procedurevergadering (PV Financiën) | 18 Jun 2026 | Gepland (36924 agenda item — confirm) |
-| Brief regering — reactie op commissieverzoek over implementatie (36924-7) | 23 Jun 2026 | Published |
-| **Nota naar aanleiding van het verslag (36924-8)** | **23 Jun 2026** | **Published** |
-| Rondetafelgesprek (committee hearing) | 25 Jun 2026 | Uitgevoerd |
-| Convocatie wetgevingsoverleg (2026D35223) | 3 Jul 2026 | Published |
-| Informatieverzoek rapporteurs (Van Eijk, Ceder) over het implementatietraject | 10 Sep 2026 | Published |
-| Brief regering — reactie op het verzoek van de rapporteurs (2026D45354) | 22 Sep 2026 | Published |
-| **Nota van wijziging (36924-9)** | **23 Sep 2026** | **Published** |
-| Amendement-Flach — leeftijdsgrens voor het verkrijgen van krediet (36924-10) | 24 Sep 2026 | Ingediend |
-| **Wetgevingsoverleg (WGO)** | **28 Sep 2026** | **Gepland** |
-| Brief regering — toezeggingen WGO + AFM interpretatie bijlage (2026D60190–60192) | 23 Nov 2026 | Published |
-| **Wetgevingsoverleg (WGO)** | **28 Sep 2026** | **Gehouden** |
-| **Verslag van een wetgevingsoverleg (36924-28)** | **9 Dec 2026** | **Published** |
-| Plenary vote (TK) | — | Not scheduled |
-| Eerste Kamer referral / vote | — | Not started |
-| Staatsblad publication / inwerkingtreding | — | Not done |
+| Public consultation | 15 April – 13 May 2025 | [internetconsultatie](https://www.internetconsultatie.nl/implementatiewetccdii/b1) |
+| Council of ministers sends the bill to the Raad van State | 31 October 2025 | [rijksoverheid](https://www.rijksoverheid.nl/actueel/nieuws/2025/10/31/nieuwe-regels-voor-buy-now-pay-later) |
+| Raad van State advice and nader rapport | 1 April 2026 | 36924, nr. 4 · [advice](https://www.raadvanstate.nl/adviezen/@154686/w06-25-00331-iii/) |
 
-**Current stage:** Tweede Kamer, on the eve of the **wetgevingsoverleg of 28 Sep 2026**. The committee's
-verslag was issued 21 May 2026; on 23 Jun 2026 the government published both a reply to a committee request
-on the implementation (36924-7) and — the same day — the **nota naar aanleiding van het verslag (36924-8)**,
-its substantive reply to the verslag. The committee held a **rondetafelgesprek** on 25 Jun 2026
-(*Uitgevoerd*) and on 3 Jul 2026 published a **convocatie** (2026D35223) scheduling the WGO. In September, in
-the run-up to the WGO: the **rapporteurs** (leden Van Eijk (VVD) en Ceder (ChristenUnie)) filed an
-**informatieverzoek** over the implementation traject (10 Sep 2026), which the minister answered on
-22 Sep 2026 (2026D45354); the government then filed a **nota van wijziging (36924-9, 23 Sep 2026)** amending
-the operative text (see below); and on 24 Sep 2026 the lid Flach tabled an **amendement (36924-10)** on the
-credit age-limit. Not yet voted; not at the Eerste Kamer; not in the Staatsblad.
+## Tweede Kamer — completed
 
-> **Nota van wijziging (36924-9, 23 Sep 2026).** Seven government amendments (A–G), each implementing a
-> specific CCD2 article: (A) the CCD2 art 3(3) continuous-service exception is added to limb (a) of the
-> Wft 1:1 "krediet" definition; (B/C) the bill's Wft 1:16 changes are dropped and a **new Wft 1:16a** is
-> inserted on cross-border / online consumer credit (country-of-destination rule; CCD2 art 37); (D/E) a
-> **registration regime for large (non-SME) brokers in goederenkrediet** is created — a new **Wft 2:81
-> fifth lid** + consequential Wft 1:107 (CCD2 art 37(3)(a), which bars a full exemption for large
-> enterprises — e.g. big telecom/webshops selling phones on credit); (F) the ban on special-category /
-> social-network data in the creditworthiness test is extended to the **bemiddelaar** — Wft 4:34a (CCD2
-> art 19(5)); (G) Wft 4:34c is extended to the bemiddelaar (CCD2 art 15). Operative text verified from the
-> TK gegevensmagazijn DOCX (DocumentNr 2026D44483). The `extracts/transposition-nl/36924_artikel-I-wft.md`
-> slices (anchors `wft-1-1`, `wft-1-16` (+ new `wft-1-16a`), `wft-1-107`, `wft-2-81`, `wft-4-34a`,
-> `wft-4-34c`) are **pending re-transcription** against this NvW.
-| **Wetgevingsoverleg (WGO)** | **28 Sep 2026** | **Uitgevoerd** |
-| Motie-Hoogeveen (36924-14) — art 2(5) deferred-debit exemption | 28 Sep 2026 | Ingediend (niet gestemd) |
-| Motie-Bushoff (36924-22) — uitzonderingen nationaal evalueren | 28 Sep 2026 | Ingediend (niet gestemd) |
-| Stenogram WGO (ongecorrigeerd, 2026D46946) | 28 Sep 2026 | Published |
-| Plenary vote (TK) — bill + moties | — | Not scheduled |
-| Eerste Kamer referral / vote | — | Not started |
-| Staatsblad publication / inwerkingtreding | — | Not done |
+| Stage | Date | Document |
+|---|---|---|
+| Bill and memorie van toelichting | 1 April 2026 | [nr. 2](https://www.tweedekamer.nl/downloads/document?id=2026D15851) |
+| Verslag | 21 May 2026 | [nr. 6](https://www.tweedekamer.nl/downloads/document?id=2026D23760) |
+| Nota naar aanleiding van het verslag | 29 June 2026 | [nr. 8](https://zoek.officielebekendmakingen.nl/kst-36924-8.html) |
+| Nota van wijziging | 23 September 2026 | [nr. 9](https://zoek.officielebekendmakingen.nl/kst-36924-9.html) |
+| Wetgevingsoverleg | 28 September 2026 | [nr. 28](https://www.tweedekamer.nl/downloads/document?id=2026D64964) |
+| **Vote: adopted** | **6 October 2026** | [votes](https://www.eerstekamer.nl/behandeling/20261006/stemmingsoverzicht_tweede_kamer_3/document3/f=/vn1kco40mjxa.pdf) |
 
-**Current stage:** Tweede Kamer — the **wetgevingsoverleg has been held**. The committee's verslag was issued
-21 May 2026; on 23 Jun 2026 the government published both a reply to a committee request on the
-implementation (36924-7) and — the same day — the **nota naar aanleiding van het verslag (36924-8)**, its
-substantive reply to the verslag. The committee held a **rondetafelgesprek** on 25 Jun 2026 (*Uitgevoerd*),
-and on **28 Sep 2026** held the **wetgevingsoverleg** (10:00–16:30, *Uitgevoerd*, TK Activiteit feed;
-ongecorrigeerd stenogram 2026D46946). Two moties were tabled at the WGO — **36924-14** (lid Hoogeveen: take
-the art 2(5) deferred-debit-card exemption after all) and **36924-22** (lid Bushoff: nationally evaluate the
-directive's exceptions); both are *ingediend, niet gestemd*. The **plenary vote** on the bill and the moties
-is **not yet scheduled**; not at the Eerste Kamer; not in the Staatsblad.
-| **Wetgevingsoverleg (WGO)** | **28 Sep 2026** | **Uitgevoerd** |
-| **Plenary vote (TK)** | **6 Oct 2026** | **Aangenomen** |
-| Eerste Kamer — commissie FIN procedurebespreking | 13 Oct 2026 | In behandeling (Gepland) |
-| Eerste Kamer written preparation / vote | — | Not started |
-| Staatsblad publication / inwerkingtreding | — | Not done |
+Only FVD voted against the bill.
 
-**Current stage:** **Tweede Kamer complete — bill aangenomen; now at the Eerste Kamer.** After the
-schriftelijke voorbereiding (verslag 36924-6, 21 May 2026; nota naar aanleiding van het verslag 36924-8,
-23 Jun 2026; rondetafelgesprek 25 Jun 2026), the committee held the **wetgevingsoverleg on 28 Sep 2026**
-(*Uitgevoerd*), and the Tweede Kamer **adopted the bill in the plenary stemming of 6 Oct 2026** (zaak
-2026Z07028; two moties — Hoogeveen on invoking the art 2(5) exemption, Bushoff on nationally evaluating the
-directive's exemptions — were voted the same day, outcomes not yet in the OData feed). The file has moved to
-the **Eerste Kamer**, where **commissie Financiën (FIN) bespreekt de procedure on 13 Oct 2026**. No EK
-documents published yet; not in the Staatsblad.
-and on 3 Jul 2026 published a **convocatie** (2026D35223) scheduling a **wetgevingsoverleg** — the committee
-legislative debate on the bill — for **28 Sep 2026**. The WGO was **held on 28 Sep 2026**; its official
-written record, the **Verslag van een wetgevingsoverleg (36924-28)**, was published **9 Dec 2026**
-(DocumentNr 2026D64964, OData-confirmed). Next step is the Tweede Kamer vote; not yet at the Eerste Kamer;
-not in the Staatsblad.
+**What changed in the Tweede Kamer.** Only the government's nota van wijziging changed the text. It added
+rules for online lenders from abroad (Wft 1:16a) and a registration duty for large intermediaries
+(Wft 2:81(5)), extended two duties to intermediaries (Wft 4:34a and 4:34c) and wrote out the exception for
+continuous services (Wft 1:1). The text differences are at the bottom of
+[the Wft extract](../../extracts/transposition-nl/36924_artikel-I-wft.md#gewijzigd).
 
-> The nota (DocumentNr 2026D31985) carries a provisional OData Volgnummer -1 / empty Kamerstukdossier link
-> and kst-36924-8 has not yet propagated to officielebekendmakingen.nl as of 29 Jun 2026 — the same lag
-> seen for 36924-7. Authoritative text via the TK gegevensmagazijn / the
-> [search page](https://www.tweedekamer.nl/zoeken?qry=36924&fld_tk_categorie=Kamerstukken&srt=date%3Adesc%3Adate).
+**Amendments, both rejected on 6 October 2026:**
 
-## Missed deadline / target
+| Nr. | Subject | For |
+|---|---|---|
+| [10](https://www.tweedekamer.nl/downloads/document?id=2026D45939) (Flach) | Age limit for uitstel van betaling from 18 to 21 | PRO, SP, PvdD, DENK, SGP, ChristenUnie, BBB |
+| [25](https://www.tweedekamer.nl/downloads/document?id=2026D47134) (Hoogeveen) | Permanent exemption for deferred-debit cards | 50PLUS, JA21, Groep Markuszower, PVV, FVD |
 
-The MvT and the draft Implementatiebesluit acknowledge that the **20 Nov 2025** transposition deadline was
-missed, citing the complexity of the matter and the many Member-State options ("Er is echter enige
-vertraging ontstaan bij de implementatie vanwege de complexiteit van de materie en vele lidstaatopties").
-The target is entry into force aligned to the **20 Nov 2026** application date. The sector (VFN) calls the
-preparation time "steeds verder onder druk" — see [`../stakeholders.md`](../stakeholders.md).
+### <a id="moties"></a>Moties
+
+| Nr. | Request to the government | Outcome |
+|---|---|---|
+| [11](https://zoek.officielebekendmakingen.nl/kst-36924-11.html) (Ceder and others) | Allow a fee for achteraf betalen that covers only demonstrable costs, if a free payment method is offered | **Adopted** |
+| [12](https://zoek.officielebekendmakingen.nl/kst-36924-12.html) (Ceder) | Ask the AFM to monitor BNPL use by people aged 18 to 21 | **Adopted** |
+| [16](https://zoek.officielebekendmakingen.nl/kst-36924-16.html) (Hoogeveen, Van Eijk) | Make the verification duty in BGfo 113(1) risk-based | **Adopted** |
+| [17](https://zoek.officielebekendmakingen.nl/kst-36924-17.html) (Van Eijk, Schoonis, Ceder) | Ask the AFM for guidance on scope before entry into force | **Adopted**; [published 17 November 2026](supervision-afm.md#afm-scope-interpretation-of-uitstel-van-betaling-20-nov-2026) |
+| [18](https://zoek.officielebekendmakingen.nl/kst-36924-18.html) (Inge van Dijk and others) | Keep monitoring BNPL use, payment problems and debts | **Adopted** |
+| [20](https://zoek.officielebekendmakingen.nl/kst-36924-20.html) (Bushoff) | Require a warning sentence at BNPL checkout | **Adopted** |
+| [21](https://zoek.officielebekendmakingen.nl/kst-36924-21.html) (Bushoff) | Use age as a risk factor in the creditworthiness assessment | **Adopted**; goes into the lending standards, according to the minister |
+| [22](https://zoek.officielebekendmakingen.nl/kst-36924-22.html) (Bushoff) | Evaluate the exemptions nationally, together with the AFM | **Adopted** |
+| [24](https://zoek.officielebekendmakingen.nl/kst-36924-24.html) (Inge van Dijk and others) | Review the €250 registration threshold in the separate Wet stelsel kredietregistratie | **Adopted**; replaces nr. 19 |
+| [15](https://zoek.officielebekendmakingen.nl/kst-36924-15.html) (Hoogeveen) | Raise the €100 threshold in BGfo 113(2) to €150 | Rejected |
+| [13](https://zoek.officielebekendmakingen.nl/kst-36924-13.html) (Ceder) | Explore a ban on the TikTok Shop | Held over |
+| [23](https://zoek.officielebekendmakingen.nl/kst-36924-23.html) (Schoonis, Flach, Ceder) | Make building-linked financing for home insulation and energy measures easier | Held over |
+| [14](https://zoek.officielebekendmakingen.nl/kst-36924-14.html) (Hoogeveen) | Use the exemption for deferred-debit cards after all (CCD2 art 2(5)) | Withdrawn |
+
+## Eerste Kamer — ongoing
+
+| Stage | Date | Document |
+|---|---|---|
+| Gewijzigd voorstel van wet | 6 October 2026 | [A](https://zoek.officielebekendmakingen.nl/kst-36924-A.html) |
+| Verslag | 3 November 2026 | [B](https://zoek.officielebekendmakingen.nl/kst-36924-B.html) |
+| Nota naar aanleiding van het verslag | 23 November 2026 | [C](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene) |
+| Tweede verslag | 18 December 2026 | [D](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene) |
+| Government reply | open | Preferred by 22 January 2027 |
+| Plenary debate and vote | no date set | — |
+
+**What the Eerste Kamer asks, and what the government answered** (positions of the government):
+
+| Subject | Asked by | Answer |
+|---|---|---|
+| Shops that sell their claims (factoring) stay outside supervision | PRO, CDA | The directive makes this exception mandatory. Circumvention is part of the evaluation three years after entry into force |
+| Extra protection for people aged 18 to 21 | PRO, CDA | A ban up to 21 is not proportionate. Age becomes a risk factor, only with a demonstrable link and never as the sole ground |
+| Lenders from abroad | PRO, CDA | An online lender from another Member State needs a licence or EU passport, and the AFM supervises its conduct |
+| Scope for telecom providers | ChristenUnie, CDA | The AFM interpretation is public |
+| Leniency at the start | ChristenUnie, CDA | No full postponement. The AFM weighs how far a rule could be foreseen |
+| Risk-based verification (motie nr. 16) and written clarity on supervision | VVD (tweede verslag) | **Not answered yet** |
+| Three more months for telecom providers | ChristenUnie, CDA (tweede verslag) | **Not answered yet** |
+
+## Staatsblad — not started
+
+No publication and no entry-into-force decree. The act needs three texts beside it: the Implementatiebesluit,
+the decree on entry into force (both in the Staatsblad) and the Implementatieregeling (in the Staatscourant).
+
+**The transposition deadline (20 November 2025) and the application date (20 November 2026) have both passed.**
+The minister gives the size and complexity of the directive, more than twenty Member-State options and the
+political wish to ban BNPL for young people as reasons for the delay ([21 109, nr. 280](https://www.tweedekamer.nl/downloads/document?id=2026D56731)).
 
 ## Parliamentary scrutiny — Kamervragen (BNPL / achteraf betalen)
 
-Running alongside the bill, MPs have filed a stream of **Kamervragen** (written questions) on the BNPL /
-Klarna / *achteraf betalen* conduct CCD2 brings into scope. These rarely name bill 36924 or the richtlijn,
-but they are the political pressure behind the transposition — on minors, creditworthiness, debt build-up
-and Klarna's collection practices. They are tracked automatically via watchlist source `T1-09`
-(officielebekendmakingen.nl Kamervragen RSS) and registered in
-[`../../sources/README.md`](../../sources/README.md#nl-parliamentary-scrutiny--kamervragen-bnpl--achteraf-betalen).
+No BNPL question in this table is waiting for an answer. Most questions concern BNPL, Klarna or debts among
+young people and do not name the directive; the answers of 29 June, 31 August and 21 September 2026 do refer
+to the new rules. The tracker follows them through watchlist source `T1-09`.
 
 | Answer date | Subject (asker) | Document |
 |---|---|---|
-| 2023-01-25 | Buy Now, Pay Later-betaaldiensten (Kathmann) | [`ah-tk-20222023-1339`](https://zoek.officielebekendmakingen.nl/ah-tk-20222023-1339.html) |
-| 2024-06-20 | Verplichte leeftijdscontrole bij BNPL (Mohandis, Ceder) | [`ah-tk-20232024-2019`](https://zoek.officielebekendmakingen.nl/ah-tk-20232024-2019.html) |
-| 2025-01-21 | BNPL-regulering / optreden / fysieke winkels (Inge van Dijk; Kisteman e.a.) | [`-1089`](https://zoek.officielebekendmakingen.nl/ah-tk-20242025-1089.html) · [`-1088`](https://zoek.officielebekendmakingen.nl/ah-tk-20242025-1088.html) · [`-1087`](https://zoek.officielebekendmakingen.nl/ah-tk-20242025-1087.html) |
-| 2025-05-22 | Klarna verdient aan incassokosten (Welzijn) | [`ah-tk-20242025-2274`](https://zoek.officielebekendmakingen.nl/ah-tk-20242025-2274.html) |
-| 2026-02-03 | 'Koop nu, baal later': Klarna-incassotrajecten (Inge van Dijk, Hamstra; Ceder) | [`ah-tk-20252026-1015`](https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1015.html) |
-| 2026-03-02 | Achteraf betalen / impulsaankopen jongeren (Inge van Dijk, Hamstra) | [`ah-tk-20252026-1198`](https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1198.html) |
-| 2026-06-02 | Kifid-uitspraak incasso Klarna (Ceder) | [`ah-1251487`](https://zoek.officielebekendmakingen.nl/ah-1251487.html) |
-| 2026-06-26 *(ingezonden; nog niet beantwoord)* | Nibud-rapport 'Geldzaken in de praktijk (2026)' — o.a. creditcard / achteraf betalen-schulden & bescherming jongvolwassenen (Hamstra) | [`kv-1256205`](https://zoek.officielebekendmakingen.nl/kv-1256205.html) (vr. 2026Z14726) |
-| 2026-06-29 | Impulsaankopen jongeren in de TikTok Shop (Inge van Dijk, Zwinkels, Hamstra) — **first answer to explicitly cite CCDII + implementatiewet 36924** (vr. 7-9: achteraf betalen = krediet; minderjarigenverbod, leeftijdsverificatie, vergunningplicht, AFM) | [`ah-1256626`](https://zoek.officielebekendmakingen.nl/ah-1256626.html) |
-| 2026-07-28 *(ingezonden; nog niet beantwoord)* | Nibud 'Geldzaken in de praktijk 2026' / stijgend aantal mensen financieel in de problemen — vraag 6: online reclametargeting, gerichte verkoop & **Buy Now Pay Later constructies via social media** onder jongvolwassenen (Bolhuis, PRO; aan min. SZW en Werk & Participatie) | [`kv-1264230`](https://zoek.officielebekendmakingen.nl/kv-1264230.html) (vr. 2026Z16542) |
-| 2026-08-18 *(ingezonden; nog niet beantwoord)* | Stijgend aantal jongeren in de bijstand — vraag 9: jongeren kort na hun 18e raken vaker in problematische schulden **mede door online gokken of 'buy now pay later'-diensten**, met vraag naar de beleidsverantwoordelijkheid voor de samenhang online kansspelen / **consumentenkrediet** / schuldenbeleid / bijstandsinstroom (Bolhuis, PRO; aan min. Werk en Participatie) | [`kv-1265622`](https://zoek.officielebekendmakingen.nl/kv-1265622.html) (vr. 2026Z16985) |
-| 2026-09-21 | Stijgend aantal jongeren in de bijstand (NRC) (Bolhuis, PRO; antwoord min. Werk & Participatie) — vraag 9 over jongerenschulden door online gokken / BNPL; **second answer to explicitly cite CCDII + implementatiewet 36924** (BNPL onder consumentenkrediet: kredietwaardigheidstoets, minderjarigenverbod, leeftijdsverificatie, kostenregulering; verantwoordelijkheid CCDII = MinFin + stas J&V) | [`ah-1269728`](https://zoek.officielebekendmakingen.nl/ah-1269728.html) (vr. 2026Z16985) |
-
-> The CCD2 link is mostly **thematic** — these questions predate/run alongside the bill and the answers do
-> not necessarily cite the richtlijn (the 29 Jun 2026 and 21 Sep 2026 answers are the exceptions: they cite
-> CCDII and implementatiewet 36924 by number). Verify the answer text before relying on a specific
-> government position.
-
-> **Dossier note:** the verslag (36924-6, 21 May 2026) places the bill one stage further than an earlier
-> "still at inbreng/verslag" understanding — the next trigger is the nota naar aanleiding van het verslag.
-
-> **Post-WGO follow-up (23 Nov 2026).** In a *brief regering* honouring toezeggingen from the 28 Sep 2026
-> wetgevingsoverleg (2026D60190, min. Fin. Heinen mede namens StasJ&V), the minister confirms the **Tweede
-> Kamer adopted the bill on 6 Oct 2026**, that **AFM published its scope interpretation of *uitstel van
-> betaling* on 20 Nov 2026** (bijlage 2026D60191 — see [`supervision-afm.md`](supervision-afm.md#afm-scope-interpretation-of-uitstel-van-betaling-20-nov-2026)),
-> that AFM will apply a **coulanceperiode** in enforcement, and that **entry into force is now expected
-> "begin 2027"** — slipping the 20 Nov 2026 application-date target. Other toezeggingen: age as a risk
-> factor in the leennormen (motie Bushoff); monitoring 18–21 BNPL use (motie Ceder); a wet evaluation three
-> years after entry into force (kabinetsreactie ~2030); the incasso-toezichthouders *samenwerkingsprotocol*
-> published in the Staatscourant. *(The 28 Sep WGO and 6 Oct TK adoption are integrated via the separate
-> triage plans for issues #37/#39; this note records only what the 23 Nov documents add.)*
+| 2023-01-25 | BNPL payment services (Kathmann) | [`ah-tk-20222023-1339`](https://zoek.officielebekendmakingen.nl/ah-tk-20222023-1339.html) |
+| 2024-06-20 | Mandatory age verification for BNPL (Mohandis, Ceder) | [`ah-tk-20232024-2019`](https://zoek.officielebekendmakingen.nl/ah-tk-20232024-2019.html) |
+| 2025-01-21 | BNPL regulation, enforcement and use in physical shops (Inge van Dijk; Kisteman and others) | [`-1089`](https://zoek.officielebekendmakingen.nl/ah-tk-20242025-1089.html) · [`-1088`](https://zoek.officielebekendmakingen.nl/ah-tk-20242025-1088.html) · [`-1087`](https://zoek.officielebekendmakingen.nl/ah-tk-20242025-1087.html) |
+| 2025-05-22 | Klarna earns from collection costs (Welzijn) | [`ah-tk-20242025-2274`](https://zoek.officielebekendmakingen.nl/ah-tk-20242025-2274.html) |
+| 2026-02-03 | Klarna's collection practices, "Koop nu, baal later" (Inge van Dijk, Hamstra; Ceder) | [`ah-tk-20252026-1015`](https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1015.html) |
+| 2026-03-02 | BNPL and impulse buying by young people (Inge van Dijk, Hamstra) | [`ah-tk-20252026-1198`](https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1198.html) |
+| 2026-06-02 | Kifid ruling on Klarna collection costs (Ceder) | [`ah-1251487`](https://zoek.officielebekendmakingen.nl/ah-1251487.html) |
+| 2026-06-29 | Impulse buying by young people in the TikTok Shop (Inge van Dijk, Zwinkels, Hamstra). First answer that names the directive and bill 36924 | [`ah-1256626`](https://zoek.officielebekendmakingen.nl/ah-1256626.html) |
+| 2026-08-31 | Nibud report "Geldzaken in de praktijk (2026)": credit-card and BNPL debts, protection of young adults (Hamstra) | [`ah-1266691`](https://zoek.officielebekendmakingen.nl/ah-1266691.html) |
+| 2026-08-31 | Nibud report "Geldzaken in de praktijk 2026": question 6 on BNPL through social media (Bolhuis) | [`ah-1266688`](https://zoek.officielebekendmakingen.nl/ah-1266688.html) |
+| 2026-09-21 | Young people on social assistance: question 9 on debts from online gambling and BNPL (Bolhuis) | [`ah-1269728`](https://zoek.officielebekendmakingen.nl/ah-1269728.html) |

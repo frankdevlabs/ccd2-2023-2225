@@ -1,118 +1,80 @@
 # Supervision — AFM, and the BNPL market context
 
-> The conduct supervisor's role and the market the new rules address.
+> **The AFM accepts licence applications but cannot grant a licence yet**: the Dutch act is not in force.
+> Its interpretation of when "uitstel van betaling" counts as credit is public since 17 November 2026.
+>
+> Bill and parliament: [pipeline](nl-pipeline.md). Implementing decree: [Implementatiebesluit](implementatiebesluit.md).
 
-## AFM as supervisor
+## Where it stands
 
-- **AFM** (Autoriteit Financiële Markten) is the conduct supervisor for consumer credit. CCDII page:
-  https://www.afm.nl/nl-nl/sector/kredietaanbieders/herziene-richtlijn-consumentenkrediet-ccdii
-- Ahead of the act's adoption, AFM has decided to **accept licence applications** from credit providers so
-  assessments can be done in time before **20 Nov 2026** — applicants bear the cost/risk, and licences
-  **cannot be granted before the rules are finalised**. By **Nov 2026** (~2 weeks before entry into force)
-  this invitation is formalised on the sector page in a dedicated section **"Vergunning aanvragen kan nu
-  al"**: *"De AFM heeft na contact met de markt besloten om vooruitlopend op de vaststelling en publicatie
-  van de implementatiewet, open te staan voor de ontvangst van vergunningaanvragen van aanbieders van
-  krediet onder de nieuwe regelgeving."*
-- AFM is a non-voting member of the European supervisory college for Klarna.
-- New supervisory tooling in the bill: **product-intervention powers** (art 1:77q Wft).
-- **Licensing / registration hooks (AFM sector page, Jul 2026).** AFM now names the specific Wft duties the
-  newly in-scope providers and intermediaries must check:
-  - **Art 2:60 Wft** — vergunningplicht for providers of deferred-payment services ("buy now, pay later"),
-    deferred-debit cards, and hire/lease with an option to buy.
-  - **Art 2:81 Wft** — registratieplicht for **large intermediaries** in short-term BNPL credit (jointly
-    with the providers of that credit).
-  - **Art 2:80 Wft** — vergunningplicht for intermediaries in newly-supervised credit forms that fall under
-    no exception/exemption/registration duty.
-  - AFM will let credit providers **register their deferred-payment intermediaries**; process, conditions and
-    costs to follow later in 2026.
+- **Role:** the Autoriteit Financiële Markten (AFM) is the conduct supervisor for consumer credit. Its [CCDII page](https://www.afm.nl/nl-nl/sector/kredietaanbieders/herziene-richtlijn-consumentenkrediet-ccdii) sets out what it expects.
+- **Licences:** applications are open ahead of the act. The applicant bears the cost and the risk.
+- **Start of supervision:** **no full postponement**. The AFM weighs how far a rule could be foreseen and first considers informal enforcement where that fits ([letter of 23 November 2026](https://www.tweedekamer.nl/downloads/document?id=2026D60190)).
+- **Next:** the AFM Agenda 2027, due in January 2027, says more about its approach.
 
-## AFM CCDII supervisory expectations (sector page)
+## Who needs a licence or registration
 
-The AFM's CCDII sector page sets out what it expects of credit providers under the recast rules:
+| Wft (bill) | Duty | For whom |
+|---|---|---|
+| [2:60](../../extracts/transposition-nl/36924_artikel-I-wft.md) | Licence | Providers of deferred payment ("buy now, pay later"), deferred-debit cards, and hire or lease with an option to buy |
+| 2:80 | Licence | Intermediaries in the new credit forms, unless an exception, exemption or registration duty applies |
+| [2:81](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-2-81) | Registration | Large companies that broker short-term BNPL credit or, since the nota van wijziging, goederenkrediet as a side activity |
+| [1:16a](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-16a) | Parts 1, 2 and 4 Wft apply | Lenders from another Member State that offer credit online in the Netherlands |
 
-- **Creditworthiness** stays an **open norm** — AFM expects further specification via sector
-  methodology (e.g. the **VFN** code) and says it is discussing the expected standard with the market.
-- **Age verification** must use a **reliable source** ("betrouwbare bron") such as **iDIN**,
-  operationalising the ban on credit to minors.
-- **Early signalling** ("vroegtijdige signalering") of payment problems and referral to debt
-  assistance; AFM will update its **"Consumenten en Incassotrajecten"** guidance.
-- Previously exempt agreements (incl. "uitstel van betaling" / BNPL) come under **Wft** conduct
-  supervision, bringing new providers and intermediaries into scope.
+The draft [Implementatieregeling](implementatiebesluit.md#regeling) exempts SME suppliers that broker such
+credit as a side activity. The bill also gives the AFM a product-intervention power
+([Wft 1:77q](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-77q)). The AFM is a non-voting member of the
+European supervisory college for Klarna.
+
+## <a id="afm-scope-interpretation-of-uitstel-van-betaling-20-nov-2026"></a>AFM scope interpretation
+
+**Published 17 November 2026** ([page](https://www.afm.nl/nl-nl/sector/actueel/2026/nov/sb-interpretatie-uitgesteld-betalen) ·
+[PDF](https://www.afm.nl/~/profmedia/files/rapporten/2026/interpretatie-toepassing-ccd2-betaal-en-facturatievormen.pdf)).
+It carries out [motie nr. 17](nl-pipeline.md#moties). The minister gives 19 and 20 November as the date; the AFM page says 17 November.
+
+| Situation | Credit? | Conditions |
+|---|---|---|
+| Continuous service or delivery, for example energy, insurance, telecom subscriptions, public transport, parking | **No** | Substance counts, not the label. One-off costs may not be hidden in a service fee (solar panels, heat pump). A phone paid off in instalments stays credit |
+| Platform that sells both its own and third-party products (BW 7:57(1)(ab)) | **Always** | The exceptions are not available |
+| Physical shop or service provider, or SME online | **No**, if all conditions are met | At most 50 days after delivery; no interest or costs except statutory collection costs; no third party offers the deferral. Selling the claim is allowed |
+| Large online company that is not a platform | **No**, if all conditions are met | At most 14 days; no interest or costs except statutory collection costs; no third party; the claim may not be sold, not even within the group |
+
+**Factoring or third-party BNPL?** The AFM looks at the whole construction. A key element is who chooses the
+deferral: the supplier (factoring) or the consumer (credit).
+
+The interpretation is not final: the Court of Justice of the EU decides in the end, and the firm remains
+responsible for its own assessment.
+
+## AFM supervisory expectations
 
 ### Three ongoing obligations ("drie doorlopende verplichtingen")
 
-A dedicated AFM sub-page sets out three *doorlopende verplichtingen* under CCDII (page:
-https://www.afm.nl/nl-nl/sector/kredietaanbieders/ccdii--doorlopende-verplichtingen):
+From the [AFM page on ongoing obligations](https://www.afm.nl/nl-nl/sector/kredietaanbieders/ccdii--doorlopende-verplichtingen):
 
-1. **Responsible lending / passend krediet** — proportional creditworthiness. For **short-term credit**
-   (repayment within **3 months**) the provider must verify age **and** consult **BKR**, assess the
-   consumer's financial position from verified information, and refuse if not suitable ("de
-   kredietverstrekker verstrekt geen krediet als dat niet passend is"). For **doorlopend krediet** the
-   provider must run an **update policy** to monitor that the credit remains appropriate.
-   The **Jul 2026** page sharpens the proportional norm for short-term credit:
-   - if **BKR** shows an **existing arrears** ("bestaande achterstand"), **no credit is provided**;
-   - the financial-position assessment **may not rest solely on the consumer's credit history**, and **all
-     information gathered must be verified** (e.g. income/assets);
-   - AFM wants the sector to make **joint acceptance-policy agreements** to avoid a "**race to the bottom**",
-     and treats lending that deviates from those agreements as a possible indication of irresponsible
-     lending;
-   - the current **Gedragscode BNPL** consumer-protection measures are expected to be retained — consulting
-     the central **curatele-/bewindregister** and **blocking service on arrears**.
-2. **Age verification** — "aan de hand van een **betrouwbare bron, zoals iDIN**".
-3. **Preventive management / early signalling** — detect consumers in difficulty and refer them to debt
-   assistance; AFM will update its **"Consumenten en Incassotrajecten"** guidance.
+1. **Suitable credit.** For credit repaid within three months the provider checks age, consults BKR and assesses the financial position on verified information.
+   - Existing arrears in BKR mean no credit.
+   - The assessment may not rest on credit history alone.
+   - Revolving credit needs a policy to check that it stays suitable.
+2. **Age verification** with a reliable source, such as iDIN.
+3. **Early signalling** of payment problems and referral to debt assistance. The AFM will update its guidance "Consumenten en Incassotrajecten".
 
-## AFM scope interpretation of uitstel van betaling (20 Nov 2026)
+Creditworthiness is an open norm. The AFM expects the sector to fill it in through its own standards (such as
+the VFN code) and to agree on a joint acceptance policy, to avoid a "race to the bottom". Lending that
+deviates from those agreements can point to irresponsible lending.
 
-On **20 Nov 2026** AFM published its **interpretation of when "uitstel van betaling" falls under the new
-credit rules** (annex to the minister's 23 Nov 2026 toezeggingen letter, 2026D60190/2026D60191 —
-[pipeline](nl-pipeline.md)), fulfilling the toezegging at the 28 Sep 2026 wetgevingsoverleg and moties
-Van Eijk/Schonis/Ceder and Bushoff. It takes the form of a **stappenplan**:
-
-1. **Doorlopende dienstverlening / doorlopende levering of the same goods is _not_ credit** (art 3(3) CCD2)
-   — gas/water/electricity, insurance with monthly premiums, internet/TV/telephone, OV- and
-   parking-subscriptions and pay-after-use. **Economic-substance test:** form *and* purpose are weighed, so
-   one-off costs may **not be "hidden" in a service subscription** (e.g. solar-panel installation or a heat
-   pump billed as a multi-year monthly "service" fee is credit).
-2. **Platforms always in scope** — an online marketplace offering both own and third-party products (new
-   **BW 7:57(1)(ab)**) that offers deferred payment always provides credit; it cannot use the exceptions.
-3. **Business-model tiers for the ≤50-day / ≤14-day exception** (new Wft 1:20 / BW 7:58(2)):
-   - **physical shops + small/medium online** suppliers: deferral exempt if **≤50 days** from delivery, **no
-     interest/costs** (only reasonable statutory collection costs), and **no third party** involved;
-   - **large online, non-platform** suppliers: stricter — **≤14 days**, no interest/costs, no third party,
-     **and the claim may not be sold** to a third party (not even within the same group).
-4. **Factoring vs third-party BNPL.** Selling the receivable (factoring) does **not** make the deferral
-   credit; but a BNPL third party at whom the **consumer** chooses the deferral does. AFM assesses the whole
-   construction — with whom the consumer contracts, who is entitled to payment, and how payment/communication
-   are arranged — so merely buying receivables is not automatically exempt factoring.
-
-AFM will update the interpretation if case-law develops (the CJEU ultimately decides); responsibility for
-self-assessment stays with the firm (`ondernemersloket@afm.nl`).
-
-**Enforcement coulance.** With entry into force now expected **begin 2027** (the 20 Nov 2026 target was
-missed), the minister confirmed AFM will apply a **coulanceperiode** in prioritising supervision directly
-after inwerkingtreding — **no full postponement** of supervision, but weighted by how **foreseeable** each
-norm was (rules flowing straight from the directive, age verification and the late-payment-cost cap were
-long foreseeable; genuinely new/unclear norms get more leeway, and firms that could not obtain a licence in
-time are helped to a "redelijke oplossing" if they act promptly). AFM will address this in its **AFM Agenda
-2027** (Jan 2027). AFM already takes licence applications in advance.
+> This page predates the version of the Implementatiebesluit sent to the Raad van State, which has
+> [a lighter regime up to €100](implementatiebesluit.md#key-contents).
 
 ## BNPL market (AFM Marktupdate 2025, June 2025)
 
-- In 2024 the four providers (**Billink, in3, Klarna, Riverty**) processed "**53 miljoen
-  BNPL-transacties… goed voor €5,1 miljard**" (up ~17%).
-- AFM supports lowering the **€250 BKR threshold** because "9 op de 10 transacties met betalingsproblemen
-  een waarde van onder de €250 hebben"; the current BKR check "geldt voor kredieten hoger dan €250 met een
-  looptijd van langer dan één maand."
-- "**1 op de 6** [BNPL-gebruikers onder de 35] staat op minstens 90 dagen per jaar rood."
-- The three e-commerce platforms (Amazon, Bol, Zalando) had 4.4 million Dutch deferred-payment users in
-  2024 vs ~5.5 million for the four BNPL providers.
-- AFM supports rapid **statutory age verification**.
-- Report (PDF): https://www.afm.nl/~/profmedia/files/rapporten/2025/rapport-marktupdate--bnpl-2025-ned.pdf
+- In 2024 the four providers (**Billink, in3, Klarna, Riverty**) processed **53 million transactions worth €5.1 billion**, up about 17%.
+- **9 in 10** transactions with payment problems are below €250. The AFM therefore supports lowering the €250 threshold for BKR checks.
+- **1 in 6** BNPL users under 35 is overdrawn on at least 90 days a year.
+- Three platforms (Amazon, Bol, Zalando) had 4.4 million Dutch deferred-payment users in 2024, against about 5.5 million for the four providers.
+- Source: [AFM Marktupdate BNPL 2025](https://www.afm.nl/~/profmedia/files/rapporten/2025/rapport-marktupdate--bnpl-2025-ned.pdf).
 
-## BNPL self-regulation (interim)
+## BNPL self-regulation until the act applies
 
-Pending the act's application the cabinet relies on sector self-regulation via the **Gedragscode BNPL**.
-AFM names four NL signatory providers: **Billink, in3, Klarna and Riverty** (noting "Tinka, which is no
-longer active"). Government statement (31 Oct 2025):
-https://www.rijksoverheid.nl/actueel/nieuws/2025/10/31/nieuwe-regels-voor-buy-now-pay-later
+The government relies on the sector's **Gedragscode BNPL** ([31 October 2025](https://www.rijksoverheid.nl/actueel/nieuws/2025/10/31/nieuwe-regels-voor-buy-now-pay-later)).
+Billink, in3, Klarna and Riverty have signed it. The AFM expects its protective measures to stay, such as
+consulting the central register of guardianship (CCBR) and blocking the service in case of arrears.
