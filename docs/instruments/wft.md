@@ -1,22 +1,22 @@
 # Wet op het financieel toezicht (Wft) — amended by the Implementatiewet
 
-> The principal national law the Dutch transposition amends. Listed in [`tracker.yaml`](../../tracker.yaml)
-> `instruments`.
+> Text: the bill as adopted by the Tweede Kamer (36924, A). **Not in force.**
 
-The Implementatiewet (Kamerstuk 36924) and the Implementatiebesluit amend the Wft. Key new/changed
-provisions tracked in [`../provisions/`](../provisions/):
+The principal Dutch law the transposition amends.
 
 | Provision | Change | Page |
 |---|---|---|
-| Art 1:1 | "Verlenen van uitstel van betaling" added to the definition of credit | [scope](../provisions/scope-bnpl-cards-overdraft.md) |
-| Art 1:20 (+ new 1:20(4)) | Exceptions removed; narrow ≤50-day BNPL carve-out; deferred-debit cards +6 months | [scope](../provisions/scope-bnpl-cards-overdraft.md) · [deferred-debit cards](../provisions/deferred-debit-cards.md) |
-| Art 2:60 / 2:80 / 2:81 | Licence / intermediary / lighter-registration regimes | [scope](../provisions/scope-bnpl-cards-overdraft.md) |
-| Art 4:34 | Creditworthiness test recast ("noodzakelijk en evenredig") | [creditworthiness](../provisions/creditworthiness.md) |
-| New art 4:34a | Bans social-network & special-category data in the assessment | [creditworthiness](../provisions/creditworthiness.md) |
-| New art 4:34b | Public-law ban on credit to minors + age verification | [minors ban](../provisions/minors-ban.md) |
-| New art 4:35b | Early detection of payment problems + referral to debt advice | [arrears](../provisions/arrears-forbearance.md) |
-| Art 1:77q | AFM product-intervention powers | [supervision](../transposition/supervision-afm.md) |
+| [1:1](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-1) | Deferral of payment is credit; continuous services and deliveries are not | [scope](../provisions/scope-bnpl-cards-overdraft.md) |
+| [1:16a](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-16a) | Online lenders and intermediaries from other Member States under Dutch conduct rules | [admission](../provisions/creditor-intermediary-supervision.md) |
+| [1:20](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-20) | Exceptions: free deferral by the supplier (BW 7:58); deferred-debit cards six months later | [scope](../provisions/scope-bnpl-cards-overdraft.md) · [deferred-debit cards](../provisions/deferred-debit-cards.md) |
+| [1:77q](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-1-77q) | Product intervention by the AFM | [authorities](../provisions/dispute-resolution-authorities.md) |
+| 2:60, 2:80, [2:81](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-2-81) | Licence, intermediary licence, registration | [admission](../provisions/creditor-intermediary-supervision.md) |
+| [4:23](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-23) | Copy of the advice on a durable medium | [advisory services](../provisions/advisory-services.md) |
+| [4:32](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-32) | Notice of arrears registration within 30 days | [databases](../provisions/databases.md) |
+| [4:34](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34) | Creditworthiness: "noodzakelijk en evenredig", not on credit history alone | [creditworthiness](../provisions/creditworthiness.md) |
+| [4:34a](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34a) | No social-network or special-category data, also for intermediaries | [creditworthiness](../provisions/creditworthiness.md) |
+| [4:34b](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34b) | Minors and age verification | [minors](../provisions/minors-ban.md) |
+| [4:34c](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34c) | Safeguard against unsolicited credit | [unsolicited credit](../provisions/unsolicited-credit-ban.md) |
+| [4:35b](../../extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-35b) | Early detection of payment problems and referral | [arrears](../provisions/arrears-forbearance.md) |
 
-The AMvB additionally amends the **BGfo** (arts 113-114, advertising), the **Besluit kredietvergoeding**
-(late-payment cap, maximale kredietvergoeding) and the **Besluit bestuurlijke boetes financiële sector** —
-see [`../transposition/implementatiebesluit.md`](../transposition/implementatiebesluit.md).
+The [Implementatiebesluit](../transposition/implementatiebesluit.md) amends four decrees under the Wft.

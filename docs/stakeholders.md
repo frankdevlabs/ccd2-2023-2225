@@ -1,45 +1,26 @@
-# Stakeholders — sector / industry / consumer positions
+# Stakeholders — sector, industry and consumer positions
 
-> Non-institutional positions on the Dutch implementation (the Tier-2 watchlist sources in
-> [`tracker.yaml`](../tracker.yaml)). Sharper contested points feed [`fault-lines.md`](fault-lines.md).
+> Positions of organisations outside the institutions. What is contested: [`fault-lines.md`](fault-lines.md).
+> The consultation responses date from before the bill was adopted by the Tweede Kamer.
 
-## VFN (Vereniging van Financieringsondernemingen in Nederland)
-Consultation response (12 May 2025):
-https://www.vfn.nl/wp-content/uploads/2025/05/VFN_20250512_Consultatiereactie-Wetsvoorstel-CCD-II_Definitief-1.pdf
-· Update on RvS advice: https://www.vfn.nl/algemeen/update-herziene-richtlijn-consumentenkrediet-ccd-ii/
-Verbatim: "Door vertraging in het nationale wetgevingsproces komt de voorbereidingstijd voor aanbieders
-steeds verder onder druk te staan. De VFN roept op tot spoed bij de implementatie van de CCD II."
+| Organisation | Position | Source |
+|---|---|---|
+| **VFN** (financing companies) | Calls for speed, because delay eats into the preparation time of providers. Pressed for a workable rule on special-category data | [Consultation response, 12 May 2025](https://www.vfn.nl/wp-content/uploads/2025/05/VFN_20250512_Consultatiereactie-Wetsvoorstel-CCD-II_Definitief-1.pdf) · [update, 2 March 2026](https://www.vfn.nl/algemeen/update-herziene-richtlijn-consumentenkrediet-ccd-ii/) |
+| **Betaalvereniging Nederland and NVB** (banks, payments) | Joint response on deferred-debit cards | [Decree consultation, 2 February 2026](https://www.internetconsultatie.nl/implementatiebesluitrichtlijnconsumentenkrediet/reactie/330769/bestand) |
+| **Kifid** (disputes body) | Response to the decree | [Decree consultation](https://www.internetconsultatie.nl/implementatiebesluitrichtlijnconsumentenkrediet/reactie/330622/bestand) |
+| **Thuiswinkel.org, bol, SFGN** | Responses to the decree | [Consultation page](https://www.internetconsultatie.nl/implementatiebesluitrichtlijnconsumentenkrediet) |
+| **Telecom providers** | Find the implementation period too short; want clarity on scope and early supervision | Passed on by ChristenUnie in the Eerste Kamer ([D, 18 December 2026](https://www.eerstekamer.nl/behandeling/20261218/tweede_verslag)) |
+| **Billink, in3, Klarna, Riverty** (BNPL) | Signed the Gedragscode BNPL that applies until the act does | [Supervision](transposition/supervision-afm.md#bnpl-self-regulation-until-the-act-applies) |
 
-**Analysis of the Raad van State advies** (VFN update page, 2 March 2026 — on the dictum-B advice; the
-repo dates the advice + nader rapport 36924-4 to 2 Apr 2026): VFN reads the two main RvS observations as
-bearing on its priorities.
-- *Bijzondere categorieën persoonsgegevens.* The bill's requirement that special-category data be
-  "afgescheiden" via technical/organisational measures ([Wft 4:34a(2)](provisions/creditworthiness.md))
-  "is voor de VFN van groot belang geweest" — VFN says it pushed this via roundtables, presentations and
-  position papers to the ministry. VFN reads RvS as finding the proposed wettekst misaligned with the goal
-  in the MvT and **possibly in conflict with CCD II** (AVG applies regardless), so clarification/amendment
-  looks needed. Feeds [`fault-lines.md`](fault-lines.md).
-- *Minderjarigen.* VFN notes RvS questions the grondslag for the national [categorical exclusion of
-  minors](provisions/minors-ban.md) within the individual-creditworthiness system, preferring age framed
-  as an objectively-justified access condition.
+VFN, 12 May 2025: "Door vertraging in het nationale wetgevingsproces komt de voorbereidingstijd voor aanbieders steeds
+verder onder druk te staan. De VFN roept op tot spoed bij de implementatie van de CCD II."
 
-## Betaalvereniging Nederland (BvN) & NVB
-Joint response on **deferred-debit cards** in the Implementatiebesluit consultation (2 Feb 2026):
-https://www.internetconsultatie.nl/implementatiebesluitrichtlijnconsumentenkrediet/reactie/330769/bestand
+## History
 
-## Kifid
-Response to the Implementatiebesluit consultation:
-https://www.internetconsultatie.nl/implementatiebesluitrichtlijnconsumentenkrediet/reactie/330622/bestand
-
-## E-commerce / retail
-Responses from **Thuiswinkel.org**, **bol.com** and **SFGN** are on the Implementatiebesluit consultation
-page: https://www.internetconsultatie.nl/implementatiebesluitrichtlijnconsumentenkrediet
-
-## BNPL providers (Gedragscode signatories)
-**Billink, in3, Klarna, Riverty** — the four NL signatories of the interim **Gedragscode BNPL** the
-cabinet relies on pending the act. See [`transposition/supervision-afm.md`](transposition/supervision-afm.md).
-
-> Scope/threshold specifics (50-day BNPL exception, lighter intermediary regime, late-payment cost caps,
-> €1,000 verification-threshold abolition) come from law-firm/industry briefings (Loyens & Loeff, CMS,
-> BarentsKrans, Houthoff, VFN) cross-checked against the MvT (36924-3) and the draft Implementatiebesluit
-> — verify against the final adopted text.
+- **VFN on the advice of the Raad van State** (2 March 2026). The advice on the bill concerned the pre-bill draft.
+  - *Special-category data.* The draft required such data to be "afgescheiden". VFN wrote that this "is voor de VFN van
+    groot belang geweest" and expected an amendment, because the Raad van State saw a possible conflict with the directive.
+    The bill now bans processing, with an exception to remove the data
+    ([Wft 4:34a](../extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34a)).
+  - *Minors.* VFN noted that the Raad van State questioned the legal basis of the ban. The government moved it from
+    article 18(3) to article 6 of the directive ([minors](provisions/minors-ban.md)).

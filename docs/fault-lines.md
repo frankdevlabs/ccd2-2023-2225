@@ -1,36 +1,55 @@
 # Fault lines — the contested issues
 
-> Where the Dutch implementation is contested or under pressure. Links down to [`provisions/`](provisions/)
-> and [`stakeholders.md`](stakeholders.md).
+> What is contested in the Dutch implementation, by whom, and why it matters. Quotes and votes: [pipeline](transposition/nl-pipeline.md).
+> Sector positions: [stakeholders](stakeholders.md).
 
-- **Timing pressure to 20 Nov 2026.** Both the draft Implementatiebesluit and the sector acknowledge
-  delay; full entry into force by the application date is the target but "under pressure." VFN: "Door
-  vertraging in het nationale wetgevingsproces komt de voorbereidingstijd voor aanbieders steeds verder
-  onder druk te staan." The missed deadline already drew a Commission [letter of formal
-  notice](infringement.md). — [pipeline](transposition/nl-pipeline.md)
+- **The directive applies without a Dutch act.** Since 20 November 2026 consumers lack the new rights in Dutch law. The
+  Raad van State advises the government to explain how the harm is limited, above all for young consumers, and notes that
+  the national legislator cannot postpone the date. The government expects entry into force in early 2027. —
+  [advice](transposition/implementatiebesluit.md#advice-of-the-raad-van-state) · [infringement](infringement.md)
 
-- **Scope of the narrow BNPL exception.** The ≤50-day, cost-free supplier-deferral carve-out (new Wft
-  1:20) defines who escapes licensing. Its exact perimeter (third-party vs platform; large-enterprise
-  14-day variant; intermediary regimes 2:80/2:81) is drawn largely from law-firm briefings and should be
-  verified against the final text. — [scope](provisions/scope-bnpl-cards-overdraft.md)
+- **How lenient supervision will be at the start.** The AFM rules out a full postponement and will weigh how far a rule could
+  be foreseen. In the Eerste Kamer VVD asks for timely clarity in writing. ChristenUnie, joined by CDA, passes on that telecom
+  providers find the commitment too vague. The AFM Agenda 2027 should say more. — [supervision](transposition/supervision-afm.md)
 
-- **"Afscheiden" of special-category data.** CCD2 bars special categories from the creditworthiness
-  assessment; the bill (Wft 4:34a(2)) instead requires such data be *segregated* ("afgescheiden") by
-  technical/organisational measures for bijvangst removal. The Raad van State (dictum-B advice) finds this
-  formulation misaligned with the MvT and **possibly in conflict with CCD II**, so amendment looks needed;
-  VFN — which lobbied heavily on the provision — flags the same. — [creditworthiness](provisions/creditworthiness.md)
-  · [VFN](stakeholders.md)
+- **Verification of income and expenses.** The Tweede Kamer asked for a risk-based duty (motie nr. 16). VVD asks in the
+  Eerste Kamer how and when that happens. It passes on the fear of the trade association that consumers must hand over
+  payslips or bank statements for low-risk purchases. The government says the act prescribes no method of verification. —
+  [creditworthiness](provisions/creditworthiness.md)
 
-- **Removing the €250 BKR threshold.** AFM backs it ("9 in 10 problem transactions are under €250");
-  it raises BKR-consultation volume and cost for high-frequency BNPL. — [creditworthiness](provisions/creditworthiness.md)
+- **Telecom.** A telephone paid off in instalments is credit; the subscription is not. ChristenUnie, joined by CDA, asks
+  whether the implementation period can be extended to three months, because telecom providers find it too short. The government still has to reply. —
+  [scope](provisions/scope-bnpl-cards-overdraft.md)
 
-- **Statutory age verification & the minors ban.** Strongly supported by AFM; after RvS criticism the
-  legal basis shifted from CCD2 art 18(3) to art 6. Practical age-verification burden is the live
-  question. — [minors ban](provisions/minors-ban.md)
+- **Factoring as a way around the rules.** Suppliers in the 50-day tier may sell the claim. PRO fears a loophole. The
+  government takes no extra measures for now, because the directive makes the exception mandatory. For the AFM the key
+  question is who chooses the deferral: supplier (factoring) or consumer (credit). —
+  [AFM interpretation](transposition/supervision-afm.md#afm-scope-interpretation-of-uitstel-van-betaling-20-nov-2026)
 
-- **Late-payment cost cap for BNPL/cards.** The new art 12 Besluit kredietvergoeding regime (max fee per
-  notice/year) is contested by parts of the sector. Joint Betaalvereniging/NVB response targets the
-  deferred-debit-card treatment. — [AMvB](transposition/implementatiebesluit.md)
+- **Young adults, 18 to 21.** An amendment to raise the age for "buy now, pay later" to 21 was rejected (nr. 10). The
+  government calls such a ban disproportionate and its necessity not shown. Age may count as a risk factor, but not as
+  the only ground for refusal. The AFM will monitor the group. — [minors](provisions/minors-ban.md)
 
-- **Deferred-debit cards' 6-month delay.** Applying card rules 6 months after the rest (Wft 1:20(4)) is a
-  pragmatic concession that the BvN/NVB response engages with. — [deferred-debit cards](provisions/deferred-debit-cards.md)
+- **Human intervention in automated assessments.** The Raad van State finds that the draft decree does not carry over
+  the three separate rights of article 18 in full. — [creditworthiness](provisions/creditworthiness.md)
+
+- **Privacy against assessment.** Special-category data may not be used, yet bank statements contain them. The bill allows
+  processing only to remove them ([Wft 4:34a](../extracts/transposition-nl/36924_artikel-I-wft.md#wft-4-34a)). The
+  pre-bill draft let lenders keep such data "afgescheiden"; after criticism from the Raad van State that is gone. The VFN
+  had pressed for it. — [creditworthiness](provisions/creditworthiness.md)
+
+- **Where the light regime ends.** Up to €100 a check of two registers is enough; a motie to raise this to €150 was
+  rejected (nr. 15). The BKR check applies to every credit, but registration still starts at €250. The Tweede Kamer asked
+  to review that threshold (nr. 24). The AFM: 9 in 10 problem transactions are below €250. —
+  [databases](provisions/databases.md)
+
+- **A fee for deferred payment.** The Tweede Kamer wants providers to be able to charge a cost-covering fee, if a free
+  payment method is also offered (nr. 11). It also wants a warning sentence at checkout (nr. 20). The government has not
+  said how it will carry these out. — [cost caps](provisions/cost-caps.md)
+
+- **Late-payment costs.** The draft decree caps them for deferred payment. The amounts
+  are known only from a law-firm briefing. —
+  [decree](transposition/implementatiebesluit.md#key-contents)
+
+- **Deferred-debit cards.** The directive allows a permanent exemption. The Tweede Kamer rejected it (amendment nr. 25). The
+  cards come into scope six months after the rest. — [deferred-debit cards](provisions/deferred-debit-cards.md)
