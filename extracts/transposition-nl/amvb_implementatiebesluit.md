@@ -1,15 +1,17 @@
 # Implementatiebesluit (AMvB) — operative content
 
-> Source: **Implementatiebesluit herziene richtlijn consumentenkrediet** (KetenID WGK026387) —
-> internetconsultatie 22 Dec 2025 – 2 Feb 2026
+> Source: **Implementatiebesluit herziene richtlijn consumentenkrediet** (KetenID WGK026387), **consultation
+> version**, 22 December 2025 – 2 February 2026
 > ([internetconsultatie.nl](https://www.internetconsultatie.nl/implementatiebesluitrichtlijnconsumentenkrediet/b1)).
-> **[DRAFT]** — the AMvB is **not yet finalised / not in the Staatsblad**. The items below summarise the
-> consultation text (cross-checked against the dossier and law-firm briefings); the verbatim articles are
-> **not** transcribed here — refresh from the Staatsblad text once published. See [`../../NOTICE`](../../NOTICE).
+> **[DRAFT]** — a summary, cross-checked against the dossier and law-firm briefings; the articles are **not**
+> transcribed. The text sent to the Raad van State and the final text are **not public**, so the rules below can
+> have changed. See [`../../NOTICE`](../../NOTICE).
 
-The AMvB amends the **Besluit Gedragstoezicht financiële ondernemingen Wft (BGfo)**, the **Besluit
-kredietvergoeding** and the **Besluit bestuurlijke boetes financiële sector**. It is intended to enter into
-force together with the Implementatiewet (Kamerstuk 36924).
+The decree amends the **Besluit Gedragstoezicht financiële ondernemingen Wft (BGfo)**, the **Besluit
+kredietvergoeding** and the **Besluit bestuurlijke boetes financiële sector**. The version sent to the Raad van
+State also amends the **Besluit Markttoegang financiële ondernemingen**. It is meant to enter into force together
+with the Implementatiewet (36924). Advice of the Raad van State:
+[W06.26.00347/III](https://www.raadvanstate.nl/adviezen/@161554/w06-26-00347-iii/), 9 December 2026.
 
 ## <a id="bgfo-advertising"></a>BGfo — advertising prohibitions *(draft)*
 
@@ -22,6 +24,9 @@ Four new advertising prohibitions are introduced in the BGfo, including:
 ## <a id="bgfo-creditworthiness"></a>BGfo — creditworthiness & database thresholds *(draft)*
 
 - **Open verification norm** — abolition of the **€1,000** verification threshold (art 113 BGfo).
+- **Credit up to €100** (version sent to the Raad van State, BGfo 113(2)). The minister describes it on
+  23 November 2026 (36924, nr. 29): "voor kredieten tot €100 aanbieders kunnen volstaan met een check van het
+  Centraal curatele- en bewindregister (CCBR) en het BKR, zonder uitvraag van gegevens bij de consument".
 - Removal of the **€250 BKR-consultation threshold** so BKR must be consulted for **every** consumer-credit
   agreement (art 114 BGfo).
 - **Annual re-assessment** for revolving credit (doorlopend krediet).

@@ -34,7 +34,7 @@ template:
 | Template (regulation) | This repo (directive) |
 |---|---|
 | `extracts/commission/` — base text (the diff baseline) | **`extracts/directive/`** — the adopted Directive (EU) 2023/2225 (the baseline) |
-| `extracts/council/` — versioned Council compromise texts | **`extracts/transposition-nl/`** — the Dutch implementing text (Wft / BW amendments), versioned across bill stages (submitted 36924-2 → post-nota → Staatsblad) |
+| `extracts/council/` — versioned Council compromise texts | **`extracts/transposition-nl/`** — the Dutch implementing text (Wft / BW amendments), versioned across bill stages (now: 36924, A as adopted by the Tweede Kamer → Staatsblad) |
 | STATUS "Where each institution stands" — Commission proposer + Council/Parliament co-legislators | STATUS **two blocks**: (A) *EU instrument* — directive status + Commission-as-enforcer (infringement); (B) *Netherlands transposition* — Regering/MinFin · Tweede Kamer · Eerste Kamer · Implementatiebesluit (AMvB) · AFM |
 | `docs/instruments/` — laws the regulation amends | CCD1 (repealed) + the **national** laws the transposition amends (Wft, BW Boek 7, Wet handhaving consumentenbescherming, Overgangswet NBW) |
 
@@ -64,7 +64,7 @@ both are listed in [`tracker.yaml`](tracker.yaml) (`extract_slices`). Directive 
 
 > **Status:** operative-text extracts are **transcribed** — the directive verbatim from the EUR-Lex English
 > text (CELEX 32023L2225) and the Dutch bill verbatim from the official Kamerstukken XML
-> (`kst-36924-2`). The AMvB (`amvb_implementatiebesluit.md`) is a **draft summary** flagged `[DRAFT]` —
+> (`kst-36924-A`, the text the Tweede Kamer adopted on 6 October 2026). The AMvB (`amvb_implementatiebesluit.md`) is a **draft summary** flagged `[DRAFT]` —
 > refresh from the Staatsblad once the Implementatiebesluit is published.
 
 ## Single sources of truth (don't hand-edit downstream copies)

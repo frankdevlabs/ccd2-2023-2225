@@ -33,11 +33,12 @@ documents:
   - id: NIM-32023L2225
     title: "National transposition measures for Directive (EU) 2023/2225 (EUR-Lex NIM)"
     body: "European Commission"
-    date: 2026-06-13
+    date: 2026-12-25
     url: https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32023L2225
     notes: >-
-      Live index of Member-State transposition measures. Denmark (Lov nr. 1322, 20 Nov 2025) and Malta
-      transposed on time; NL had not communicated complete transposition as of the verification date.
+      Live index of Member-State transposition measures. Last tracker reading, 25 Dec 2026: the Netherlands
+      still at 0 measures. Reading of 9 Jul 2026: 15 of 27 Member States had communicated at least one
+      measure.
 
   - id: INF-26-115
     title: "January infringements package — letter of formal notice to NL (non-communication of CCD2 transposition)"
@@ -54,12 +55,13 @@ documents:
     title: "Voorstel van wet — Implementatiewet herziene richtlijn consumentenkrediet"
     body: "Ministerie van Financiën"
     date: 2026-04-01
-    url: https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?qry=wetsvoorstel%3A36924&cfg=wetsvoorsteldetails
+    url: https://www.tweedekamer.nl/downloads/document?id=2026D15851
     access: public-via-national-parliament
     notes: >-
-      The bill amending the Wft, BW Boek 7, Wet handhaving consumentenbescherming and the Overgangswet
-      NBW. Submitted 1 Apr 2026; Koninklijke boodschap rondgezonden 8 Apr 2026. Operative text (when
-      transcribed) in extracts/transposition-nl/.
+      The bill as submitted, amending the Wft, BW Boek 7, the Wet handhaving consumentenbescherming and the
+      Overgangswet NBW. Dated 1 Apr 2026, sent to the Kamer on 2 Apr 2026. Superseded by the text the Tweede
+      Kamer adopted (36924-A); differences per article are in the extracts under "Gewijzigd t.o.v. het
+      ingediende voorstel".
 
   - id: 36924-3
     title: "Memorie van toelichting — Implementatiewet herziene richtlijn consumentenkrediet"
@@ -73,77 +75,352 @@ documents:
   - id: 36924-4
     title: "Advies Raad van State + nader rapport — Implementatiewet herziene richtlijn consumentenkrediet"
     body: "Raad van State"
-    date: 2026-04-02
+    date: 2026-04-01
     url: https://www.tweedekamer.nl/downloads/document?id=2026D15855
     access: public-via-national-parliament
     notes: >-
-      RvS advice (dictum B, positive) + nader rapport. RvS advice page:
-      https://www.raadvanstate.nl/adviezen/@154686/w06-25-00331-iii/ . The minors-ban legal basis was
-      changed after RvS criticism (from CCD2 art 18(3) to art 6).
+      RvS advice (dictum B) + nader rapport. RvS advice page:
+      https://www.raadvanstate.nl/adviezen/@154686/w06-25-00331-iii/ . After the advice the legal basis of the
+      minors ban moved from CCD2 art 18(3) to art 6.
 
   - id: 36924-5
     title: "Brief regering — Bescherming consument bij achteraf betalen (BNPL)"
     body: "Ministerie van Financiën"
     date: 2026-04-02
-    url: https://www.tweedekamer.nl/downloads/document?id=2026D15849
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-5.html
     access: public-via-national-parliament
     notes: >-
-      Brief van de Minister van Financiën accompanying the bill, on protecting consumers using
-      *achteraf betalen* / BNPL — directly in CCD2 scope (BNPL/Klarna conduct brought into the
-      consumer-credit regime). Also at https://zoek.officielebekendmakingen.nl/kst-36924-5.html .
-      Surfaced by the 2026-06-24 completeness audit (baseline-seeded but never registered).
+      Letter accompanying the bill, on protecting consumers who use achteraf betalen (BNPL). DocumentNr
+      2026D15849.
 
   - id: 36924-6
     title: "Verslag — vaste commissie voor Financiën (Implementatiewet herziene richtlijn consumentenkrediet)"
     body: "Tweede Kamer"
     date: 2026-05-21
-    url: https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?qry=wetsvoorstel%3A36924&cfg=wetsvoorsteldetails
+    url: https://www.tweedekamer.nl/downloads/document?id=2026D23760
     access: public-via-national-parliament
     notes: >-
-      Committee questions. The government replied with the nota naar aanleiding van het verslag
-      (36924-8) on 23 Jun 2026.
+      Committee questions (DocumentNr 2026D23760). Answered by the nota naar aanleiding van het verslag
+      (36924-8) on 29 Jun 2026.
 
   - id: 36924-7
     title: "Brief regering — Reactie op verzoek commissie over de implementatie van de herziene richtlijn consumentenkrediet"
     body: "Ministerie van Financiën"
     date: 2026-06-23
-    url: https://www.tweedekamer.nl/downloads/document?id=2026D31983
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-7.html
     access: public-via-national-parliament
     notes: >-
-      Government reply (Minister van Financiën) to a committee request on the CCD II implementation.
-      A separate, narrower document from the nota naar aanleiding van het verslag (36924-8, same day).
-      The official Staten-Generaal publication (kst-36924-7) had not yet propagated to
-      officielebekendmakingen.nl as of 24 Jun 2026 (the site was down 19–24 Jun); the authoritative text
-      is available via the Tweede Kamer gegevensmagazijn (DocumentNr 2026D31983). Surfaced by the
-      2026-06-24 completeness audit.
+      Government reply to a committee request on the CCD2 implementation. DocumentNr 2026D31983.
 
   - id: 36924-8
     title: "Nota naar aanleiding van het verslag (Implementatiewet herziene richtlijn consumentenkrediet)"
     body: "Ministerie van Financiën"
-    date: 2026-06-23
-    url: https://www.tweedekamer.nl/downloads/document?id=2026D31985
+    date: 2026-06-29
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-8.html
     access: public-via-national-parliament
     notes: >-
-      The government's substantive reply to the committee's verslag (36924-6) — the milestone that clears
-      the bill for plenary scheduling. DocumentNr 2026D31985 (DOCX); accompanied by a Beslisnota
-      (DocumentNr 2026D31986, PDF). Volgnummer is provisional: as of 29 Jun 2026 the document carries
-      OData Volgnummer -1 with an empty Kamerstukdossier link and kst-36924-8 has not yet propagated to
-      officielebekendmakingen.nl — the same propagation lag seen for 36924-7. The structured TK Document
-      feed filtered by dossier number therefore omits it; it is found via the by-Onderwerp query
-      (contains(tolower(Onderwerp),'consumentenkrediet')) or the tweedekamer.nl search page. Originally
-      flagged by the daily tracker on 24 Jun 2026 (issue #15) and wrongly dismissed as a misdetection;
-      corrected here.
+      The government's reply to the committee's verslag (36924-6). DocumentNr 2026D31985; beslisnota
+      2026D31986.
 
-  # --- NL transposition: the Implementatiebesluit (AMvB) -------------------
+  - id: 36924-rapporteurs-verzoek
+    title: "Informatieverzoek van de rapporteurs (leden Van Eijk en Ceder) over het implementatietraject"
+    body: "Tweede Kamer"
+    date: 2026-09-10
+    url: https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?qry=wetsvoorstel%3A36924&cfg=wetsvoorsteldetails
+    access: public-via-national-parliament
+    notes: >-
+      Rapporteurs op het wetsvoorstel — de leden Van Eijk (VVD) en Ceder (ChristenUnie) — vragen de
+      minister om informatie over het implementatietraject, ter voorbereiding op het wetgevingsoverleg van
+      28 Sep 2026. Voorstel van de rapporteurs DocumentNr 2026D42448; brief commissie aan de minister
+      DocumentNr 2026D42468 (beide 10 Sep 2026). Answered by the minister on 22 Sep 2026
+      (36924-rapporteurs-reactie, nr. 26).
+
+  - id: 36924-rapporteurs-reactie
+    title: "Brief regering — Reactie op het verzoek van de rapporteurs op het wetsvoorstel"
+    body: "Ministerie van Financiën"
+    date: 2026-09-22
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-26.html
+    access: public-via-national-parliament
+    notes: >-
+      Reply to the information request of the rapporteurs (Van Eijk, Ceder; 10 Sep 2026). Published as
+      Kamerstuk 36924, nr. 26. DocumentNr 2026D45354; beslisnota 2026D45356.
+
+  - id: 36924-9
+    title: "Nota van wijziging (Implementatiewet herziene richtlijn consumentenkrediet)"
+    body: "Ministerie van Financiën"
+    date: 2026-09-23
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-9.html
+    access: public-via-national-parliament
+    notes: >-
+      Seven government amendments, all part of the text the Tweede Kamer adopted: (A) continuous-service
+      exception in limb (a) of the Wft 1:1 definition (CCD2 art 3(3)); (B/C) the changes to Wft 1:16(1)
+      dropped, new Wft 1:16a on online credit from abroad (art 37); (D/E) registration for large
+      intermediaries in goederenkrediet, Wft 2:81(5) and 1:107 (art 37(3)(a)); (F) data ban of Wft 4:34a
+      extended to intermediaries (art 19(5)); (G) Wft 4:34c extended to intermediaries (art 15). DocumentNr
+      2026D44483; beslisnota 2026D44485.
+
+  - id: 36924-10
+    title: "Amendement-Flach — leeftijdsgrens voor uitstel van betaling van 18 naar 21 jaar"
+    body: "Tweede Kamer"
+    date: 2026-09-24
+    url: https://www.tweedekamer.nl/downloads/document?id=2026D45939
+    access: public-via-national-parliament
+    notes: >-
+      Rejected 6 Oct 2026 (for: PRO, SP, PvdD, DENK, SGP, ChristenUnie, BBB).
+
+  - id: 36924-11
+    title: "Motie-Ceder c.s. — vergoeding voor achteraf betalen toestaan als alleen kosten worden gedekt en een gratis betaalmethode beschikbaar is"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-11.html
+    access: public-via-national-parliament
+    notes: >-
+      Adopted 6 Oct 2026.
+
+  - id: 36924-12
+    title: "Motie-Ceder — AFM vragen BNPL-gebruik door 18- tot en met 21-jarigen te monitoren"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-12.html
+    access: public-via-national-parliament
+    notes: >-
+      Adopted 6 Oct 2026.
+
+  - id: 36924-13
+    title: "Motie-Ceder — mogelijkheden voor een verbod op de TikTok Shop"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-13.html
+    access: public-via-national-parliament
+    notes: >-
+      Held over (aangehouden).
+
+  - id: 36924-14
+    title: "Motie-Hoogeveen — alsnog de uitzondering van art 2(5) CCD2 voor kaarten met uitgestelde debitering gebruiken"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-14.html
+    access: public-via-national-parliament
+    notes: >-
+      Withdrawn; replaced in substance by amendment nr. 25.
+
+  - id: 36924-15
+    title: "Motie-Hoogeveen — drempelbedrag in art 113(2) BGfo van €100 naar €150"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-15.html
+    access: public-via-national-parliament
+    notes: >-
+      Rejected 6 Oct 2026.
+
+  - id: 36924-16
+    title: "Motie-Hoogeveen, Van Eijk — verificatieplicht in art 113(1) BGfo risicogericht inrichten"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-16.html
+    access: public-via-national-parliament
+    notes: >-
+      Adopted 6 Oct 2026.
+
+  - id: 36924-17
+    title: "Motie-Van Eijk, Schoonis, Ceder — AFM vragen richtlijnen te publiceren over de reikwijdte bij gangbare betaal- en facturatievormen"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-17.html
+    access: public-via-national-parliament
+    notes: >-
+      Adopted 6 Oct 2026. Answered by the AFM interpretation of 17 Nov 2026.
+
+  - id: 36924-18
+    title: "Motie-Inge van Dijk c.s. — BNPL-gebruik, betalingsproblemen en schulden blijven monitoren"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-18.html
+    access: public-via-national-parliament
+    notes: >-
+      Adopted 6 Oct 2026.
+
+  - id: 36924-20
+    title: "Motie-Bushoff — waarschuwingszin bij het afrekenen met koop nu, betaal later"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-20.html
+    access: public-via-national-parliament
+    notes: >-
+      Adopted 6 Oct 2026.
+
+  - id: 36924-21
+    title: "Motie-Bushoff — leeftijd als risicofactor bij de kredietwaardigheidsbeoordeling"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-21.html
+    access: public-via-national-parliament
+    notes: >-
+      Adopted 6 Oct 2026.
+
+  - id: 36924-22
+    title: "Motie-Bushoff — uitzonderingen binnen de richtlijn nationaal evalueren"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-22.html
+    access: public-via-national-parliament
+    notes: >-
+      Adopted 6 Oct 2026.
+
+  - id: 36924-23
+    title: "Motie-Schoonis, Flach, Ceder — gebouwgebonden financiering voor verduurzaming"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-23.html
+    access: public-via-national-parliament
+    notes: >-
+      Held over (aangehouden).
+
+  - id: 36924-24
+    title: "Motie-Inge van Dijk c.s. — registratiegrens van €250 en stapeling van kleine kredieten bezien bij de Wet stelsel kredietregistratie"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-24.html
+    access: public-via-national-parliament
+    notes: >-
+      Adopted 6 Oct 2026. Replaces nr. 19.
+
+  - id: 2026D46946
+    title: "Stenogram wetgevingsoverleg 28 September 2026 (ongecorrigeerd)"
+    body: "Tweede Kamer"
+    date: 2026-09-28
+    url: https://www.tweedekamer.nl/downloads/document?id=2026D46946
+    access: public-via-national-parliament
+    notes: >-
+      Uncorrected record; the official record is 36924-28.
+
+  - id: 36924-25
+    title: "Amendement-Hoogeveen — kaarten met uitgestelde debitering permanent vrijstellen"
+    body: "Tweede Kamer"
+    date: 2026-09-29
+    url: https://www.tweedekamer.nl/downloads/document?id=2026D47134
+    access: public-via-national-parliament
+    notes: >-
+      Rejected 6 Oct 2026 (for: 50PLUS, JA21, Groep Markuszower, PVV, FVD).
+
+  - id: 36924-27
+    title: "Brief regering — appreciatie motie-Ceder over de TikTok Shop"
+    body: "Ministerie van Economische Zaken en Klimaat"
+    date: 2026-10-06
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-27.html
+    access: public-via-national-parliament
+    notes: >-
+      Appreciation of motie nr. 13. DocumentNr 2026D48907.
+
+  - id: 36924-stemmingen
+    title: "Stemmingsoverzicht Tweede Kamer — wetsvoorstel, amendementen en moties"
+    body: "Eerste Kamer"
+    date: 2026-10-06
+    url: https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene
+    access: public-via-national-parliament
+    notes: >-
+      Bill adopted. For: PRO, SP, 50PLUS, D66, Volt, PvdD, CDA, DENK, VVD, SGP, ChristenUnie, JA21, BBB, Lid
+      Keijzer, Groep Markuszower, PVV. Against: FVD. Amendments 10 and 25 rejected. PDF on the Eerste Kamer
+      dossier page.
+
+  - id: 36924-A
+    title: "Gewijzigd voorstel van wet — tekst zoals aangenomen door de Tweede Kamer"
+    body: "Eerste Kamer"
+    date: 2026-10-06
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-A.html
+    access: public-via-national-parliament
+    notes: >-
+      The current text of the bill; extracts in extracts/transposition-nl/36924_*.md. Differs from 36924-2
+      only through the nota van wijziging (36924-9).
+
+  - id: 36924-B
+    title: "Verslag — commissie voor Financiën"
+    body: "Eerste Kamer"
+    date: 2026-11-03
+    url: https://zoek.officielebekendmakingen.nl/kst-36924-B.html
+    access: public-via-national-parliament
+    notes: >-
+      Questions from PRO and ChristenUnie; the CDA joins both.
+
+  - id: 21109-280
+    title: "Brief regering — implementatie EU-richtlijnen, stand derde kwartaal 2026"
+    body: "Ministerie van Financiën"
+    date: 2026-11-10
+    url: https://www.tweedekamer.nl/downloads/document?id=2026D56731
+    access: public-via-national-parliament
+    notes: >-
+      Kamerstuk 21 109, nr. 280. Reasons for the CCD2 delay and the state of the AMvB and the ministeriële
+      regeling. Its list of 18 notices of default received in the third quarter does not include CCD2.
+
+  - id: 36924-C
+    title: "Nota naar aanleiding van het verslag"
+    body: "Ministerie van Financiën"
+    date: 2026-11-23
+    url: https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene
+    access: public-via-national-parliament
+    notes: >-
+      Government reply to 36924-B: factoring, 18- to 21-year-olds, lenders from abroad, AFM leniency.
+
+  - id: 36924-29
+    title: "Brief regering — toezeggingen uit het wetgevingsoverleg"
+    body: "Ministerie van Financiën"
+    date: 2026-11-23
+    url: https://www.tweedekamer.nl/downloads/document?id=2026D60190
+    access: public-via-national-parliament
+    notes: >-
+      Entry into force "naar verwachting begin 2027"; AFM leniency; €100 rule in the draft AMvB; evaluation
+      after three years. Annexes: AFM interpretation (2026D60191), beslisnota (2026D60192).
+
+  - id: 36924-28
+    title: "Verslag van een wetgevingsoverleg (28 September 2026)"
+    body: "Tweede Kamer"
+    date: 2026-12-09
+    url: https://www.tweedekamer.nl/downloads/document?id=2026D64964
+    access: public-via-national-parliament
+    notes: >-
+      Official record of the committee debate.
+
+  - id: 36924-D
+    title: "Tweede verslag — commissie voor Financiën"
+    body: "Eerste Kamer"
+    date: 2026-12-18
+    url: https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene
+    access: public-via-national-parliament
+    notes: >-
+      Further questions from VVD and ChristenUnie; the CDA joins. The committee prefers a reply by 22 Jan
+      2027.
+
+  # --- NL transposition: the lower-level rules (AMvB, regeling) -------------------
   - id: AMvB-WGK026387
     title: "Implementatiebesluit herziene richtlijn consumentenkrediet (AMvB) — internetconsultatie"
     body: "Ministerie van Financiën"
     date: 2025-12-22
     url: https://www.internetconsultatie.nl/implementatiebesluitrichtlijnconsumentenkrediet/b1
     notes: >-
-      Wijziging BGfo, Besluit kredietvergoeding, Besluit bestuurlijke boetes financiële sector. KetenID
-      WGK026387. Consultation 22 Dec 2025 – 2 Feb 2026. Not yet finalised. Digest:
-      docs/transposition/implementatiebesluit.md.
+      Amends the BGfo, Besluit kredietvergoeding, Besluit bestuurlijke boetes financiële sector and Besluit
+      Markttoegang financiële ondernemingen Wft. Consultation 22 Dec 2025 – 2 Feb 2026. Sent to the Raad van
+      State on 16 Oct 2026; advice adopted 9 Dec 2026 (RvS-W06.26.00347). The text sent to the Raad van State
+      is not public. Digest: docs/transposition/implementatiebesluit.md.
+
+  - id: RvS-W06.26.00347
+    title: "Advies Raad van State — ontwerp-Implementatiebesluit (W06.26.00347/III)"
+    body: "Raad van State"
+    date: 2026-12-09
+    url: https://www.raadvanstate.nl/adviezen/@161554/w06-26-00347-iii/
+    notes: >-
+      Adopted 9 Dec 2026, published 14 Dec 2026. Comments on the right to human intervention (CCD2 art 18(8))
+      and on the consequences of missing 20 Nov 2025 and 20 Nov 2026. The nader rapport is not public.
+
+  - id: MR-WGK029278
+    title: "Implementatieregeling herziene richtlijn consumentenkrediet — internetconsultatie"
+    body: "Ministerie van Financiën"
+    date: 2026-09-07
+    url: https://www.internetconsultatie.nl/implementatieregelingherzienerichtlijnconsumentenkrediet/b1
+    notes: >-
+      Ministeriële regeling, KetenID WGK029278. Consultation 7 Sep – 5 Oct 2026; not adopted. Amends the
+      Vrijstellingsregeling Wft, the Uitvoeringsregeling Wft and the Regeling bekostiging financieel toezicht
+      eenmalige handelingen; withdraws the Regeling aanpak flitskrediet. Exempts small and medium-sized
+      suppliers that arrange credit as a side activity from the AFM licence.
 
   # --- Supervisory & sector ------------------------------------------------
   - id: AFM-BNPL-MARKTUPDATE-2025
@@ -155,6 +432,16 @@ documents:
       2024: four providers (Billink, in3, Klarna, Riverty) processed 53m BNPL transactions worth €5.1bn.
       AFM supports lowering the €250 BKR threshold and statutory age verification. Context:
       docs/transposition/supervision-afm.md.
+
+  - id: AFM-INTERPRETATIE-2026
+    title: "AFM — interpretatie toepassing CCD2 op gangbare betaal- en facturatievormen"
+    body: "AFM"
+    date: 2026-11-17
+    url: https://www.afm.nl/~/profmedia/files/rapporten/2026/interpretatie-toepassing-ccd2-betaal-en-facturatievormen.pdf
+    notes: >-
+      When uitstel van betaling is credit: continuous services, platforms, the 50-day and 14-day exceptions,
+      factoring. Annex to 36924-29 (2026D60191). News item:
+      https://www.afm.nl/nl-nl/sector/actueel/2026/nov/sb-interpretatie-uitgesteld-betalen
 
   - id: VFN-CONSULTATIEREACTIE-2025
     title: "VFN — consultatiereactie wetsvoorstel CCD II"
@@ -286,3 +573,41 @@ documents:
       implementatiewet's regels — kredietwaardigheidsbeoordeling, precontractuele informatie, reclameregels,
       het verbod op uitgestelde betaling aan minderjarigen + leeftijdsverificatie, vergunningplicht en
       AFM-toezicht. Notes TikTok offers no achteraf betalen in NL yet.
+  - id: ah-1266688
+    title: "Kamervragen (lid Bolhuis) over het Nibud-rapport en mensen in financiële problemen — antwoord"
+    body: "Tweede Kamer"
+    date: 2026-08-31
+    url: https://zoek.officielebekendmakingen.nl/ah-tk-20252026-2828.html
+    access: public-via-national-parliament
+    notes: >-
+      Aanhangsel 2025-2026, nr. 2828; question kv-1264230 (28 Jul 2026). Answer 6: the Nibud report gives no
+      basis for measuring how far BNPL via social media contributes to money worries; refers to the
+      implementing act.
+  - id: ah-1266691
+    title: "Kamervragen (lid Hamstra) over het Nibud-rapport Geldzaken in de praktijk (2026) — antwoord"
+    body: "Tweede Kamer"
+    date: 2026-08-31
+    url: https://zoek.officielebekendmakingen.nl/ah-tk-20252026-2829.html
+    access: public-via-national-parliament
+    notes: >-
+      Aanhangsel 2025-2026, nr. 2829; question kv-1256205 (26 Jun 2026). Answer 7: BNPL services and credit
+      cards will be regulated by the implementing act; a creditworthiness assessment is required before every
+      credit agreement.
+  - id: ah-1269728
+    title: "Kamervragen (lid Bolhuis) over het stijgende aantal jongeren in de bijstand — antwoord"
+    body: "Tweede Kamer"
+    date: 2026-09-21
+    url: https://zoek.officielebekendmakingen.nl/ah-1269728.html
+    access: public-via-national-parliament
+    notes: >-
+      Aanhangsel nr. 45 (vergaderjaar 2026-2027). Vraag kv-tk-2026Z16985 (lid Bolhuis, PRO, ingezonden
+      18 Aug 2026) over 'Hoe kan het toch dat het aantal jongeren in de bijstand toeneemt?' (NRC,
+      14 Aug 2026); antwoord 21 Sep 2026 van minister Aartsen (Werk en Participatie). Overwhelmingly a
+      Participatiewet / bijstand answer, but **vraag 9** is on-file and makes this the **second** BNPL
+      Kamervraag answer to explicitly cite CCDII + de implementatiewet 36924 (after ah-1256626, 29 Jun
+      2026): bevestigt dat BNPL door implementatie van CCDII onder het wettelijke kader voor
+      consumentenkrediet valt (kredietwaardigheidstoets, informatievoorziening, reclamebeperkingen,
+      raadpleging kredietregister, kostenregulering, verbod op uitstel van betaling aan minderjarigen +
+      leeftijdsverificatie) en benoemt de verantwoordelijkheidsverdeling: implementatie CCDII = gezamenlijk
+      minister van Financiën + staatssecretaris van J&V; armoede-/schuldenbeleid = minister van SZW.
+      Scrutiny context: docs/transposition/nl-pipeline.md.

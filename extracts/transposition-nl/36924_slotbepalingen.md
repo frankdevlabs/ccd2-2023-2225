@@ -1,9 +1,11 @@
 # 36924 — Slotbepalingen (inwerkingtreding & citeertitel)
 
-> Source: **voorstel van wet — Kamerstuk 36924, nr. 2** (Implementatiewet herziene richtlijn
-> consumentenkrediet), Tweede Kamer. Verbatim transcription from the official XML
-> ([zoek.officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/kst-36924-2.html)).
-> **Working transcription, not an official text** — verify against the authoritative version. See [`../../NOTICE`](../../NOTICE).
+> Source: **gewijzigd voorstel van wet — Kamerstuk 36924, A** (Implementatiewet herziene richtlijn
+> consumentenkrediet), as adopted by the Tweede Kamer on 6 October 2026 and sent to the Eerste Kamer. Verbatim
+> transcription from the official XML
+> ([zoek.officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/kst-36924-A.html)).
+> **Not law yet:** the Eerste Kamer has not voted. **Working transcription, not an official text** — verify against
+> the authoritative version. See [`../../NOTICE`](../../NOTICE).
 
 
 
@@ -16,8 +18,13 @@ Deze wet treedt in werking op een bij koninklijk besluit te bepalen tijdstip, da
 
 Deze wet wordt aangehaald als: Implementatiewet herziene richtlijn consumentenkrediet.
 
-> *Note:* the deferred-debit-card 6-month-later application is enabled by this differentiated entry-into-force power (per article/onderdeel), read with the new art 1:20 Wft — see [`36924_artikel-I-wft.md#wft-1-20`](36924_artikel-I-wft.md#wft-1-20).
+> *Note:* no royal decree has been adopted. The six-month exemption for deferred-debit cards does not depend on this
+> article: it is written into art. 1:20, lid 4, Wft ([text](36924_artikel-I-wft.md#wft-1-20)) and art. 211aa, lid 3,
+> Overgangswet ([text](36924_artikel-IV-overgangswet.md#ow-211aa)), and runs from entry into force.
 
+## <a id="gewijzigd"></a>Gewijzigd t.o.v. het ingediende voorstel
+
+No change.
 
 ---
 Slices: [tracker.yaml `extract_slices`](../../tracker.yaml).

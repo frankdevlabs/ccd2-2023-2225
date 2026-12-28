@@ -8,7 +8,7 @@
 | **Transposition deadline** | **20 Nov 2025 — MISSED by the Netherlands** (and 22 other Member States) |
 | **Application date** | **20 Nov 2026** (deferred-debit cards: +6 months) — CCD1 (2008/48/EC) repealed from that date |
 | **EU enforcement** | **Letter of formal notice to NL — 30 Jan 2026** (package [INF/26/115](https://ec.europa.eu/commission/presscorner/detail/en/inf_26_115)); 2-month response window — [details](docs/infringement.md) |
-| **NL status** | Bill **36924** in Tweede Kamer — written preparation complete: **verslag (36924-6) 21 May 2026 + nota naar aanleiding van het verslag (36924-8) 23 Jun 2026**; rondetafelgesprek held 25 Jun 2026; **wetgevingsoverleg scheduled 28 Sep 2026** (convocatie 2026D35223). AMvB consulted (closed 2 Feb 2026), not finalised — [pipeline](docs/transposition/nl-pipeline.md) |
+| **NL status** | Bill **36924** in Tweede Kamer — written preparation complete: **verslag (36924-6) 21 May 2026 + nota naar aanleiding van het verslag (36924-8) 23 Jun 2026**; rondetafelgesprek held 25 Jun 2026; **wetgevingsoverleg held 28 Sep 2026** (verslag 36924-28 published 9 Dec 2026). AMvB consulted (closed 2 Feb 2026), not finalised — [pipeline](docs/transposition/nl-pipeline.md) |
 | **As of** | **7 July 2026** (tracker verification date; the daily tracker will set this to `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)); repo overview & navigation in
@@ -21,10 +21,10 @@
 ## One-line status
 
 CCD2 is **adopted and in force** but the Netherlands **missed the 20 Nov 2025 transposition deadline** and
-received a **Commission letter of formal notice on 30 Jan 2026**; the implementing bill (**36924**) is in
-Tweede Kamer written preparation (verslag 36924-6, 21 May 2026; the government's *nota naar aanleiding van
-het verslag*, 36924-8, followed on 23 Jun 2026 — awaiting plenary scheduling), the accompanying AMvB has
-been consulted but not finalised, and the target is
+received a **Commission letter of formal notice on 30 Jan 2026**; the implementing bill (**36924**) was
+**adopted by the Tweede Kamer on 6 Oct 2026** (plenaire stemming, after the wetgevingsoverleg of 28 Sep
+2026) and has moved to the **Eerste Kamer**, where commissie Financiën (FIN) sets the handling procedure on
+13 Oct 2026; the accompanying AMvB has been consulted but not finalised, and the target is
 entry into force aligned to the **20 Nov 2026** application date — "under pressure" per the sector.
 
 ## Where things stand
@@ -51,39 +51,39 @@ entry into force aligned to the **20 Nov 2026** application date — "under pres
 ### B. Netherlands transposition
 
 #### Regering / Ministerie van Financiën — owner of the bill + AMvB
-- **Stage:** Bill submitted to the Tweede Kamer (1 Apr 2026); government reply to the verslag delivered (nota, 23 Jun 2026).
-- **Latest act:** Nota naar aanleiding van het verslag (**36924-8, 23 Jun 2026**) — [pipeline](docs/transposition/nl-pipeline.md) · [TK download](https://www.tweedekamer.nl/downloads/document?id=2026D31985)
+- **Stage:** Bill defended at the wetgevingsoverleg (28 Sep 2026) and **adopted by the Tweede Kamer (6 Oct 2026)**; now before the Eerste Kamer.
+- **Latest act:** Tweede Kamer plenary adoption of the bill (**6 Oct 2026**) — [pipeline](docs/transposition/nl-pipeline.md) · [EK dossier](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene)
 - **Owner:** Minister van Financiën **E. (Eelco) Heinen**; co-signed by the Staatssecretaris van J&V.
 - **Position:** Brings BNPL / cards / overdrafts under the Wft; new arts 4:34a/4:34b Wft; deferred-debit cards +6 months. Acknowledges the missed deadline (complexity + many Member-State options).
-- **Next:** Defends the bill at the **wetgevingsoverleg 28 Sep 2026** (Gepland), then TK vote.
+- **Next:** Defended the bill at the **wetgevingsoverleg 28 Sep 2026** (held; verslag 36924-28 published 9 Dec 2026); next is the TK vote.
 
 #### Tweede Kamer
-- **Stage:** Schriftelijke voorbereiding (written preparation).
-- **Latest act:** Nota naar aanleiding van het verslag (**36924-8, 23 Jun 2026**) — the government's reply to the verslag (36924-6, 21 May 2026); same day as the brief regering reactie op commissieverzoek (36924-7) — [pipeline](docs/transposition/nl-pipeline.md) · [TK download](https://www.tweedekamer.nl/downloads/document?id=2026D31985)
+- **Stage:** **Aangenomen** — plenaire stemming **6 Oct 2026** (behandeling complete).
+- **Latest act:** **Plenary adoption of the bill, 6 Oct 2026** (15:00 stemmingen; after the wetgevingsoverleg of 28 Sep 2026). Two moties were voted the same day — motie-Hoogeveen (invoking the art 2(5) exemption of the directive) and motie-Bushoff (nationally evaluating the directive's exemptions); outcomes not yet in the OData feed — [pipeline](docs/transposition/nl-pipeline.md) · [EK dossier](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene)
 - **Owner:** Vaste commissie voor Financiën.
 - **Position:** Committee questions issued (technische briefing 12 May; inbreng 19 May), answered by the nota 23 Jun; rondetafelgesprek (committee hearing) held 25 Jun 2026 (*Uitgevoerd*).
-- **Next:** **Wetgevingsoverleg 28 Sep 2026** (legislative debate, *Gepland* — convocatie 2026D35223), then plenary vote.
+- **Next:** **Wetgevingsoverleg held 28 Sep 2026** (legislative debate; written record **verslag 36924-28** published 9 Dec 2026), then plenary vote.
 
 #### Eerste Kamer
-- **Stage:** Not started ("in behandeling bij de Tweede Kamer").
-- **Latest act:** — — [EK dossier](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene)
-- **Owner:** —
-- **Position:** —
-- **Next:** Referral after a Tweede Kamer vote.
+- **Stage:** Schriftelijke voorbereiding (in behandeling since the TK adoption of 6 Oct 2026).
+- **Latest act:** Bill referred after the Tweede Kamer adoption (6 Oct 2026) — [EK dossier](https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene)
+- **Owner:** Commissie voor Financiën (FIN).
+- **Position:** — (no EK documents published yet).
+- **Next:** **Commissie FIN bespreekt de procedure 13 Oct 2026**, then written preparation / plenary.
 
 #### Implementatiebesluit (AMvB)
-- **Stage:** Consulted, not finalised; intended to enter into force together with the wet.
-- **Latest act:** Internetconsultatie closed **2 Feb 2026** (opened 22 Dec 2025) — [AMvB digest](docs/transposition/implementatiebesluit.md) · [wetgevingskalender WGK026387](https://wetgevingskalender.overheid.nl/Regeling/WGK026387)
+- **Stage:** At the **Raad van State** for advies (adviesaanvraag aanhangig **16 Oct 2026**); intended to enter into force together with the wet.
+- **Latest act:** **Adviesaanvraag aanhangig bij de Raad van State 16 Oct 2026** (Voortgang advanced from *Voorbereiding*; advies not yet issued) — internetconsultatie had closed 2 Feb 2026 — [AMvB digest](docs/transposition/implementatiebesluit.md) · [wetgevingskalender WGK026387](https://wetgevingskalender.overheid.nl/Regeling/WGK026387)
 - **Owner:** Ministerie van Financiën.
 - **Position:** Open-norm creditworthiness; removes the €1,000 verification & €250 BKR thresholds; late-payment fee cap; four new advertising prohibitions.
-- **Next:** Finalisation / Staatsblad publication.
+- **Next:** RvS advies uitgebracht → nader rapport → Staatsblad publication.
 
 #### AFM — supervisor
 - **Stage:** Preparing supervision; accepting early licence applications and publishing CCDII conduct expectations ahead of 20 Nov 2026.
-- **Latest act:** Updated CCDII sector-page guidance (both pages refreshed Jul 2026) — overview page now names the Wft licensing/registration hooks (art 2:60 vergunning for BNPL/deferred-debit cards/lease-with-option; art 2:81 registratie for large short-term-BNPL intermediaries; art 2:80 vergunning for other new intermediaries) + an intermediary-registration facility; the "drie doorlopende verplichtingen" sub-page sharpens proportionele invulling for short-term credit (≤3 mths: age + BKR check — refuse on existing BKR arrears; assessment not solely on credit history + verify all information; joint acceptance policy to avoid a "race to the bottom"; retain BNPL gedragscode measures) alongside age verification (iDIN) and early signalling — [AFM context](docs/transposition/supervision-afm.md) · [AFM CCDII page](https://www.afm.nl/nl-nl/sector/kredietaanbieders/herziene-richtlijn-consumentenkrediet-ccdii)
+- **Latest act:** **Scope interpretation "gangbare betaal- en facturatievormen" published 20 Nov 2026** (annex to the minister's 23 Nov 2026 toezeggingen letter) — a stappenplan on when *uitstel van betaling* is credit: continuous-service carve-out (art 3(3) CCD2) with an economic-substance test; **platforms always in scope** (BW 7:57(1)(ab)); the **≤50-day** exception for physical shops + small/medium online vs a stricter **≤14-day** tier (no claim sale) for large online non-platform suppliers; **factoring vs third-party BNPL** boundary. Earlier (Jul 2026) it refreshed both CCDII sector pages — Wft licensing/registration hooks (art 2:60/2:81/2:80) + an intermediary-registration facility, and sharpened the proportionele invulling for short-term credit — [AFM context](docs/transposition/supervision-afm.md#afm-scope-interpretation-of-uitstel-van-betaling-20-nov-2026) · [AFM CCDII page](https://www.afm.nl/nl-nl/sector/kredietaanbieders/herziene-richtlijn-consumentenkrediet-ccdii)
 - **Owner:** AFM (conduct supervisor).
 - **Position:** Supports lowering the €250 BKR threshold and statutory age verification; treats creditworthiness as an open norm to be specified via sector methodology; licences cannot be granted before the rules are finalised.
-- **Next:** Process licence applications so assessments are done before 20 Nov 2026.
+- **Next:** Apply a post-inwerkingtreding **coulanceperiode** (weighted by foreseeability — no full postponement; detailed in the AFM Agenda 2027, Jan 2027); process licence applications ahead of the entry into force now expected **begin 2027**.
 
 ## Next milestones to watch
 
@@ -91,15 +91,17 @@ entry into force aligned to the **20 Nov 2026** application date — "under pres
 
 - [x] **Nota naar aanleiding van het verslag** (36924-8) — published 23 Jun 2026.
 - [x] **Rondetafelgesprek (committee hearing) 25 Jun 2026** + procedurevergadering Financiën 18 Jun → committee scrutiny (both *Uitgevoerd*).
-- [ ] **Wetgevingsoverleg 28 Sep 2026** (legislative debate, *Gepland* — convocatie 2026D35223) → committee debate on the bill.
+- [x] **Wetgevingsoverleg 28 Sep 2026** (legislative debate) — held; official **verslag (36924-28)** published 9 Dec 2026.
 - [ ] **Tweede Kamer plenary vote** (not yet scheduled) → status: "Adopted by TK".
 - [ ] **Eerste Kamer** referral, then vote → status: "EK voorbereiding" / "Adopted".
 - [ ] **Staatsblad** publication of the wet + inwerkingtredingsbesluit → "Published / awaiting entry into force".
+- [ ] **Implementatiebesluit (AMvB) — RvS advies uitgebracht** → nader rapport (adviesaanvraag aanhangig 16 Oct 2026) → "AMvB through the Raad van State".
 - [ ] **Implementatiebesluit (AMvB)** finalised / published in the Staatsblad → "AMvB finalised".
 - [ ] **Answers (Aanhangsel) to the pending BNPL Kamervragen** — kv-1256205 (Hamstra, 26 Jun) and kv-1264230 (Bolhuis, 28 Jul; vraag 6 = BNPL via social media) → the government's substantive position on BNPL-driven youth debt.
+- [x] **AFM scope interpretation** ("gangbare betaal- en facturatievormen") — published 20 Nov 2026 (stappenplan on when *uitstel van betaling* is credit) — [supervision](docs/transposition/supervision-afm.md#afm-scope-interpretation-of-uitstel-van-betaling-20-nov-2026).
 - [ ] EU: a **reasoned opinion** or escalation after the 30 Jan 2026 letter of formal notice → "EU infringement escalated".
 - [ ] **NL NIM measure count 0 → ≥1** on the [EUR-Lex NIM page](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32023L2225) — the first communicated Dutch transposition measure begins to close the underlying breach (as of **9 Jul 2026: NL still 0**; 15 of 27 MS have communicated ≥1 — [infringement](docs/infringement.md)).
-- [ ] **Entry into force aligned to 20 Nov 2026**, with a separate 6-month-later switch-on for deferred-debit cards.
+- [ ] **Entry into force now expected begin 2027** (the 20 Nov 2026 application-date target was missed — min. Fin. brief 23 Nov 2026), with a separate 6-month-later switch-on for deferred-debit cards; AFM applies an enforcement coulanceperiode in the interim.
 
 ## What changed in the latest text vs earlier reporting
 

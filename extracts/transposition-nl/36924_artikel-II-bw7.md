@@ -1,9 +1,11 @@
 # 36924 — ARTIKEL II: Burgerlijk Wetboek Boek 7
 
-> Source: **voorstel van wet — Kamerstuk 36924, nr. 2** (Implementatiewet herziene richtlijn
-> consumentenkrediet), Tweede Kamer. Verbatim transcription from the official XML
-> ([zoek.officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/kst-36924-2.html)).
-> **Working transcription, not an official text** — verify against the authoritative version. See [`../../NOTICE`](../../NOTICE).
+> Source: **gewijzigd voorstel van wet — Kamerstuk 36924, A** (Implementatiewet herziene richtlijn
+> consumentenkrediet), as adopted by the Tweede Kamer on 6 October 2026 and sent to the Eerste Kamer. Verbatim
+> transcription from the official XML
+> ([zoek.officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/kst-36924-A.html)).
+> **Not law yet:** the Eerste Kamer has not voted. **Working transcription, not an official text** — verify against
+> the authoritative version. See [`../../NOTICE`](../../NOTICE).
 
 
 **ARTIKEL II.** Boek 7 van het Burgerlijk Wetboek wordt gewijzigd als volgt:
@@ -32,7 +34,7 @@
 
 #### <a id="bw-7-58"></a>C Artikel 58 wordt als volgt gewijzigd:
 - **1.** Het tweede lid wordt als volgt gewijzigd:
-- **a.** Aan onderdeel b, wordt, onder vervanging van de puntkomma door de komma, toegevoegd:» waaronder voor in de uitoefening van een beroep of bedrijf gebruikte terreinen en gebouwen;».
+- **a.** Aan onderdeel b, wordt, onder vervanging van de puntkomma door de komma, toegevoegd: « waaronder voor in de uitoefening van een beroep of bedrijf gebruikte terreinen en gebouwen;».
 - **b.** Onderdeel c, onder 1°, komt te luiden:
 > 1°. zij een verplichting of optie tot aankoop van het object van de overeenkomst inhouden, een dergelijke verplichting of optie bij afzonderlijke overeenkomst is toegevoegd, waaronder tevens is begrepen dat tot de verplichting tot aankoop eenzijdig door de kredietgever wordt besloten of indien het bij het aangaan van de overeenkomst de intentie is dat de consument op enig moment het eigendom van het object verkrijgt, dan wel
 - **c.** De onderdelen d en e komen te luiden:
@@ -50,7 +52,7 @@
 > 3. Op kredietovereenkomsten in de vorm van overschrijding zijn uitsluitend de artikelen 58a lid 1, 68a, 69, 70, 70a, 73 en 76 van toepassing.
 - **3.** Het vierde lid vervalt.
 
-#### <a id="bw-7-59"></a>D In onderafdeling 2 worden voor artikel 59 twee artikelen ingevoegd, luidende:
+#### D In onderafdeling 2 worden voor artikel 59 twee artikelen ingevoegd, luidende:
 
 > **Artikel 58a** <a id="bw-7-58a"></a>
 > 1. De kredietovereenkomst wordt slechts op verzoek van de consument aangegaan.
@@ -73,7 +75,7 @@
 
 #### <a id="bw-7-60"></a>F Artikel 60 komt te luiden:
 
-> **Artikel 60** <a id="bw-7-60"></a>
+> **Artikel 60**
 > 1. De kredietgever, of in voorkomend geval, de kredietbemiddelaar, verstrekt aan de consument geruime tijd voordat deze door een kredietovereenkomst of een aanbod wordt gebonden de duidelijke en begrijpelijke precontractuele informatie die nodig is om aanbiedingen te kunnen vergelijken en om een geïnformeerde beslissing te kunnen nemen over het al dan niet sluiten van een kredietovereenkomst, en verstrekt in ieder geval de voorgeschreven precontractuele informatie in de zin van artikel 3, aanhef en onder 13 van de Richtlijn, op de in artikel 10 van de Richtlijn voorgeschreven wijze.
 > 2. Indien de kredietgever, of in voorkomend geval, de kredietbemiddelaar, de precontractuele informatie als bedoeld in lid 1 minder dan één dag voordat de consument aan een kredietaanbod of de kredietovereenkomst gebonden is, verstrekt, stuurt hij de consument tussen één of zeven dagen daarna een herinnering op papier of op een andere gekozen duurzame drager over zijn herroepingsrecht ingevolge artikel 66.
 > 3. De kredietgever, of in voorkomend geval, de kredietbemiddelaar, verstrekt bij het aanbod van een kredietovereenkomst en eventuele nevendiensten een adequate toelichting, waarmee hij de consument in staat stelt te beoordelen of de voorgestelde kredietovereenkomst en eventuele nevendiensten zijn toegesneden op de behoeften en financiële situatie van de consument. De toelichting is een aanvulling op de informatie, bedoeld in lid 1 en, indien van toepassing, een aanvulling op de vereisten, bedoeld in artikel 72 en bestaat uit de volgende elementen:
@@ -88,7 +90,7 @@
 > 6. In afwijking van het eerste lid, geldt voor de aanbieder van of bemiddelaar in een kredietovereenkomst waarbij krediet zonder rente of andere kosten wordt verleend, waarbij voor een totaalbedrag van minder dan € 200 aan krediet wordt verleend of volgens welke krediet binnen drie maanden moet worden afgelost en er slechts onbetekenende kosten verschuldigd zijn, geen verplichting om te voldoen aan de in artikel 10, vijfde lid, van de Richtlijn voorgeschreven informatie.
 > 7. Indien de kredietgever of, in voorkomend geval, de kredietbemiddelaar, lid 1, 3 of lid 5 niet in acht neemt, verricht hij een oneerlijke handelspraktijk als bedoeld in artikel 193b van Boek 6 van het Burgerlijk Wetboek.
 
-#### <a id="bw-7-61"></a>G In onderafdeling 3 worden voor artikel 61 twee artikelen ingevoegd, luidende:
+#### G In onderafdeling 3 worden voor artikel 61 twee artikelen ingevoegd, luidende:
 
 > **Artikel 60a** <a id="bw-7-60a"></a>
 > 1. De kredietgever heeft recht tot gebundelde verkoop. Koppelverkoop is niet toegelaten.
@@ -147,7 +149,7 @@
 
 #### <a id="bw-7-68"></a>M Artikel 68 wordt als volgt gewijzigd:
 - **1.** Aan het eerste lid wordt een zin ingevoegd, luidende: «Bij de berekening van deze verlaging worden alle door de kredietgever aan de consument in rekening gebrachte kosten in aanmerking genomen.»
-- **2.** In het derde lid wordt «€ 75.000» vervangen door «€ 100.000» en wordt na de eerste zin een zin ingevoegd, luidende: «Indien de door de kredietgever gevorderde vergoeding hoger is dan het werkelijk geleden verlies, kan de consument een overeenkomstige vermindering vorderen.»
+- **2.** In het derde lid wordt «€ 75 000» vervangen door «€ 100 000» en wordt na de eerste zin een zin ingevoegd, luidende: «Indien de door de kredietgever gevorderde vergoeding hoger is dan het werkelijk geleden verlies, kan de consument een overeenkomstige vermindering vorderen.»
 
 #### N Na artikel 68 wordt een artikel ingevoegd, luidende:
 
@@ -172,11 +174,15 @@
 - **1.** Het eerste lid komt te luiden:
 > 1. De kredietgever en de leverancier van goederen of diensten bedingen, aanvaarden of brengen geen andere kredietvergoeding in rekening, en niet op een ander tijdstip dan op grond van de leden 2 en 3 is toegestaan.
 - **2.** In het tweede lid vervalt «,ten einde het aanvaarden door de kredietgever van te grote risico’s tegen te gaan,».
-- **3.** In het derde lid vervalt «, de vorm van de kredietvergoeding bedoeld in lid 1,».
+- **3.** In het derde lid vervalt », de vorm van de kredietvergoeding bedoeld in lid 1,».
 - **4.** Het vierde lid komt te vervallen.
 
 #### <a id="bw-7-77"></a>S Aan artikel 77 wordt een lid toegevoegd, luidende:
 > 3. Lid 1, aanhef en onder b, geldt niet voor consumentenkredietovereenkomsten waarop afdeling 1 van deze titel van toepassing is.
+
+## <a id="gewijzigd"></a>Gewijzigd t.o.v. het ingediende voorstel
+
+No substantive change. The differences are typographic (spacing in amounts, quotation marks in onderdelen C and R).
 
 ---
 Slices: [tracker.yaml `extract_slices`](../../tracker.yaml). Directive baseline: [`../directive/`](../directive/).
