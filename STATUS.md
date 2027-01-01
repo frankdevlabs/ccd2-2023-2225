@@ -7,7 +7,7 @@
 | **Legal basis** | Article 114 TFEU, largely maximum harmonisation; [Article 42](extracts/directive/final-provisions.md#article-42) lists the Member-State options |
 | **Applies / transposes from** | Transposition by 20 November 2025 (**missed by the Netherlands**) · application from 20 November 2026 (**passed without a Dutch act**) · deferred-debit cards six months after the Dutch act enters into force |
 | **Latest live workstream** | [Second report of the Eerste Kamer](docs/transposition/nl-pipeline.md), 18 December 2026 · [advice of the Raad van State on the decree](docs/transposition/implementatiebesluit.md#advice-of-the-raad-van-state), 9 December 2026 |
-| **As of** | **30 December 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **As of** | **1 January 2027** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). Overview and navigation: [`README.md`](README.md).
 > Sources: [`sources/`](sources/). Operative text: [`extracts/`](extracts/), working transcriptions.
